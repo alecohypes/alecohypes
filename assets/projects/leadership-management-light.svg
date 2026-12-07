@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="t d">
+<title id="t">Leadership Management System</title>
+<desc id="d">Professional · private. Hierarchical leadership and supporter management: admin panel plus a mobile-first field app. Stack: React, TypeScript, Laravel, Sanctum, PostgreSQL, TanStack Query.</desc>
+<style>
+
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="1199" height="209" rx="20" fill="#F7F9F8" stroke="#DCE3E0"/>
+<rect x="0.5" y="40" width="4" height="130" rx="2" fill="#0B9A66"/>
+<text x="56" y="62" class="mono" font-size="16" fill="#8A9590" letter-spacing="1">02 · PROFESSIONAL · PRIVATE</text>
+<text x="54" y="110" font-size="40" font-weight="700" fill="#0E1412" letter-spacing="-1">Leadership Management System</text>
+<text x="1144" y="68" text-anchor="end" class="mono" font-size="17" fill="#0B9A66">Role-based access</text><text x="1144" y="98" text-anchor="end" class="mono" font-size="17" fill="#56625D">Two products, one SPA</text>
+<g transform="translate(56 156)"><rect width="79.85" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="39.925" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">React</text></g><g transform="translate(145.85 156)"><rect width="131.7" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="65.85" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">TypeScript</text></g><g transform="translate(287.54999999999995 156)"><rect width="100.59" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="50.295" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">Laravel</text></g><g transform="translate(398.14 156)"><rect width="100.59" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="50.295" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">Sanctum</text></g><g transform="translate(508.73 156)"><rect width="131.7" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="65.85" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">PostgreSQL</text></g><g transform="translate(650.4300000000001 156)"><rect width="173.18" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="86.59" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">TanStack Query</text></g>
+</svg>

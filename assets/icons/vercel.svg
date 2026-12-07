@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Vercel">
+<title>Vercel</title>
+<style>text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
+<rect x="0.5" y="0.5" width="47" height="47" rx="11" fill="#15191B" stroke="#2A3033"/>
+<path transform="translate(12 12) scale(1)" fill="#E8ECEB" d="m12 1.608 12 20.784H0Z"/>
+</svg>
