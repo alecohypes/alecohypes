@@ -12,6 +12,6 @@
   },
   "devDependencies": {
     "fast-xml-parser": "5.12.0",
-    "simple-icons": "16.38.1"
+    "simple-icons": "16.39.0"
   }
 }
