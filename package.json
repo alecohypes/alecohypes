@@ -11,7 +11,7 @@
     "validate": "node scripts/validate.mjs"
   },
   "devDependencies": {
-    "fast-xml-parser": "5.12.0",
+    "fast-xml-parser": "5.12.1",
     "simple-icons": "16.38.1"
   }
 }
