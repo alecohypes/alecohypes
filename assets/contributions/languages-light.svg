@@ -1,26 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="t d">
 <title id="t">alecohypes — languages</title>
-<desc id="d">TypeScript 65.3%, PHP 13.8%, Vue 12.3%, HTML 4.3%, JavaScript 2.0%, CSS 1.6%, Other 0.7%</desc>
+<desc id="d">TypeScript 69.1%, JavaScript 13.0%, Java 8.0%, Python 4.7%, HTML 3.7%, CSS 1.5%</desc>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <rect x="0.5" y="0.5" width="1199" height="229" rx="22" fill="#F7F9F8" stroke="#DCE3E0"/>
-<text x="48" y="54" class="mono" font-size="15" fill="#8A9590" letter-spacing="1">LANGUAGES · BY CODE SIZE · 26 REPOSITORIES OWNED OR CONTRIBUTED TO</text>
+<text x="48" y="54" class="mono" font-size="15" fill="#8A9590" letter-spacing="1">LANGUAGES · BY CODE SIZE · 5 REPOSITORIES OWNED OR CONTRIBUTED TO</text>
 <clipPath id="bar"><rect x="48" y="84" width="1104" height="14" rx="7"/></clipPath>
-<g clip-path="url(#bar)"><rect x="48.0" y="84" width="721.1" height="14" fill="#0B9A66"/><rect x="769.1" y="84" width="152.2" height="14" fill="#54B894"/><rect x="921.3" y="84" width="135.4" height="14" fill="#91D2BA"/><rect x="1056.6" y="84" width="47.8" height="14" fill="#56625D"/><rect x="1104.5" y="84" width="22.3" height="14" fill="#8A9590"/><rect x="1126.8" y="84" width="18.0" height="14" fill="#DCE3E0"/><rect x="1144.8" y="84" width="7.2" height="14" fill="#E6ECE9"/></g>
+<g clip-path="url(#bar)"><rect x="48.0" y="84" width="762.8" height="14" fill="#0B9A66"/><rect x="810.8" y="84" width="143.7" height="14" fill="#54B894"/><rect x="954.6" y="84" width="88.1" height="14" fill="#91D2BA"/><rect x="1042.6" y="84" width="51.5" height="14" fill="#56625D"/><rect x="1094.1" y="84" width="40.9" height="14" fill="#8A9590"/><rect x="1135.0" y="84" width="17.0" height="14" fill="#DCE3E0"/></g>
 <rect x="48" y="128" width="12" height="12" rx="3" fill="#0B9A66"/>
-<text x="70" y="140" font-size="17" fill="#0E1412">TypeScript <tspan class="mono" font-size="15" fill="#56625D">65.3%</tspan></text>
+<text x="70" y="140" font-size="17" fill="#0E1412">TypeScript <tspan class="mono" font-size="15" fill="#56625D">69.1%</tspan></text>
 <rect x="324" y="128" width="12" height="12" rx="3" fill="#54B894"/>
-<text x="346" y="140" font-size="17" fill="#0E1412">PHP <tspan class="mono" font-size="15" fill="#56625D">13.8%</tspan></text>
+<text x="346" y="140" font-size="17" fill="#0E1412">JavaScript <tspan class="mono" font-size="15" fill="#56625D">13.0%</tspan></text>
 <rect x="600" y="128" width="12" height="12" rx="3" fill="#91D2BA"/>
-<text x="622" y="140" font-size="17" fill="#0E1412">Vue <tspan class="mono" font-size="15" fill="#56625D">12.3%</tspan></text>
+<text x="622" y="140" font-size="17" fill="#0E1412">Java <tspan class="mono" font-size="15" fill="#56625D">8.0%</tspan></text>
 <rect x="876" y="128" width="12" height="12" rx="3" fill="#56625D"/>
-<text x="898" y="140" font-size="17" fill="#0E1412">HTML <tspan class="mono" font-size="15" fill="#56625D">4.3%</tspan></text>
+<text x="898" y="140" font-size="17" fill="#0E1412">Python <tspan class="mono" font-size="15" fill="#56625D">4.7%</tspan></text>
 <rect x="48" y="162" width="12" height="12" rx="3" fill="#8A9590"/>
-<text x="70" y="174" font-size="17" fill="#0E1412">JavaScript <tspan class="mono" font-size="15" fill="#56625D">2.0%</tspan></text>
+<text x="70" y="174" font-size="17" fill="#0E1412">HTML <tspan class="mono" font-size="15" fill="#56625D">3.7%</tspan></text>
 <rect x="324" y="162" width="12" height="12" rx="3" fill="#DCE3E0"/>
-<text x="346" y="174" font-size="17" fill="#0E1412">CSS <tspan class="mono" font-size="15" fill="#56625D">1.6%</tspan></text>
-<rect x="600" y="162" width="12" height="12" rx="3" fill="#E6ECE9"/>
-<text x="622" y="174" font-size="17" fill="#0E1412">Other <tspan class="mono" font-size="15" fill="#56625D">0.7%</tspan></text>
+<text x="346" y="174" font-size="17" fill="#0E1412">CSS <tspan class="mono" font-size="15" fill="#56625D">1.5%</tspan></text>
 </svg>
