@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Playwright">
+<title>Playwright</title>
+<style>text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
+<rect x="0.5" y="0.5" width="47" height="47" rx="11" fill="#15191B" stroke="#2A3033"/>
+<g transform="translate(12 12)">
+  <rect x="1" y="1" width="22" height="22" rx="5.28" fill="none" stroke="#E8ECEB" stroke-width="1.6"/>
+  <text x="12" y="12" dy="0.35em" text-anchor="middle" font-size="10.56" font-weight="700" fill="#E8ECEB" class="mono">P</text>
+</g>
+</svg>

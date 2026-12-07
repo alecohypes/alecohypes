@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="t d">
+<title id="t">Clinic Web Suite</title>
+<desc id="d">Professional · private. Institutional site, subscription plans page and service landing pages for a medical clinic. Stack: HTML, CSS, JavaScript, Next.js, Tailwind CSS, GSAP.</desc>
+<style>
+
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="1199" height="209" rx="20" fill="#F7F9F8" stroke="#DCE3E0"/>
+<rect x="0.5" y="40" width="4" height="130" rx="2" fill="#0B9A66"/>
+<text x="56" y="62" class="mono" font-size="16" fill="#8A9590" letter-spacing="1">03 · PROFESSIONAL · PRIVATE</text>
+<text x="54" y="110" font-size="40" font-weight="700" fill="#0E1412" letter-spacing="-1">Clinic Web Suite</text>
+<text x="1144" y="68" text-anchor="end" class="mono" font-size="17" fill="#0B9A66">SEO + structured data</text><text x="1144" y="98" text-anchor="end" class="mono" font-size="17" fill="#56625D">WhatsApp lead capture</text>
+<g transform="translate(56 156)"><rect width="69.47999999999999" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="34.739999999999995" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">HTML</text></g><g transform="translate(135.48 156)"><rect width="59.11" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="29.555" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">CSS</text></g><g transform="translate(204.58999999999997 156)"><rect width="131.7" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="65.85" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">JavaScript</text></g><g transform="translate(346.28999999999996 156)"><rect width="100.59" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="50.295" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">Next.js</text></g><g transform="translate(456.88 156)"><rect width="152.44" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="76.22" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">Tailwind CSS</text></g><g transform="translate(619.3199999999999 156)"><rect width="69.47999999999999" height="34" rx="17" fill="#EEF2F0" stroke="#DCE3E0"/><text x="34.739999999999995" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#56625D">GSAP</text></g>
+</svg>
