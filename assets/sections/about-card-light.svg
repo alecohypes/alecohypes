@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="538" viewBox="0 0 1200 538" role="img" aria-labelledby="t d">
-<title id="t">About me</title>
-<desc id="d">// about.ts const gabriel = {   role: 'Full Stack Developer',   education: 'Computer Engineering',   currently: 'Health plan platform — API, 4 portals, Android, AWS',   backend: ['NestJS', 'Laravel', 'PostgreSQL'],   frontend: ['Vue 3', 'React', 'Next.js'],   mobile: 'Capacitor + Android',   habits: ['small PRs', 'tests + CI', 'secure by default'],   ai: 'Claude Code in the daily workflow', };</desc>
+<title id="t">Sobre mim</title>
+<desc id="d">// sobre.ts const gabriel = {   cargo: 'Desenvolvedor Full Stack',   formacao: 'Engenharia da Computação',   agora: 'Plataforma de saúde — API, 4 portais, Android, AWS',   backend: ['NestJS', 'Laravel', 'PostgreSQL'],   frontend: ['Vue 3', 'React', 'Next.js'],   mobile: 'Capacitor + Android',   habitos: ['PRs pequenos', 'testes + CI', 'segurança por padrão'],   ia: 'Claude Code no dia a dia', };</desc>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -29,12 +29,12 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
     <rect width="150" height="42" rx="8" fill="#FBFCFF"/>
     <rect x="14" y="13" width="16" height="16" rx="3" fill="#3178C6"/>
     <text x="22" y="25.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#FFFFFF">TS</text>
-    <text x="40" y="26" class="mono" font-size="15" fill="#111633">about.ts</text>
+    <text x="40" y="26" class="mono" font-size="15" fill="#111633">sobre.ts</text>
   </g>
   <text x="1172" y="33" text-anchor="end" class="mono" font-size="14" fill="#8A93B2">TypeScript · UTF-8</text>
   <g class="ln" style="animation-delay:0.15s">
   <text x="44" y="108" class="mono" font-size="16" fill="#8A93B2" text-anchor="end">1</text>
-  <text x="74" y="108" class="mono" font-size="21" xml:space="preserve"><tspan fill="#8A93B2" font-style="italic">// about.ts</tspan></text>
+  <text x="74" y="108" class="mono" font-size="21" xml:space="preserve"><tspan fill="#8A93B2" font-style="italic">// sobre.ts</tspan></text>
 </g>
 <g class="ln" style="animation-delay:0.26s">
   <text x="44" y="144" class="mono" font-size="16" fill="#8A93B2" text-anchor="end">2</text>
@@ -42,15 +42,15 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
 </g>
 <g class="ln" style="animation-delay:0.37s">
   <text x="44" y="180" class="mono" font-size="16" fill="#8A93B2" text-anchor="end">3</text>
-  <text x="74" y="180" class="mono" font-size="21" xml:space="preserve"><tspan fill="#0E7490">  role</tspan><tspan fill="#0369A1">: </tspan><tspan fill="#15803D">'Full Stack Developer'</tspan><tspan fill="#0369A1">,</tspan></text>
+  <text x="74" y="180" class="mono" font-size="21" xml:space="preserve"><tspan fill="#0E7490">  cargo</tspan><tspan fill="#0369A1">: </tspan><tspan fill="#15803D">'Desenvolvedor Full Stack'</tspan><tspan fill="#0369A1">,</tspan></text>
 </g>
 <g class="ln" style="animation-delay:0.48s">
   <text x="44" y="216" class="mono" font-size="16" fill="#8A93B2" text-anchor="end">4</text>
-  <text x="74" y="216" class="mono" font-size="21" xml:space="preserve"><tspan fill="#0E7490">  education</tspan><tspan fill="#0369A1">: </tspan><tspan fill="#15803D">'Computer Engineering'</tspan><tspan fill="#0369A1">,</tspan></text>
+  <text x="74" y="216" class="mono" font-size="21" xml:space="preserve"><tspan fill="#0E7490">  formacao</tspan><tspan fill="#0369A1">: </tspan><tspan fill="#15803D">'Engenharia da Computação'</tspan><tspan fill="#0369A1">,</tspan></text>
 </g>
 <g class="ln" style="animation-delay:0.59s">
   <text x="44" y="252" class="mono" font-size="16" fill="#8A93B2" text-anchor="end">5</text>
-  <text x="74" y="252" class="mono" font-size="21" xml:space="preserve"><tspan fill="#0E7490">  currently</tspan><tspan fill="#0369A1">: </tspan><tspan fill="#15803D">'Health plan platform — API, 4 portals, Android, AWS'</tspan><tspan fill="#0369A1">,</tspan></text>
+  <text x="74" y="252" class="mono" font-size="21" xml:space="preserve"><tspan fill="#0E7490">  agora</tspan><tspan fill="#0369A1">: </tspan><tspan fill="#15803D">'Plataforma de saúde — API, 4 portais, Android, AWS'</tspan><tspan fill="#0369A1">,</tspan></text>
 </g>
 <g class="ln" style="animation-delay:0.70s">
   <text x="44" y="288" class="mono" font-size="16" fill="#8A93B2" text-anchor="end">6</text>
@@ -66,11 +66,11 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
 </g>
 <g class="ln" style="animation-delay:1.03s">
   <text x="44" y="396" class="mono" font-size="16" fill="#8A93B2" text-anchor="end">9</text>
-  <text x="74" y="396" class="mono" font-size="21" xml:space="preserve"><tspan fill="#0E7490">  habits</tspan><tspan fill="#0369A1">: [</tspan><tspan fill="#15803D">'small PRs'</tspan><tspan fill="#0369A1">, </tspan><tspan fill="#15803D">'tests + CI'</tspan><tspan fill="#0369A1">, </tspan><tspan fill="#15803D">'secure by default'</tspan><tspan fill="#0369A1">],</tspan></text>
+  <text x="74" y="396" class="mono" font-size="21" xml:space="preserve"><tspan fill="#0E7490">  habitos</tspan><tspan fill="#0369A1">: [</tspan><tspan fill="#15803D">'PRs pequenos'</tspan><tspan fill="#0369A1">, </tspan><tspan fill="#15803D">'testes + CI'</tspan><tspan fill="#0369A1">, </tspan><tspan fill="#15803D">'segurança por padrão'</tspan><tspan fill="#0369A1">],</tspan></text>
 </g>
 <g class="ln" style="animation-delay:1.14s">
   <text x="44" y="432" class="mono" font-size="16" fill="#8A93B2" text-anchor="end">10</text>
-  <text x="74" y="432" class="mono" font-size="21" xml:space="preserve"><tspan fill="#0E7490">  ai</tspan><tspan fill="#0369A1">: </tspan><tspan fill="#15803D">'Claude Code in the daily workflow'</tspan><tspan fill="#0369A1">,</tspan></text>
+  <text x="74" y="432" class="mono" font-size="21" xml:space="preserve"><tspan fill="#0E7490">  ia</tspan><tspan fill="#0369A1">: </tspan><tspan fill="#15803D">'Claude Code no dia a dia'</tspan><tspan fill="#0369A1">,</tspan></text>
 </g>
 <g class="ln" style="animation-delay:1.25s">
   <text x="44" y="468" class="mono" font-size="16" fill="#8A93B2" text-anchor="end">11</text>

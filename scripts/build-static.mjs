@@ -102,11 +102,11 @@ function banner(t) {
 
   const tw = typewriter({
     phrases: [
-      'building REST APIs with NestJS and Laravel',
-      'shipping Vue and React portals',
-      'packaging Android apps with Capacitor',
-      'automating CI/CD with GitHub Actions',
-      'modeling data in PostgreSQL',
+      'criando APIs REST com NestJS e Laravel',
+      'entregando portais em Vue e React',
+      'publicando apps Android com Capacitor',
+      'automatizando CI/CD com GitHub Actions',
+      'modelando dados em PostgreSQL',
     ],
     x: 112,
     y: 318,
@@ -168,7 +168,7 @@ ${[0, 1, 2, 3, 4].map((k) => `.f${k} { animation-delay: ${(-k * 0.6).toFixed(1)}
 <circle r="5" fill="${t.warm[0]}"><animateMotion dur="9s" repeatCount="indefinite" path="M${ox - 190},${oy + 150} a190,44 0 1,0 380,0 a190,44 0 1,0 -380,0"/></circle>
 ${cubes}
 <g class="in1">
-  <text x="84" y="126" class="mono" font-size="19" fill="${t.muted}"><tspan fill="${t.aurora[2]}">&gt;</tspan> hello world, I'm</text>
+  <text x="84" y="126" class="mono" font-size="19" fill="${t.muted}"><tspan fill="${t.aurora[2]}">&gt;</tspan> olá, mundo! eu sou</text>
 </g>
 <g class="in2">
   <text x="78" y="214" font-size="84" font-weight="800" fill="url(#name)" letter-spacing="-3">${esc(PROFILE.name)}</text>
@@ -186,7 +186,7 @@ ${cubes}
     width: W,
     height: H,
     title: `${PROFILE.name} — ${PROFILE.role} | ${PROFILE.track}`,
-    desc: 'Animated banner: name in an aurora gradient, a typing line with focus areas and floating isometric cubes.',
+    desc: 'Banner animado: nome em gradiente aurora, linha digitando as áreas de atuação e cubos isométricos flutuando.',
     style,
     body,
   });
@@ -212,7 +212,7 @@ function sectionHeader(label, t) {
 @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
 .grow { transform-box: fill-box; transform-origin: left; animation: grow 1.2s cubic-bezier(.2,.8,.2,1) backwards; }
 @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }`;
-  return svgDoc({ width: W, height: H, title: label, desc: `Section heading: ${label}`, style, body });
+  return svgDoc({ width: W, height: H, title: label, desc: `Título de seção: ${label}`, style, body });
 }
 
 // ---------------------------------------------------------------- about card
@@ -252,7 +252,7 @@ function aboutCard(t) {
     <rect width="150" height="42" rx="8" fill="${c.bg}"/>
     <rect x="14" y="13" width="16" height="16" rx="3" fill="#3178C6"/>
     <text x="22" y="25.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#FFFFFF">TS</text>
-    <text x="40" y="26" class="mono" font-size="15" fill="${t.text}">about.ts</text>
+    <text x="40" y="26" class="mono" font-size="15" fill="${t.text}">sobre.ts</text>
   </g>
   <text x="${W - 28}" y="33" text-anchor="end" class="mono" font-size="14" fill="${t.faint}">TypeScript · UTF-8</text>
   ${lines}
@@ -265,7 +265,7 @@ function aboutCard(t) {
 .caret { animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }`;
   const plain = ABOUT_CODE.map((l) => l.map(([, v]) => v).join('')).join(' ');
-  return svgDoc({ width: W, height: H, title: 'About me', desc: plain, style, body });
+  return svgDoc({ width: W, height: H, title: 'Sobre mim', desc: plain, style, body });
 }
 
 // ---------------------------------------------------------------- stack tiles
@@ -473,13 +473,13 @@ function footer(t) {
 <g class="wb">${flip(w1)} fill="url(#wave)" fill-opacity="${dark ? 0.3 : 0.25}"/></g>
 <g class="wm">${flip(w2)} fill="url(#wave)" fill-opacity="${dark ? 0.55 : 0.45}"/></g>
 <g class="wf">${flip(w3)} fill="url(#wave)" fill-opacity="0.9"/></g>
-<text x="${W / 2}" y="${H - 22}" text-anchor="middle" class="mono" font-size="15" fill="#FFFFFF" fill-opacity="0.95">thanks for stopping by — generated with Node.js and GitHub Actions</text>`;
+<text x="${W / 2}" y="${H - 22}" text-anchor="middle" class="mono" font-size="15" fill="#FFFFFF" fill-opacity="0.95">obrigado pela visita — gerado com Node.js e GitHub Actions</text>`;
   const style = `
 .wb { animation: slide 20s linear infinite; }
 .wm { animation: slide 14s linear infinite reverse; }
 .wf { animation: slide 28s linear infinite; }
 @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-${W}px); } }`;
-  return svgDoc({ width: W, height: H, title: 'Footer', desc: 'Animated aurora waves closing the profile.', style, body });
+  return svgDoc({ width: W, height: H, title: 'Rodapé', desc: 'Ondas aurora animadas fechando o perfil.', style, body });
 }
 
 // ---------------------------------------------------------------- contact button
@@ -492,7 +492,7 @@ function button(label, t) {
 <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="26" fill="${t.page}" fill-opacity="0.82"/>
 <path transform="translate(24 16) scale(1)" fill="${t.text}" d="${gh.path}"/>
 <text x="62" y="34.5" class="mono" font-size="18" font-weight="600" fill="${t.text}">${esc(label)}</text>`;
-  return svgDoc({ width: W, height: H, title: label, desc: `Link button: ${label}`, body });
+  return svgDoc({ width: W, height: H, title: label, desc: `Botão de link: ${label}`, body });
 }
 
 // ---------------------------------------------------------------- run
