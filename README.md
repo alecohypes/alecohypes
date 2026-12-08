@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <b>Junior full stack developer</b> · Computer Engineering student · web, mobile, APIs and cloud
+  <b>Full stack developer</b> · Computer Engineering student · web, mobile, APIs and cloud
 </p>
 
 <picture>
