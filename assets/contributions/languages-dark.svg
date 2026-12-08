@@ -1,24 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
 <title id="t">alecohypes — languages</title>
 <desc id="d">TypeScript 69.1%, JavaScript 13.0%, Java 8.0%, Python 4.7%, HTML 3.7%, CSS 1.5%</desc>
 <style>
-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+.arc { animation: fadein 0.8s ease-out backwards; }
+@keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+.bar { transform-box: fill-box; transform-origin: left; animation: grow 1s cubic-bezier(.2,.8,.2,1) backwards; }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
-<rect x="0.5" y="0.5" width="1199" height="229" rx="22" fill="#111416" stroke="#252B2E"/>
-<text x="48" y="54" class="mono" font-size="15" fill="#5A6366" letter-spacing="1">LANGUAGES · BY CODE SIZE · 5 REPOSITORIES OWNED OR CONTRIBUTED TO</text>
-<clipPath id="bar"><rect x="48" y="84" width="1104" height="14" rx="7"/></clipPath>
-<g clip-path="url(#bar)"><rect x="48.0" y="84" width="762.8" height="14" fill="#3DDC97"/><rect x="810.8" y="84" width="143.7" height="14" fill="#2B9A6A"/><rect x="954.6" y="84" width="88.1" height="14" fill="#1B6344"/><rect x="1042.6" y="84" width="51.5" height="14" fill="#8B9497"/><rect x="1094.1" y="84" width="40.9" height="14" fill="#5A6366"/><rect x="1135.0" y="84" width="17.0" height="14" fill="#252B2E"/></g>
-<rect x="48" y="128" width="12" height="12" rx="3" fill="#3DDC97"/>
-<text x="70" y="140" font-size="17" fill="#ECEFEE">TypeScript <tspan class="mono" font-size="15" fill="#8B9497">69.1%</tspan></text>
-<rect x="324" y="128" width="12" height="12" rx="3" fill="#2B9A6A"/>
-<text x="346" y="140" font-size="17" fill="#ECEFEE">JavaScript <tspan class="mono" font-size="15" fill="#8B9497">13.0%</tspan></text>
-<rect x="600" y="128" width="12" height="12" rx="3" fill="#1B6344"/>
-<text x="622" y="140" font-size="17" fill="#ECEFEE">Java <tspan class="mono" font-size="15" fill="#8B9497">8.0%</tspan></text>
-<rect x="876" y="128" width="12" height="12" rx="3" fill="#8B9497"/>
-<text x="898" y="140" font-size="17" fill="#ECEFEE">Python <tspan class="mono" font-size="15" fill="#8B9497">4.7%</tspan></text>
-<rect x="48" y="162" width="12" height="12" rx="3" fill="#5A6366"/>
-<text x="70" y="174" font-size="17" fill="#ECEFEE">HTML <tspan class="mono" font-size="15" fill="#8B9497">3.7%</tspan></text>
-<rect x="324" y="162" width="12" height="12" rx="3" fill="#252B2E"/>
-<text x="346" y="174" font-size="17" fill="#ECEFEE">CSS <tspan class="mono" font-size="15" fill="#8B9497">1.5%</tspan></text>
+<defs>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+  <clipPath id="card"><rect width="1200" height="300" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1200" height="300" fill="#0E1322"/>
+  <g filter="url(#glow)" opacity="0.3"><circle cx="170" cy="160" r="140" fill="#2563EB"/><circle cx="1100" cy="40" r="140" fill="#7C3AED"/></g>
+</g>
+<rect x="1" y="1" width="1198" height="298" rx="23" fill="none" stroke="#232B45" stroke-width="1.5"/>
+<text x="48" y="52" class="mono" font-size="15" fill="#9AA4C7" letter-spacing="1.5">LANGUAGES</text>
+<circle cx="170" cy="162" r="82" fill="none" stroke="#1A2138" stroke-width="28"/>
+<circle class="arc" style="animation-delay:0.00s" cx="170" cy="162" r="82" fill="none" stroke="#3178C6" stroke-width="28" stroke-dasharray="353 515.2" stroke-dashoffset="0" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.12s" cx="170" cy="162" r="82" fill="none" stroke="#F1E05A" stroke-width="28" stroke-dasharray="64.1 515.2" stroke-dashoffset="-356" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.24s" cx="170" cy="162" r="82" fill="none" stroke="#B07219" stroke-width="28" stroke-dasharray="38.1 515.2" stroke-dashoffset="-423.1" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.36s" cx="170" cy="162" r="82" fill="none" stroke="#3572A5" stroke-width="28" stroke-dasharray="21 515.2" stroke-dashoffset="-464.2" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.48s" cx="170" cy="162" r="82" fill="none" stroke="#E34C26" stroke-width="28" stroke-dasharray="16.1 515.2" stroke-dashoffset="-488.2" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.60s" cx="170" cy="162" r="82" fill="none" stroke="#663399" stroke-width="28" stroke-dasharray="4.9 515.2" stroke-dashoffset="-507.3" transform="rotate(-90 170 162)"/>
+<text x="170" y="164" text-anchor="middle" font-size="30" font-weight="800" fill="#EEF1FF">69%</text>
+<text x="170" y="186" text-anchor="middle" class="mono" font-size="13" fill="#9AA4C7">TypeScript</text>
+<circle cx="337" cy="86" r="7" fill="#3178C6"/>
+<text x="354" y="92" font-size="18" font-weight="600" fill="#EEF1FF">TypeScript</text>
+<text x="710" y="92" text-anchor="end" class="mono" font-size="15" fill="#9AA4C7">69.1%</text>
+<rect x="330" y="102" width="380" height="7" rx="3.5" fill="#1A2138"/>
+<rect class="bar" style="animation-delay:0.20s" x="330" y="102" width="262.6" height="7" rx="3.5" fill="#3178C6"/>
+<circle cx="337" cy="132" r="7" fill="#F1E05A"/>
+<text x="354" y="138" font-size="18" font-weight="600" fill="#EEF1FF">JavaScript</text>
+<text x="710" y="138" text-anchor="end" class="mono" font-size="15" fill="#9AA4C7">13.0%</text>
+<rect x="330" y="148" width="380" height="7" rx="3.5" fill="#1A2138"/>
+<rect class="bar" style="animation-delay:0.30s" x="330" y="148" width="49.5" height="7" rx="3.5" fill="#F1E05A"/>
+<circle cx="337" cy="178" r="7" fill="#B07219"/>
+<text x="354" y="184" font-size="18" font-weight="600" fill="#EEF1FF">Java</text>
+<text x="710" y="184" text-anchor="end" class="mono" font-size="15" fill="#9AA4C7">8.0%</text>
+<rect x="330" y="194" width="380" height="7" rx="3.5" fill="#1A2138"/>
+<rect class="bar" style="animation-delay:0.40s" x="330" y="194" width="30.3" height="7" rx="3.5" fill="#B07219"/>
+<circle cx="777" cy="86" r="7" fill="#3572A5"/>
+<text x="794" y="92" font-size="18" font-weight="600" fill="#EEF1FF">Python</text>
+<text x="1150" y="92" text-anchor="end" class="mono" font-size="15" fill="#9AA4C7">4.7%</text>
+<rect x="770" y="102" width="380" height="7" rx="3.5" fill="#1A2138"/>
+<rect class="bar" style="animation-delay:0.50s" x="770" y="102" width="17.7" height="7" rx="3.5" fill="#3572A5"/>
+<circle cx="777" cy="132" r="7" fill="#E34C26"/>
+<text x="794" y="138" font-size="18" font-weight="600" fill="#EEF1FF">HTML</text>
+<text x="1150" y="138" text-anchor="end" class="mono" font-size="15" fill="#9AA4C7">3.7%</text>
+<rect x="770" y="148" width="380" height="7" rx="3.5" fill="#1A2138"/>
+<rect class="bar" style="animation-delay:0.60s" x="770" y="148" width="14.1" height="7" rx="3.5" fill="#E34C26"/>
+<circle cx="777" cy="178" r="7" fill="#663399"/>
+<text x="794" y="184" font-size="18" font-weight="600" fill="#EEF1FF">CSS</text>
+<text x="1150" y="184" text-anchor="end" class="mono" font-size="15" fill="#9AA4C7">1.5%</text>
+<rect x="770" y="194" width="380" height="7" rx="3.5" fill="#1A2138"/>
+<rect class="bar" style="animation-delay:0.70s" x="770" y="194" width="5.9" height="7" rx="3.5" fill="#663399"/>
+<text x="48" y="282" class="mono" font-size="12.5" fill="#5F6A8F">By code size across 5 repositories I own or contributed to (whole repositories, not only my lines).</text>
 </svg>
