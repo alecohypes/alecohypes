@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Vitest">
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Vitest">
 <title>Vitest</title>
-<style>text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
-<rect x="0.5" y="0.5" width="47" height="47" rx="11" fill="#15191B" stroke="#2A3033"/>
-<path transform="translate(12 12) scale(1)" fill="#00FF74" d="M11.545 23.3a.613.613 0 0 1-.895.197L.252 15.936A.61.61 0 0 1 0 15.439V6.325c0-.502.569-.792.975-.497l6.358 4.624c.594.433 1.432.25 1.793-.39L14.393.7a.62.62 0 0 1 .535-.314h8.455a.613.613 0 0 1 .537.916z"/>
+<style>text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161C33"/><stop offset="1" stop-color="#0B0F1F"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0" r="0.9"><stop offset="0" stop-color="#00FF74" stop-opacity="0.45"/><stop offset="1" stop-color="#00FF74" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="62" height="62" rx="16" fill="url(#bg)"/>
+<rect x="1" y="1" width="62" height="62" rx="16" fill="url(#glow)"/>
+<rect x="1" y="1" width="62" height="62" rx="16" fill="none" stroke="#00FF74" stroke-opacity="0.55" stroke-width="1.5"/>
+<path transform="translate(18 18) scale(1.1666666666666667)" fill="#00FF74" d="M11.545 23.3a.613.613 0 0 1-.895.197L.252 15.936A.61.61 0 0 1 0 15.439V6.325c0-.502.569-.792.975-.497l6.358 4.624c.594.433 1.432.25 1.793-.39L14.393.7a.62.62 0 0 1 .535-.314h8.455a.613.613 0 0 1 .537.916z"/>
 </svg>
