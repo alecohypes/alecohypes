@@ -95,7 +95,7 @@ function banner(t) {
   const cubes = cells
     .map(({ i, j, h }) => {
       const { x, y } = isoPoint(i, j, s, ox, oy);
-      const top = mix([...t.aurora, t.warm[0]], (i + j) / (2 * (N - 1)));
+      const top = mix([t.warm[0], ...t.aurora], (i + j) / (2 * (N - 1)));
       return `<g class="f f${(i + j) % 5}">${isoBlock({ x, y, s, h, top, left: shade(top, dark ? -0.22 : -0.1), right: shade(top, dark ? -0.42 : -0.24), gap: 0.1 })}</g>`;
     })
     .join('\n');
@@ -154,8 +154,8 @@ ${[0, 1, 2, 3, 4].map((k) => `.f${k} { animation-delay: ${(-k * 0.6).toFixed(1)}
 
   const body = `<defs>
   ${gradient('bg', dark ? ['#0A0E1E', '#0D1117'] : ['#F5F3FF', '#FFFFFF'], { x2: 0, y2: 1 })}
-  ${gradient('name', [...t.aurora, t.warm[0]], { animate: 8 })}
-  ${gradient('wave', [...t.aurora, t.warm[0]], { animate: 10 })}
+  ${gradient('name', [t.warm[0], ...t.aurora], { animate: 8 })}
+  ${gradient('wave', [t.warm[0], ...t.aurora], { animate: 10 })}
   ${gradient('line', [t.aurora[0], t.aurora[2], t.warm[0]])}
   <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
   <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="${dark ? '#FFFFFF' : '#1E1B4B'}" fill-opacity="${dark ? 0.07 : 0.07}"/></pattern>
@@ -200,7 +200,7 @@ function sectionHeader(label, t) {
   const textW = label.length * 36 * 0.5;
   const cube = isoBlock({ x: 24, y: 14, s: 24, h: 16, top: t.aurora[1], left: t.aurora[0], right: shade(t.aurora[0], -0.35), gap: 0 });
   const body = `<defs>
-  ${gradient('txt', [...t.aurora, t.warm[0]], { animate: 9 })}
+  ${gradient('txt', [t.warm[0], ...t.aurora], { animate: 9 })}
   ${gradient('rule', [t.aurora[2], t.aurora[0]])}
   <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="${t.aurora[1]}" stop-opacity="0.9"/><stop offset="1" stop-color="${t.aurora[0]}" stop-opacity="0"/></linearGradient>
 </defs>
@@ -235,7 +235,7 @@ function aboutCard(t) {
   const caretX = 74 + lastLen * 21 * 0.6 + 4;
   const caretY = top + (ABOUT_CODE.length - 1) * LH;
   const body = `<defs>
-  ${gradient('edge', [...t.aurora, t.warm[0]], { animate: 10 })}
+  ${gradient('edge', [t.warm[0], ...t.aurora], { animate: 10 })}
   <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
   <clipPath id="win"><rect x="0" y="0" width="${W}" height="${H}" rx="20"/></clipPath>
 </defs>
@@ -468,7 +468,7 @@ function footer(t) {
   const w1 = wavePath({ width: W, base: 84, amp: 14, period: 600, toY: H });
   const w2 = wavePath({ width: W, base: 98, amp: 10, period: 400, phase: 1.1, toY: H });
   const w3 = wavePath({ width: W, base: 110, amp: 8, period: 300, phase: 2.4, toY: H });
-  const body = `<defs>${gradient('wave', [...t.aurora, t.warm[0]], { animate: 10 })}</defs>
+  const body = `<defs>${gradient('wave', [t.warm[0], ...t.aurora], { animate: 10 })}</defs>
 <rect width="${W}" height="${H}" fill="${t.page}"/>
 <g class="wb">${flip(w1)} fill="url(#wave)" fill-opacity="${dark ? 0.3 : 0.25}"/></g>
 <g class="wm">${flip(w2)} fill="url(#wave)" fill-opacity="${dark ? 0.55 : 0.45}"/></g>
@@ -487,7 +487,7 @@ function button(label, t) {
   const W = Math.round(textWidth(label, 18, { mono: true }) + 96);
   const H = 56;
   const gh = SI.get('github');
-  const body = `<defs>${gradient('bg', [...t.aurora, t.warm[0]], { animate: 6 })}</defs>
+  const body = `<defs>${gradient('bg', [t.warm[0], ...t.aurora], { animate: 6 })}</defs>
 <rect width="${W}" height="${H}" rx="28" fill="url(#bg)"/>
 <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="26" fill="${t.page}" fill-opacity="0.82"/>
 <path transform="translate(24 16) scale(1)" fill="${t.text}" d="${gh.path}"/>

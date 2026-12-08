@@ -80,7 +80,7 @@ ${Array.from({ length: 54 }, (_, k) => `.w${k} { animation-delay: ${(k * 0.035).
   ${gradient('g2', [t.aurora[2], t.aurora[3]])}
   ${gradient('g3', [t.warm[1], t.warm[0]])}
   ${gradient('g4', [t.aurora[1], t.aurora[0]])}
-  ${gradient('title', [...t.aurora, t.warm[0]], { animate: 9 })}
+  ${gradient('title', [t.warm[0], ...t.aurora], { animate: 9 })}
   ${gradient('legend', t.ramp)}
   <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="${t.faint}" fill-opacity="0.18"/></pattern>
   <clipPath id="card"><rect width="${W}" height="${H}" rx="24"/></clipPath>
@@ -157,7 +157,7 @@ export function statsCard(m, t) {
   const body = `<defs>
   ${glowFilter(60)}
   ${defs}
-  ${gradient('title', [...t.aurora, t.warm[0]], { animate: 9 })}
+  ${gradient('title', [t.warm[0], ...t.aurora], { animate: 9 })}
   <clipPath id="card"><rect width="${W}" height="${H}" rx="24"/></clipPath>
 </defs>
 <g clip-path="url(#card)">
