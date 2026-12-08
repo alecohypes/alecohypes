@@ -1,6 +1,5 @@
 // Renderers for the data-driven cards. Pure functions of the metrics object and a theme.
 import { esc, svgDoc, shade, mix, gradient, fmt } from './theme.mjs';
-import { isoBlock, isoPoint } from './iso.mjs';
 
 const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -19,16 +18,25 @@ function glowBlobs(t, list, opacity) {
 const glowFilter = (sd) => `<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="${sd}"/></filter>`;
 
 // ---------------------------------------------------------------- 3D chart
+// Oblique projection: weeks run left to right with a shallow slope and weekdays recede
+// towards the viewer, so 53 weeks fill the card as a wide slab instead of a thin
+// diagonal ribbon. Visible faces are top, front (+weekday) and right (+week).
 export function chart3d(m, t) {
   const W = 1200;
-  const H = 780;
-  const s = 17;
-  const ox = 236;
-  const oy = 214;
-  const maxH = 96;
+  const H = 730;
+  const A = [17.6, 2.2]; // one week step
+  const B = [-5.6, 12.6]; // one weekday step
+  const ox = 156;
+  const oy = 352;
+  const maxH = 132;
+  const GAP = 0.14;
   const dark = t.name === 'dark';
   const days = m.days;
   const max = Math.max(1, ...days.map((d) => d.count));
+
+  const P = (i, j) => [ox + i * A[0] + j * B[0], oy + i * A[1] + j * B[1]];
+  const pts = (list) => list.map(([x, y]) => `${r1(x)},${r1(y)}`).join(' ');
+  const up = ([x, y], h) => [x, y - h];
 
   const cells = [];
   let week = 0;
@@ -36,46 +44,76 @@ export function chart3d(m, t) {
     if (idx > 0 && d.weekday === 0) week++;
     cells.push({ ...d, i: week, j: d.weekday });
   });
-  cells.sort((a, b) => a.i + a.j - (b.i + b.j) || a.i - b.i);
+  const weeks = week + 1;
+  // Back to front: rows further away (small weekday) first, then left to right.
+  cells.sort((a, b) => a.j - b.j || a.i - b.i);
 
-  const blocks = cells
-    .map((c) => {
-      const { x, y } = isoPoint(c.i, c.j, s, ox, oy);
-      const ratio = Math.sqrt(c.count / max);
-      const h = c.count > 0 ? 6 + (maxH - 6) * ratio : 0;
-      const top = c.count > 0 ? mix(t.ramp, ratio) : t.empty;
-      const shape = isoBlock({
-        x, y, s, h, top,
-        left: shade(top, dark ? -0.3 : -0.18),
-        right: shade(top, dark ? -0.5 : -0.32),
-        gap: 0.16,
-      });
-      const label = `${c.date}: ${c.count} contribution${c.count === 1 ? '' : 's'}`;
-      return c.count > 0 ? `<g class="w w${c.i}"><title>${label}</title>${shape}</g>` : `<g><title>${label}</title>${shape}</g>`;
-    })
-    .join('\n');
+  const block = (c) => {
+    const g0 = GAP / 2;
+    const g1 = 1 - GAP / 2;
+    const p00 = P(c.i + g0, c.j + g0);
+    const p10 = P(c.i + g1, c.j + g0);
+    const p11 = P(c.i + g1, c.j + g1);
+    const p01 = P(c.i + g0, c.j + g1);
+    const ratio = Math.sqrt(c.count / max);
+    const h = c.count > 0 ? 8 + (maxH - 8) * ratio : 0;
+    const top = c.count > 0 ? mix(t.ramp, ratio) : dark ? '#1F2742' : '#E3E8F4';
+    let s = '';
+    if (h > 0) {
+      s += `<polygon points="${pts([p01, p11, up(p11, h), up(p01, h)])}" fill="${shade(top, dark ? -0.28 : -0.16)}"/>`;
+      s += `<polygon points="${pts([p10, p11, up(p11, h), up(p10, h)])}" fill="${shade(top, dark ? -0.46 : -0.3)}"/>`;
+    }
+    s += `<polygon points="${pts([up(p00, h), up(p10, h), up(p11, h), up(p01, h)])}" fill="${top}"/>`;
+    const label = `${c.date}: ${c.count} contribution${c.count === 1 ? '' : 's'}`;
+    return c.count > 0 ? `<g class="w w${c.i}"><title>${label}</title>${s}</g>` : `<g><title>${label}</title>${s}</g>`;
+  };
+
+  // Solid base slab under the whole calendar.
+  const T = 14;
+  const pad = 0.35;
+  const c00 = P(-pad, -pad);
+  const c10 = P(weeks + pad, -pad);
+  const c11 = P(weeks + pad, 7 + pad);
+  const c01 = P(-pad, 7 + pad);
+  const down = ([x, y]) => [x, y + T];
+  const slab = `<polygon points="${pts([c01, c11, down(c11), down(c01)])}" fill="${dark ? '#0A0F1F' : '#DCE2F2'}"/>
+<polygon points="${pts([c10, c11, down(c11), down(c10)])}" fill="${dark ? '#070B17' : '#CBD3EA'}"/>
+<polygon points="${pts([c00, c10, c11, c01])}" fill="${dark ? '#0F1424' : '#F7F8FD'}" stroke="${t.border}" stroke-width="1"/>`;
+  const shadow = `<ellipse cx="${r1((c01[0] + c11[0]) / 2)}" cy="${r1(c11[1] + 26)}" rx="520" ry="26" fill="${dark ? '#000000' : '#1E1B4B'}" fill-opacity="${dark ? 0.45 : 0.08}" filter="url(#soft)"/>`;
 
   const seen = new Set();
   const months = cells
     .filter((c) => Number(c.date.slice(8, 10)) <= 7 && !seen.has(c.date.slice(0, 7)) && seen.add(c.date.slice(0, 7)))
     .map((c) => {
-      const p = isoPoint(c.i + 0.5, 7.9, s, ox, oy);
-      return `<text x="${r1(p.x)}" y="${r1(p.y)}" class="mono" font-size="13" fill="${t.faint}" text-anchor="middle">${MONTHS[Number(c.date.slice(5, 7)) - 1]}</text>`;
+      const [x, y] = P(c.i + 0.5, 7 + pad);
+      return `<text x="${r1(x - 4)}" y="${r1(y + T + 24)}" class="mono" font-size="13" fill="${t.muted}" text-anchor="middle">${MONTHS[Number(c.date.slice(5, 7)) - 1]}</text>`;
+    })
+    .join('');
+  const weekdays = [
+    [1, 'Mon'],
+    [3, 'Wed'],
+    [5, 'Fri'],
+  ]
+    .map(([j, l]) => {
+      const [x, y] = P(-pad, j + 0.5);
+      return `<text x="${r1(x - 10)}" y="${r1(y + 4)}" class="mono" font-size="12" fill="${t.faint}" text-anchor="end">${l}</text>`;
     })
     .join('');
 
-  const rightX = W - 56;
-  const stat = (y, value, unit, label, gid) =>
-    `<text x="${rightX}" y="${y}" text-anchor="end" font-size="40" font-weight="800" fill="url(#${gid})" letter-spacing="-1">${value}${unit ? `<tspan font-size="20" font-weight="600" fill="${t.muted}"> ${unit}</tspan>` : ''}</text>
-<text x="${rightX}" y="${y + 25}" text-anchor="end" class="mono" font-size="14" fill="${t.muted}">${esc(label)}</text>`;
+  const statBlock = (x, value, unit, label, gid) => `<g transform="translate(${x} 160)">
+  <text y="0" font-size="40" font-weight="800" fill="url(#${gid})" letter-spacing="-1">${value}${unit ? `<tspan font-size="19" font-weight="600" fill="${t.muted}"> ${unit}</tspan>` : ''}</text>
+  <text y="26" class="mono" font-size="14" fill="${t.muted}">${esc(label)}</text>
+</g>`;
+  const plural = (n, w) => `${w}${n === 1 ? '' : 's'}`;
 
   const style = `
 .w { animation: rise 0.9s cubic-bezier(.2,.8,.2,1) backwards; }
-${Array.from({ length: 54 }, (_, k) => `.w${k} { animation-delay: ${(k * 0.035).toFixed(3)}s; }`).join('\n')}
-@keyframes rise { from { transform: translateY(24px); } to { transform: translateY(0); } }`;
+${Array.from({ length: 54 }, (_, k) => `.w${k} { animation-delay: ${(k * 0.03).toFixed(3)}s; }`).join('\n')}
+@keyframes rise { from { transform: translateY(26px); } to { transform: translateY(0); } }`;
 
   const body = `<defs>
   ${glowFilter(80)}
+  <filter id="soft" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="16"/></filter>
   ${gradient('g1', [t.aurora[0], t.aurora[2]])}
   ${gradient('g2', [t.aurora[2], t.aurora[3]])}
   ${gradient('g3', [t.warm[1], t.warm[0]])}
@@ -87,28 +125,31 @@ ${Array.from({ length: 54 }, (_, k) => `.w${k} { animation-delay: ${(k * 0.035).
 </defs>
 <g clip-path="url(#card)">
   <rect width="${W}" height="${H}" fill="${t.surface}"/>
-  ${glowBlobs(t, [[260, 220, 200, t.blobs[0]], [700, 520, 230, t.blobs[2]], [1060, 160, 170, t.blobs[3]]], dark ? 0.32 : 0.35)}
+  ${glowBlobs(t, [[220, 320, 220, t.blobs[0]], [640, 560, 260, t.blobs[2]], [1060, 320, 200, t.blobs[3]]], dark ? 0.3 : 0.32)}
   <rect width="${W}" height="${H}" fill="url(#dots)"/>
-  ${blocks}
+  ${shadow}
+  ${slab}
+  ${cells.map(block).join('\n')}
   ${months}
+  ${weekdays}
 </g>
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="23" fill="none" stroke="${t.border}" stroke-width="1.5"/>
-<text x="48" y="64" class="mono" font-size="15" fill="${t.muted}" letter-spacing="1.5">CONTRIBUTIONS · LAST 12 MONTHS</text>
-<text x="46" y="108" font-size="34" font-weight="800" fill="url(#title)" letter-spacing="-0.8">One block per day, height by volume</text>
-${stat(100, fmt(m.lastYear.total), '', 'contributions in the last year', 'g1')}
-${stat(182, m.lastYear.current, m.lastYear.current === 1 ? 'day' : 'days', 'current streak', 'g3')}
-${stat(264, m.lastYear.longest, m.lastYear.longest === 1 ? 'day' : 'days', 'longest streak', 'g4')}
-${stat(346, fmt(m.lastYear.activeDays), '', 'active days', 'g2')}
-<text x="48" y="717" class="mono" font-size="13" fill="${t.muted}">Less</text>
-<rect x="94" y="705" width="150" height="14" rx="7" fill="url(#legend)"/>
-<text x="254" y="717" class="mono" font-size="13" fill="${t.muted}">More</text>
-<text x="48" y="748" class="mono" font-size="12" fill="${t.faint}">Source: GitHub GraphQL API · contribution calendar · through ${esc(days.at(-1)?.date ?? '')}</text>`;
+<text x="48" y="60" class="mono" font-size="15" fill="${t.muted}" letter-spacing="1.5">CONTRIBUTIONS · LAST 12 MONTHS</text>
+<text x="46" y="100" font-size="32" font-weight="800" fill="url(#title)" letter-spacing="-0.8">One block per day, height by volume</text>
+${statBlock(48, fmt(m.lastYear.total), '', 'contributions in the last year', 'g1')}
+${statBlock(380, m.lastYear.current, plural(m.lastYear.current, 'day'), 'current streak', 'g3')}
+${statBlock(640, m.lastYear.longest, plural(m.lastYear.longest, 'day'), 'longest streak', 'g4')}
+${statBlock(900, fmt(m.lastYear.activeDays), '', 'active days', 'g2')}
+<text x="48" y="687" class="mono" font-size="13" fill="${t.muted}">Less</text>
+<rect x="94" y="675" width="150" height="14" rx="7" fill="url(#legend)"/>
+<text x="254" y="687" class="mono" font-size="13" fill="${t.muted}">More</text>
+<text x="${W - 48}" y="687" text-anchor="end" class="mono" font-size="12" fill="${t.faint}">Source: GitHub GraphQL API · contribution calendar · through ${esc(days.at(-1)?.date ?? '')}</text>`;
 
   return svgDoc({
     width: W,
     height: H,
     title: `${m.login} — 3D contribution chart`,
-    desc: `Isometric chart of daily GitHub contributions for the last 12 months: ${m.lastYear.total} contributions, longest streak ${m.lastYear.longest} days.`,
+    desc: `3D chart of daily GitHub contributions for the last 12 months: ${m.lastYear.total} contributions, longest streak ${m.lastYear.longest} days.`,
     style,
     body,
   });
