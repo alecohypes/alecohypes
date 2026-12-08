@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Vue 3">
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Vue 3">
 <title>Vue 3</title>
-<style>text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
-<rect x="0.5" y="0.5" width="47" height="47" rx="11" fill="#15191B" stroke="#2A3033"/>
-<path transform="translate(12 12) scale(1)" fill="#4FC08D" d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z"/>
+<style>text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161C33"/><stop offset="1" stop-color="#0B0F1F"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0" r="0.9"><stop offset="0" stop-color="#4FC08D" stop-opacity="0.45"/><stop offset="1" stop-color="#4FC08D" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="62" height="62" rx="16" fill="url(#bg)"/>
+<rect x="1" y="1" width="62" height="62" rx="16" fill="url(#glow)"/>
+<rect x="1" y="1" width="62" height="62" rx="16" fill="none" stroke="#4FC08D" stroke-opacity="0.55" stroke-width="1.5"/>
+<path transform="translate(18 18) scale(1.1666666666666667)" fill="#4FC08D" d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z"/>
 </svg>

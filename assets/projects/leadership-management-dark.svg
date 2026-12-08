@@ -1,17 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="t d">
 <title id="t">Leadership Management System</title>
 <desc id="d">Professional · private. Hierarchical leadership and supporter management: admin panel plus a mobile-first field app. Stack: React, TypeScript, Laravel, Sanctum, PostgreSQL, TanStack Query.</desc>
 <style>
-
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
-.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
 
+.ecg { stroke-dasharray: 420; animation: ecg 2.8s linear infinite; }
+@keyframes ecg { from { stroke-dashoffset: 420; } to { stroke-dashoffset: -420; } }
+.beat { animation: beat 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes beat { 0%, 100% { transform: translate(52px, 66px) scale(1); } 15% { transform: translate(52px, 66px) scale(1.18); } 30% { transform: translate(52px, 66px) scale(1); } }
+.cta { animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: 0.55; } }
+.msg { animation: pop 4.8s ease-in-out infinite backwards; }
+@keyframes pop { 0% { opacity: 0; transform: translateY(8px); } 12%, 85% { opacity: 1; transform: none; } 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
-<rect x="0.5" y="0.5" width="1199" height="209" rx="20" fill="#111416" stroke="#252B2E"/>
-<rect x="0.5" y="40" width="4" height="130" rx="2" fill="#3DDC97"/>
-<text x="56" y="62" class="mono" font-size="16" fill="#5A6366" letter-spacing="1">02 · PROFESSIONAL · PRIVATE</text>
-<text x="54" y="110" font-size="40" font-weight="700" fill="#ECEFEE" letter-spacing="-1">Leadership Management System</text>
-<text x="1144" y="68" text-anchor="end" class="mono" font-size="17" fill="#3DDC97">Role-based access</text><text x="1144" y="98" text-anchor="end" class="mono" font-size="17" fill="#8B9497">Two products, one SPA</text>
-<g transform="translate(56 156)"><rect width="79.85" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="39.925" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">React</text></g><g transform="translate(145.85 156)"><rect width="131.7" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="65.85" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">TypeScript</text></g><g transform="translate(287.54999999999995 156)"><rect width="100.59" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="50.295" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">Laravel</text></g><g transform="translate(398.14 156)"><rect width="100.59" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="50.295" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">Sanctum</text></g><g transform="translate(508.73 156)"><rect width="131.7" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="65.85" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">PostgreSQL</text></g><g transform="translate(650.4300000000001 156)"><rect width="173.18" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="86.59" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">TanStack Query</text></g>
+<defs>
+  <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#8B5CF6"/><stop offset="1.000" stop-color="#EC4899"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="2" y2="0" spreadMethod="reflect"><stop offset="0.000" stop-color="#8B5CF6"/><stop offset="0.250" stop-color="#EC4899"/><stop offset="0.500" stop-color="#8B5CF6"/><stop offset="0.750" stop-color="#EC4899"/><stop offset="1.000" stop-color="#8B5CF6"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0; -1 0; 0 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <clipPath id="card"><rect width="1200" height="316" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1200" height="316" fill="#0E1322"/>
+  <g filter="url(#glow)" opacity="0.45">
+    <circle cx="980" cy="150" r="170" fill="#8B5CF6"/>
+    <circle cx="1160" cy="300" r="120" fill="#EC4899"/>
+  </g>
+  <path d="M960,70 C960,110 880,110 880,150" fill="none" stroke="#232B45" stroke-width="2"/>
+<circle r="4" fill="#8B5CF6"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite" path="M960,70 C960,110 880,110 880,150"/></circle>
+<path d="M960,70 C960,110 1040,110 1040,150" fill="none" stroke="#232B45" stroke-width="2"/>
+<circle r="4" fill="#EC4899"><animateMotion dur="2.4s" begin="0.4s" repeatCount="indefinite" path="M960,70 C960,110 1040,110 1040,150"/></circle>
+<path d="M880,150 C880,190 830,190 830,230" fill="none" stroke="#232B45" stroke-width="2"/>
+<circle r="4" fill="#8B5CF6"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M880,150 C880,190 830,190 830,230"/></circle>
+<path d="M880,150 C880,190 920,190 920,230" fill="none" stroke="#232B45" stroke-width="2"/>
+<circle r="4" fill="#EC4899"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M880,150 C880,190 920,190 920,230"/></circle>
+<path d="M1040,150 C1040,190 1000,190 1000,230" fill="none" stroke="#232B45" stroke-width="2"/>
+<circle r="4" fill="#8B5CF6"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" path="M1040,150 C1040,190 1000,190 1000,230"/></circle>
+<path d="M1040,150 C1040,190 1090,190 1090,230" fill="none" stroke="#232B45" stroke-width="2"/>
+<circle r="4" fill="#EC4899"><animateMotion dur="2.4s" begin="2.0s" repeatCount="indefinite" path="M1040,150 C1040,190 1090,190 1090,230"/></circle>
+<circle cx="960" cy="70" r="25" fill="url(#pg)" fill-opacity="0.18"/><circle cx="960" cy="70" r="18" fill="url(#pg)" stroke="url(#pg)" stroke-width="2.5"/>
+<circle cx="880" cy="150" r="21" fill="url(#pg)" fill-opacity="0.18"/><circle cx="880" cy="150" r="14" fill="#151B2E" stroke="url(#pg)" stroke-width="2.5"/>
+<circle cx="1040" cy="150" r="21" fill="url(#pg)" fill-opacity="0.18"/><circle cx="1040" cy="150" r="14" fill="#151B2E" stroke="url(#pg)" stroke-width="2.5"/>
+<circle cx="830" cy="230" r="17" fill="url(#pg)" fill-opacity="0.18"/><circle cx="830" cy="230" r="10" fill="#151B2E" stroke="url(#pg)" stroke-width="2.5"/>
+<circle cx="920" cy="230" r="17" fill="url(#pg)" fill-opacity="0.18"/><circle cx="920" cy="230" r="10" fill="#151B2E" stroke="url(#pg)" stroke-width="2.5"/>
+<circle cx="1000" cy="230" r="17" fill="url(#pg)" fill-opacity="0.18"/><circle cx="1000" cy="230" r="10" fill="#151B2E" stroke="url(#pg)" stroke-width="2.5"/>
+<circle cx="1090" cy="230" r="17" fill="url(#pg)" fill-opacity="0.18"/><circle cx="1090" cy="230" r="10" fill="#151B2E" stroke="url(#pg)" stroke-width="2.5"/>
+</g>
+<rect x="1" y="1" width="1198" height="314" rx="23" fill="none" stroke="url(#edge)" stroke-width="2"/>
+<circle cx="78" cy="62" r="22" fill="url(#pg)"/>
+<text x="78" y="68.5" text-anchor="middle" class="mono" font-size="17" font-weight="700" fill="#FFFFFF">02</text>
+<text x="114" y="68" class="mono" font-size="15" fill="#9AA4C7" letter-spacing="0.8">PROFESSIONAL · PRIVATE</text>
+<text x="54" y="134" font-size="42" font-weight="800" fill="#EEF1FF" letter-spacing="-1.2">Leadership Management System</text>
+<text x="56" y="170" font-size="20" fill="#9AA4C7">Hierarchical leadership and supporter management: admin</text><text x="56" y="197" font-size="20" fill="#9AA4C7">panel plus a mobile-first field app.</text>
+<text x="56" y="228" class="mono" font-size="15" font-weight="600" fill="url(#pg)">Role-based access  ·  Two products, one SPA</text>
+<g transform="translate(56 252)"><rect width="71.8" height="32" rx="16" fill="#61DAFB" fill-opacity="0.16" stroke="#61DAFB" stroke-opacity="0.55"/><text x="35.9" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#98E7FC">React</text></g><g transform="translate(136.8 252)"><rect width="117.5" height="32" rx="16" fill="#3178C6" fill-opacity="0.16" stroke="#3178C6" stroke-opacity="0.55"/><text x="58.8" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#79A7DA">TypeScript</text></g><g transform="translate(263.3 252)"><rect width="90.1" height="32" rx="16" fill="#FF2D20" fill-opacity="0.16" stroke="#FF2D20" stroke-opacity="0.55"/><text x="45" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#FF776E">Laravel</text></g><g transform="translate(362.3 252)"><rect width="90.1" height="32" rx="16" fill="#F05340" fill-opacity="0.16" stroke="#F05340" stroke-opacity="0.55"/><text x="45" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#F58F83">Sanctum</text></g><g transform="translate(461.4 252)"><rect width="117.5" height="32" rx="16" fill="#4169E1" fill-opacity="0.16" stroke="#4169E1" stroke-opacity="0.55"/><text x="58.8" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#849EEC">PostgreSQL</text></g><g transform="translate(587.9 252)"><rect width="154.1" height="32" rx="16" fill="#FF4154" fill-opacity="0.16" stroke="#FF4154" stroke-opacity="0.55"/><text x="77.1" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#FF8490">TanStack Query</text></g>
 </svg>

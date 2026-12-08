@@ -1,9 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Playwright">
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Playwright">
 <title>Playwright</title>
-<style>text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
-<rect x="0.5" y="0.5" width="47" height="47" rx="11" fill="#15191B" stroke="#2A3033"/>
-<g transform="translate(12 12)">
-  <rect x="1" y="1" width="22" height="22" rx="5.28" fill="none" stroke="#E8ECEB" stroke-width="1.6"/>
-  <text x="12" y="12" dy="0.35em" text-anchor="middle" font-size="10.56" font-weight="700" fill="#E8ECEB" class="mono">P</text>
+<style>text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161C33"/><stop offset="1" stop-color="#0B0F1F"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0" r="0.9"><stop offset="0" stop-color="#2EAD33" stop-opacity="0.45"/><stop offset="1" stop-color="#2EAD33" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="62" height="62" rx="16" fill="url(#bg)"/>
+<rect x="1" y="1" width="62" height="62" rx="16" fill="url(#glow)"/>
+<rect x="1" y="1" width="62" height="62" rx="16" fill="none" stroke="#2EAD33" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(18 18)">
+  <rect x="1" y="1" width="26" height="26" rx="6.16" fill="none" stroke="#2EAD33" stroke-width="1.6"/>
+  <text x="14" y="14" dy="0.35em" text-anchor="middle" font-size="12.32" font-weight="700" fill="#2EAD33" class="mono">P</text>
 </g>
 </svg>

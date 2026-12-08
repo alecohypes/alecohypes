@@ -1,17 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="t d">
 <title id="t">Health Plan Platform</title>
 <desc id="d">Professional · team project · private. Subscription health-benefits platform with four portals, a REST API and AWS infrastructure. Stack: NestJS, TypeScript, PostgreSQL, Vue 3, Capacitor, AWS CDK, Playwright.</desc>
 <style>
-
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
-.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
 
+.ecg { stroke-dasharray: 420; animation: ecg 2.8s linear infinite; }
+@keyframes ecg { from { stroke-dashoffset: 420; } to { stroke-dashoffset: -420; } }
+.beat { animation: beat 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes beat { 0%, 100% { transform: translate(52px, 66px) scale(1); } 15% { transform: translate(52px, 66px) scale(1.18); } 30% { transform: translate(52px, 66px) scale(1); } }
+.cta { animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: 0.55; } }
+.msg { animation: pop 4.8s ease-in-out infinite backwards; }
+@keyframes pop { 0% { opacity: 0; transform: translateY(8px); } 12%, 85% { opacity: 1; transform: none; } 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
-<rect x="0.5" y="0.5" width="1199" height="209" rx="20" fill="#111416" stroke="#252B2E"/>
-<rect x="0.5" y="40" width="4" height="130" rx="2" fill="#3DDC97"/>
-<text x="56" y="62" class="mono" font-size="16" fill="#5A6366" letter-spacing="1">01 · PROFESSIONAL · TEAM PROJECT · PRIVATE</text>
-<text x="54" y="110" font-size="40" font-weight="700" fill="#ECEFEE" letter-spacing="-1">Health Plan Platform</text>
-<text x="1144" y="68" text-anchor="end" class="mono" font-size="17" fill="#3DDC97">225+ commits · 360 pull requests authored</text><text x="1144" y="98" text-anchor="end" class="mono" font-size="17" fill="#8B9497">API · Web · Mobile · Infra</text>
-<g transform="translate(56 156)"><rect width="90.22" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="45.11" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">NestJS</text></g><g transform="translate(156.22 156)"><rect width="131.7" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="65.85" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">TypeScript</text></g><g transform="translate(297.91999999999996 156)"><rect width="131.7" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="65.85" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">PostgreSQL</text></g><g transform="translate(439.61999999999995 156)"><rect width="79.85" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="39.925" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">Vue 3</text></g><g transform="translate(529.4699999999999 156)"><rect width="121.33" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="60.665" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">Capacitor</text></g><g transform="translate(660.8 156)"><rect width="100.59" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="50.295" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">AWS CDK</text></g><g transform="translate(771.39 156)"><rect width="131.7" height="34" rx="17" fill="#171B1D" stroke="#252B2E"/><text x="65.85" y="22.5" text-anchor="middle" class="mono" font-size="17" fill="#8B9497">Playwright</text></g>
+<defs>
+  <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#10B981"/><stop offset="1.000" stop-color="#06B6D4"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="2" y2="0" spreadMethod="reflect"><stop offset="0.000" stop-color="#10B981"/><stop offset="0.250" stop-color="#06B6D4"/><stop offset="0.500" stop-color="#10B981"/><stop offset="0.750" stop-color="#06B6D4"/><stop offset="1.000" stop-color="#10B981"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0; -1 0; 0 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <clipPath id="card"><rect width="1200" height="316" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1200" height="316" fill="#0E1322"/>
+  <g filter="url(#glow)" opacity="0.45">
+    <circle cx="980" cy="150" r="170" fill="#10B981"/>
+    <circle cx="1160" cy="300" r="120" fill="#06B6D4"/>
+  </g>
+  <g transform="translate(780 46)">
+  <rect width="270" height="200" rx="14" fill="#151B2E" stroke="#232B45" stroke-width="1.5"/>
+  <circle cx="18" cy="17" r="4.5" fill="#FF5F57"/><circle cx="33" cy="17" r="4.5" fill="#FEBC2E"/><circle cx="48" cy="17" r="4.5" fill="#28C840"/>
+  <rect x="66" y="10" width="186" height="14" rx="7" fill="#1A2138"/>
+  
+    <rect x="20" y="46" width="110" height="9" rx="4.5" fill="#5F6A8F" fill-opacity="0.35"/><rect x="20" y="64" width="70" height="9" rx="4.5" fill="#5F6A8F" fill-opacity="0.35"/>
+    <path d="M20,120 L90,120 L104,96 L118,146 L134,70 L150,134 L162,120 L240,120" fill="none" stroke="url(#pg)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="ecg"/>
+    <rect x="20" y="160" width="70" height="22" rx="11" fill="url(#pg)"/>
+    <rect x="104" y="167" width="90" height="9" rx="4.5" fill="#5F6A8F" fill-opacity="0.35"/>
+</g>
+  <g transform="translate(1030 104)">
+    <rect width="104" height="176" rx="18" fill="#0E1322" stroke="url(#pg)" stroke-width="2"/>
+    <rect x="38" y="10" width="28" height="5" rx="2.5" fill="#232B45"/>
+    <g class="beat" transform="translate(52 66)"><path d="M0,14 C-26,-6 -14,-26 0,-12 C14,-26 26,-6 0,14 Z" fill="url(#pg)"/></g>
+    <rect x="16" y="104" width="72" height="8" rx="4" fill="#5F6A8F" fill-opacity="0.35"/>
+    <rect x="16" y="120" width="52" height="8" rx="4" fill="#5F6A8F" fill-opacity="0.25"/>
+    <rect x="16" y="142" width="72" height="20" rx="10" fill="url(#pg)" fill-opacity="0.85"/>
+  </g>
+</g>
+<rect x="1" y="1" width="1198" height="314" rx="23" fill="none" stroke="url(#edge)" stroke-width="2"/>
+<circle cx="78" cy="62" r="22" fill="url(#pg)"/>
+<text x="78" y="68.5" text-anchor="middle" class="mono" font-size="17" font-weight="700" fill="#FFFFFF">01</text>
+<text x="114" y="68" class="mono" font-size="15" fill="#9AA4C7" letter-spacing="0.8">PROFESSIONAL · TEAM PROJECT · PRIVATE</text>
+<text x="54" y="134" font-size="42" font-weight="800" fill="#EEF1FF" letter-spacing="-1.2">Health Plan Platform</text>
+<text x="56" y="170" font-size="20" fill="#9AA4C7">Subscription health-benefits platform with four portals, a</text><text x="56" y="197" font-size="20" fill="#9AA4C7">REST API and AWS infrastructure.</text>
+<text x="56" y="228" class="mono" font-size="15" font-weight="600" fill="url(#pg)">225+ commits · 360 pull requests authored  ·  API · Web · Mobile · Infra</text>
+<g transform="translate(56 252)"><rect width="80.9" height="32" rx="16" fill="#E0234E" fill-opacity="0.16" stroke="#E0234E" stroke-opacity="0.55"/><text x="40.5" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#EB708C">NestJS</text></g><g transform="translate(145.9 252)"><rect width="117.5" height="32" rx="16" fill="#3178C6" fill-opacity="0.16" stroke="#3178C6" stroke-opacity="0.55"/><text x="58.8" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#79A7DA">TypeScript</text></g><g transform="translate(272.4 252)"><rect width="117.5" height="32" rx="16" fill="#4169E1" fill-opacity="0.16" stroke="#4169E1" stroke-opacity="0.55"/><text x="58.8" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#849EEC">PostgreSQL</text></g><g transform="translate(398.9 252)"><rect width="71.8" height="32" rx="16" fill="#4FC08D" fill-opacity="0.16" stroke="#4FC08D" stroke-opacity="0.55"/><text x="35.9" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#8DD6B5">Vue 3</text></g><g transform="translate(479.7 252)"><rect width="108.4" height="32" rx="16" fill="#119EFF" fill-opacity="0.16" stroke="#119EFF" stroke-opacity="0.55"/><text x="54.2" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#64C0FF">Capacitor</text></g><g transform="translate(597 252)"><rect width="90.1" height="32" rx="16" fill="#FF9900" fill-opacity="0.16" stroke="#FF9900" stroke-opacity="0.55"/><text x="45" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#FFBD59">AWS CDK</text></g><g transform="translate(696.1 252)"><rect width="117.5" height="32" rx="16" fill="#2EAD33" fill-opacity="0.16" stroke="#2EAD33" stroke-opacity="0.55"/><text x="58.8" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#77CA7A">Playwright</text></g>
 </svg>
