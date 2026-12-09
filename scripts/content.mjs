@@ -5,8 +5,8 @@
 export const PROFILE = {
   login: 'alecohypes',
   name: 'Gabriel Alecrim',
-  role: 'Full Stack Developer',
-  track: 'Computer Engineering',
+  role: 'Desenvolvedor Full Stack',
+  track: 'Engenharia da Computação',
 };
 
 // `icon` is a simple-icons slug; `null` renders a neutral monogram glyph.
@@ -44,7 +44,7 @@ export const STACK = [
     ],
   },
   {
-    group: 'Databases',
+    group: 'Banco de dados',
     items: [
       { label: 'PostgreSQL', icon: 'postgresql' },
       { label: 'TypeORM', icon: 'typeorm' },
@@ -52,7 +52,7 @@ export const STACK = [
     ],
   },
   {
-    group: 'DevOps & Infrastructure',
+    group: 'DevOps & Infraestrutura',
     items: [
       { label: 'Docker', icon: 'docker' },
       { label: 'AWS CDK', icon: null },
@@ -62,7 +62,7 @@ export const STACK = [
     ],
   },
   {
-    group: 'Testing & Quality',
+    group: 'Testes & Qualidade',
     items: [
       { label: 'Jest', icon: 'jest' },
       { label: 'Vitest', icon: 'vitest' },
@@ -72,7 +72,7 @@ export const STACK = [
     ],
   },
   {
-    group: 'AI & Tooling',
+    group: 'IA & Ferramentas',
     items: [
       { label: 'Claude Code', icon: 'claude' },
       { label: 'Git', icon: 'git' },
@@ -88,41 +88,41 @@ export const PROJECTS = [
     slug: 'health-plan-platform',
     colors: ['#10B981', '#06B6D4'],
     art: 'health',
-    name: 'Health Plan Platform',
-    kind: 'Professional · team project · private',
-    tagline: 'Subscription health-benefits platform with four portals, a REST API and AWS infrastructure.',
+    name: 'Plataforma de Planos de Saúde',
+    kind: 'Profissional · projeto em equipe · privado',
+    tagline: 'Plataforma de assinatura de benefícios de saúde com quatro portais, API REST e infraestrutura na AWS.',
     stack: ['NestJS', 'TypeScript', 'PostgreSQL', 'Vue 3', 'Capacitor', 'AWS CDK', 'Playwright'],
-    facts: ['225+ commits · 360 pull requests authored', 'API · Web · Mobile · Infra'],
+    facts: ['225+ commits · 360 pull requests', 'API · Web · Mobile · Infra'],
   },
   {
     slug: 'leadership-management',
     colors: ['#8B5CF6', '#EC4899'],
     art: 'tree',
-    name: 'Leadership Management System',
-    kind: 'Professional · private',
-    tagline: 'Hierarchical leadership and supporter management: admin panel plus a mobile-first field app.',
+    name: 'Sistema de Gestão de Lideranças',
+    kind: 'Profissional · privado',
+    tagline: 'Gestão hierárquica de lideranças e apoiadores: painel administrativo e app mobile-first para campo.',
     stack: ['React', 'TypeScript', 'Laravel', 'Sanctum', 'PostgreSQL', 'TanStack Query'],
-    facts: ['Role-based access', 'Two products, one SPA'],
+    facts: ['Acesso por perfil', 'Dois produtos, uma SPA'],
   },
   {
     slug: 'clinic-web-suite',
     colors: ['#F59E0B', '#EF4444'],
     art: 'landing',
-    name: 'Clinic Web Suite',
-    kind: 'Professional · private',
-    tagline: 'Institutional site, subscription plans page and service landing pages for a medical clinic.',
+    name: 'Sites da Clínica',
+    kind: 'Profissional · privado',
+    tagline: 'Site institucional, página de planos de assinatura e landing pages de exames para uma clínica médica.',
     stack: ['HTML', 'CSS', 'JavaScript', 'Next.js', 'Tailwind CSS', 'GSAP'],
-    facts: ['SEO + structured data', 'WhatsApp lead capture'],
+    facts: ['SEO + dados estruturados', 'Captação de leads via WhatsApp'],
   },
   {
     slug: 'oop-chatbots',
     colors: ['#3B82F6', '#22D3EE'],
     art: 'chat',
-    name: 'OOP Chatbots',
-    kind: 'Academic · public',
-    tagline: 'Java chatbots that demonstrate inheritance, interfaces and polymorphism, with a web UI.',
-    stack: ['Java 17', 'HTTP server', 'HTML', 'Python'],
-    facts: ['Zero external dependencies', 'Computer Engineering coursework'],
+    name: 'Chatbots POO',
+    kind: 'Acadêmico · público',
+    tagline: 'Chatbots em Java que demonstram herança, interfaces e polimorfismo, com interface web.',
+    stack: ['Java 17', 'Servidor HTTP', 'HTML', 'Python'],
+    facts: ['Sem dependências externas', 'Disciplina de Engenharia da Computação'],
     url: 'https://github.com/alecohypes/bot-piada',
   },
 ];
@@ -133,30 +133,30 @@ export const TECH_COLORS = {
   Capacitor: '#119EFF', 'AWS CDK': '#FF9900', Playwright: '#2EAD33', React: '#61DAFB',
   Laravel: '#FF2D20', Sanctum: '#F05340', 'TanStack Query': '#FF4154', HTML: '#E34F26',
   CSS: '#663399', JavaScript: '#F7DF1E', 'Next.js': '#A3A3A3', 'Tailwind CSS': '#06B6D4',
-  GSAP: '#0AE448', 'Java 17': '#ED8B00', 'HTTP server': '#22D3EE', Python: '#3776AB',
+  GSAP: '#0AE448', 'Java 17': '#ED8B00', 'Servidor HTTP': '#22D3EE', Python: '#3776AB',
 };
 
 // "About me" code card, rendered as a syntax-highlighted editor window.
 // Tokens: k keyword, n name, p punctuation, y key, s string, c comment.
 export const ABOUT_CODE = [
-  [['c', '// about.ts']],
+  [['c', '// sobre.ts']],
   [['k', 'const '], ['n', 'gabriel'], ['p', ' = {']],
-  [['y', '  role'], ['p', ': '], ['s', "'Full Stack Developer'"], ['p', ',']],
-  [['y', '  education'], ['p', ': '], ['s', "'Computer Engineering'"], ['p', ',']],
-  [['y', '  currently'], ['p', ': '], ['s', "'Health plan platform — API, 4 portals, Android, AWS'"], ['p', ',']],
+  [['y', '  cargo'], ['p', ': '], ['s', "'Desenvolvedor Full Stack'"], ['p', ',']],
+  [['y', '  formacao'], ['p', ': '], ['s', "'Engenharia da Computação'"], ['p', ',']],
+  [['y', '  agora'], ['p', ': '], ['s', "'Plataforma de saúde — API, 4 portais, Android, AWS'"], ['p', ',']],
   [['y', '  backend'], ['p', ': ['], ['s', "'NestJS'"], ['p', ', '], ['s', "'Laravel'"], ['p', ', '], ['s', "'PostgreSQL'"], ['p', '],']],
   [['y', '  frontend'], ['p', ': ['], ['s', "'Vue 3'"], ['p', ', '], ['s', "'React'"], ['p', ', '], ['s', "'Next.js'"], ['p', '],']],
   [['y', '  mobile'], ['p', ': '], ['s', "'Capacitor + Android'"], ['p', ',']],
-  [['y', '  habits'], ['p', ': ['], ['s', "'small PRs'"], ['p', ', '], ['s', "'tests + CI'"], ['p', ', '], ['s', "'secure by default'"], ['p', '],']],
-  [['y', '  ai'], ['p', ': '], ['s', "'Claude Code in the daily workflow'"], ['p', ',']],
+  [['y', '  habitos'], ['p', ': ['], ['s', "'PRs pequenos'"], ['p', ', '], ['s', "'testes + CI'"], ['p', ', '], ['s', "'segurança por padrão'"], ['p', '],']],
+  [['y', '  ia'], ['p', ': '], ['s', "'Claude Code no dia a dia'"], ['p', ',']],
   [['p', '};']],
 ];
 
 export const SECTIONS = {
-  about: 'About me',
-  stack: 'Tech stack',
-  projects: 'Featured work',
-  activity: 'Contribution activity',
-  focus: 'Focus areas',
-  contact: "Let's connect",
+  about: 'Sobre mim',
+  stack: 'Tecnologias',
+  projects: 'Projetos em destaque',
+  activity: 'Atividade no GitHub',
+  focus: 'Áreas de foco',
+  contact: 'Vamos conversar',
 };

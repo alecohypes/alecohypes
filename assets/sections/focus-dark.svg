@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70" role="img" aria-labelledby="t d">
-<title id="t">Focus areas</title>
-<desc id="d">Section heading: Focus areas</desc>
+<title id="t">Áreas de foco</title>
+<desc id="d">Título de seção: Áreas de foco</desc>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -17,6 +17,6 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
   <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#60A5FA" stop-opacity="0.9"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></linearGradient>
 </defs>
 <g class="spin"><polygon points="3.2,26 24,38 24,22 3.2,10" fill="#A78BFA"/><polygon points="24,38 44.8,26 44.8,10 24,22" fill="#6D5AA3"/><polygon points="24,-2 44.8,10 24,22 3.2,10" fill="#60A5FA"/></g>
-<text x="62" y="47" font-size="36" font-weight="800" fill="url(#txt)" letter-spacing="-0.8">Focus areas</text>
-<rect class="grow" x="276" y="34" width="620" height="2" rx="1" fill="url(#fade)"/>
+<text x="62" y="47" font-size="36" font-weight="800" fill="url(#txt)" letter-spacing="-0.8">Áreas de foco</text>
+<rect class="grow" x="312" y="34" width="584" height="2" rx="1" fill="url(#fade)"/>
 </svg>

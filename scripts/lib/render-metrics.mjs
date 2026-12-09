@@ -1,8 +1,8 @@
 // Renderers for the data-driven cards. Pure functions of the metrics object and a theme.
 import { esc, svgDoc, shade, mix, gradient, fmt } from './theme.mjs';
 
-const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const WEEKDAYS = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
+const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
 const r1 = (n) => Math.round(n * 10) / 10;
 
 // GitHub Linguist colours, so languages are recognisable at a glance.
@@ -90,9 +90,9 @@ export function chart3d(m, t) {
     })
     .join('');
   const weekdays = [
-    [1, 'Mon'],
-    [3, 'Wed'],
-    [5, 'Fri'],
+    [1, 'seg'],
+    [3, 'qua'],
+    [5, 'sex'],
   ]
     .map(([j, l]) => {
       const [x, y] = P(-pad, j + 0.5);
@@ -134,22 +134,22 @@ ${Array.from({ length: 54 }, (_, k) => `.w${k} { animation-delay: ${(k * 0.03).t
   ${weekdays}
 </g>
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="23" fill="none" stroke="${t.border}" stroke-width="1.5"/>
-<text x="48" y="60" class="mono" font-size="15" fill="${t.muted}" letter-spacing="1.5">CONTRIBUTIONS · LAST 12 MONTHS</text>
-<text x="46" y="100" font-size="32" font-weight="800" fill="url(#title)" letter-spacing="-0.8">One block per day, height by volume</text>
-${statBlock(48, fmt(m.lastYear.total), '', 'contributions in the last year', 'g1')}
-${statBlock(380, m.lastYear.current, plural(m.lastYear.current, 'day'), 'current streak', 'g3')}
-${statBlock(640, m.lastYear.longest, plural(m.lastYear.longest, 'day'), 'longest streak', 'g4')}
-${statBlock(900, fmt(m.lastYear.activeDays), '', 'active days', 'g2')}
-<text x="48" y="687" class="mono" font-size="13" fill="${t.muted}">Less</text>
+<text x="48" y="60" class="mono" font-size="15" fill="${t.muted}" letter-spacing="1.5">CONTRIBUIÇÕES · ÚLTIMOS 12 MESES</text>
+<text x="46" y="100" font-size="32" font-weight="800" fill="url(#title)" letter-spacing="-0.8">Um bloco por dia, altura pelo volume</text>
+${statBlock(48, fmt(m.lastYear.total), '', 'contribuições no último ano', 'g1')}
+${statBlock(380, m.lastYear.current, plural(m.lastYear.current, 'dia'), 'sequência atual', 'g3')}
+${statBlock(640, m.lastYear.longest, plural(m.lastYear.longest, 'dia'), 'maior sequência', 'g4')}
+${statBlock(900, fmt(m.lastYear.activeDays), '', 'dias ativos', 'g2')}
+<text x="48" y="687" class="mono" font-size="13" fill="${t.muted}">Menos</text>
 <rect x="94" y="675" width="150" height="14" rx="7" fill="url(#legend)"/>
-<text x="254" y="687" class="mono" font-size="13" fill="${t.muted}">More</text>
-<text x="${W - 48}" y="687" text-anchor="end" class="mono" font-size="12" fill="${t.faint}">Source: GitHub GraphQL API · contribution calendar · through ${esc(days.at(-1)?.date ?? '')}</text>`;
+<text x="254" y="687" class="mono" font-size="13" fill="${t.muted}">Mais</text>
+<text x="${W - 48}" y="687" text-anchor="end" class="mono" font-size="12" fill="${t.faint}">Fonte: API GraphQL do GitHub · calendário de contribuições · até ${esc(days.at(-1)?.date ?? '')}</text>`;
 
   return svgDoc({
     width: W,
     height: H,
-    title: `${m.login} — 3D contribution chart`,
-    desc: `3D chart of daily GitHub contributions for the last 12 months: ${m.lastYear.total} contributions, longest streak ${m.lastYear.longest} days.`,
+    title: `${m.login} — gráfico 3D de contribuições`,
+    desc: `Gráfico 3D das contribuições diárias no GitHub nos últimos 12 meses: ${m.lastYear.total} contribuições, maior sequência de ${m.lastYear.longest} dias.`,
     style,
     body,
   });
@@ -169,18 +169,20 @@ export function statsCard(m, t) {
   const H = 300;
   const dark = t.name === 'dark';
   const tiles = [
-    { v: fmt(m.allTime.contributions), l: 'contributions', s: `since ${m.accountCreated.slice(0, 7)}`, c: [t.aurora[0], t.aurora[1]], g: 'spark' },
-    { v: fmt(m.allTime.commits), l: 'commits', s: 'counted by GitHub', c: [t.aurora[3], t.aurora[2]], g: 'commit' },
-    { v: fmt(m.pullRequestsAuthored), l: 'pull requests', s: `${fmt(m.pullRequestsMerged)} merged`, c: [t.aurora[0], t.warm[0]], g: 'pr' },
-    { v: fmt(m.publicRepos), l: 'public repos', s: 'owned, non-fork', c: [t.aurora[1], t.aurora[2]], g: 'repo' },
-    { v: `${m.lastYear.longest}d`, l: 'longest streak', s: `best day: ${WEEKDAYS[m.lastYear.bestWeekday]}`, c: [t.warm[1], t.warm[0]], g: 'flame' },
+    { v: fmt(m.allTime.contributions), l: 'contribuições', s: `desde ${m.accountCreated.slice(5, 7)}/${m.accountCreated.slice(0, 4)}`, c: [t.aurora[0], t.aurora[1]], g: 'spark' },
+    { v: fmt(m.allTime.commits), l: 'commits', s: 'contados pelo GitHub', c: [t.aurora[3], t.aurora[2]], g: 'commit' },
+    { v: fmt(m.pullRequestsAuthored), l: 'pull requests', s: `${fmt(m.pullRequestsMerged)} com merge`, c: [t.aurora[0], t.warm[0]], g: 'pr' },
+    { v: fmt(m.publicRepos), l: 'repos públicos', s: 'próprios, sem forks', c: [t.aurora[1], t.aurora[2]], g: 'repo' },
+    { v: `${m.lastYear.longest}d`, l: 'maior sequência', s: `melhor dia: ${WEEKDAYS[m.lastYear.bestWeekday]}`, c: [t.warm[1], t.warm[0]], g: 'flame' },
   ];
   const tw = (W - 96 - 4 * 18) / 5;
   const defs = tiles.map((x, k) => gradient(`t${k}`, x.c, { x2: 1, y2: 1 })).join('\n');
   const tileSvg = tiles
     .map((x, k) => {
       const tx = 48 + k * (tw + 18);
-      return `<g transform="translate(${r1(tx)} 76)" class="tile" style="animation-delay:${(k * 0.12).toFixed(2)}s">
+      // Position on the outer group, animation on the inner one: a CSS transform would
+      // otherwise replace the translate() attribute while the animation runs.
+      return `<g transform="translate(${r1(tx)} 76)"><g class="tile" style="animation-delay:${(k * 0.12).toFixed(2)}s">
   <rect width="${r1(tw)}" height="150" rx="18" fill="${t.surface2}" stroke="${t.border}"/>
   <rect x="18" y="0" width="${r1(tw - 36)}" height="3" rx="1.5" fill="url(#t${k})"/>
   <circle cx="40" cy="44" r="21" fill="url(#t${k})"/>
@@ -188,13 +190,13 @@ export function statsCard(m, t) {
   <text x="20" y="104" font-size="38" font-weight="800" fill="url(#t${k})" letter-spacing="-1">${esc(x.v)}</text>
   <text x="20" y="128" class="mono" font-size="15" font-weight="600" fill="${t.text}">${esc(x.l)}</text>
   <text x="20" y="144" class="mono" font-size="12.5" fill="${t.faint}">${esc(x.s)}</text>
-</g>`;
+</g></g>`;
     })
     .join('\n');
   const scopeNote =
     m.scope === 'owner'
-      ? 'Includes private activity visible to the profile owner.'
-      : 'Public data only; private activity appears once enabled on the profile.';
+      ? 'Inclui atividade privada visível ao dono do perfil.'
+      : 'Somente dados públicos; a atividade privada aparece quando ativada no perfil.';
   const body = `<defs>
   ${glowFilter(60)}
   ${defs}
@@ -206,17 +208,17 @@ export function statsCard(m, t) {
   ${glowBlobs(t, [[160, 40, 150, t.blobs[0]], [1080, 260, 160, t.blobs[3]], [640, 300, 130, t.blobs[2]]], dark ? 0.3 : 0.3)}
 </g>
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="23" fill="none" stroke="${t.border}" stroke-width="1.5"/>
-<text x="48" y="52" class="mono" font-size="15" fill="${t.muted}" letter-spacing="1.5">GITHUB METRICS</text>
+<text x="48" y="52" class="mono" font-size="15" fill="${t.muted}" letter-spacing="1.5">MÉTRICAS DO GITHUB</text>
 ${tileSvg}
-<text x="48" y="256" class="mono" font-size="13" fill="${t.faint}">Commits are one kind of contribution; contributions also count pull requests, issues, reviews and new repos.</text>
-<text x="48" y="278" class="mono" font-size="13" fill="${t.faint}">${esc(scopeNote)} Source: GitHub GraphQL API.</text>`;
+<text x="48" y="256" class="mono" font-size="13" fill="${t.faint}">Commits são um tipo de contribuição; contribuições também incluem pull requests, issues, revisões e novos repos.</text>
+<text x="48" y="278" class="mono" font-size="13" fill="${t.faint}">${esc(scopeNote)} Fonte: API GraphQL do GitHub.</text>`;
   const style = `
 .tile { animation: up 0.8s cubic-bezier(.2,.8,.2,1) backwards; }
 @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; } }`;
   return svgDoc({
     width: W,
     height: H,
-    title: `${m.login} — GitHub metrics`,
+    title: `${m.login} — métricas do GitHub`,
     desc: tiles.map((x) => `${x.v} ${x.l}`).join(', '),
     style,
     body,
@@ -266,13 +268,13 @@ export function languagesCard(m, t) {
   ${glowBlobs(t, [[170, 160, 140, t.blobs[1]], [1100, 40, 140, t.blobs[0]]], dark ? 0.3 : 0.3)}
 </g>
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="23" fill="none" stroke="${t.border}" stroke-width="1.5"/>
-<text x="48" y="52" class="mono" font-size="15" fill="${t.muted}" letter-spacing="1.5">LANGUAGES</text>
+<text x="48" y="52" class="mono" font-size="15" fill="${t.muted}" letter-spacing="1.5">LINGUAGENS</text>
 <circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${t.grid}" stroke-width="28"/>
 ${arcs}
 <text x="${cx}" y="${cy + 2}" text-anchor="middle" font-size="30" font-weight="800" fill="${t.text}">${(topLang.share * 100).toFixed(0)}%</text>
 <text x="${cx}" y="${cy + 24}" text-anchor="middle" class="mono" font-size="13" fill="${t.muted}">${esc(topLang.name)}</text>
 ${legend}
-<text x="48" y="282" class="mono" font-size="12.5" fill="${t.faint}">By code size across ${m.languageRepoCount} repositories I own or contributed to (whole repositories, not only my lines).</text>`;
+<text x="48" y="282" class="mono" font-size="12.5" fill="${t.faint}">Por tamanho de código em ${m.languageRepoCount} repositórios meus ou em que contribuí (repositório inteiro, não só minhas linhas).</text>`;
   const style = `
 .arc { animation: fadein 0.8s ease-out backwards; }
 @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
@@ -281,7 +283,7 @@ ${legend}
   return svgDoc({
     width: W,
     height: H,
-    title: `${m.login} — languages`,
+    title: `${m.login} — linguagens`,
     desc: m.languages.map((l) => `${l.name} ${(l.share * 100).toFixed(1)}%`).join(', '),
     style,
     body,
