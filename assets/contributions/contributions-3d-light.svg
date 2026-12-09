@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730" role="img" aria-labelledby="t d">
 <title id="t">alecohypes — gráfico 3D de contribuições</title>
-<desc id="d">Gráfico 3D das contribuições diárias no GitHub nos últimos 12 meses: 28 contribuições, maior sequência de 2 dias.</desc>
+<desc id="d">Gráfico 3D das contribuições diárias no GitHub nos últimos 12 meses: 30 contribuições, maior sequência de 2 dias.</desc>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -241,7 +241,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
 <g><title>2026-11-17: 0 contributions</title><polygon points="1008,486 1023.2,487.9 1018.4,498.8 1003.2,496.9" fill="#E3E8F4"/></g>
 <g><title>2026-11-24: 0 contributions</title><polygon points="1025.6,488.2 1040.8,490.1 1036,501 1020.8,499.1" fill="#E3E8F4"/></g>
 <g><title>2026-12-01: 0 contributions</title><polygon points="1043.2,490.4 1058.4,492.3 1053.6,503.2 1038.4,501.3" fill="#E3E8F4"/></g>
-<g class="w w52"><title>2026-12-08: 4 contributions</title><polygon points="1056,503.5 1071.2,505.4 1071.2,437.2 1056,435.3" fill="#622BAB"/><polygon points="1076,494.5 1071.2,505.4 1071.2,437.2 1076,426.4" fill="#52248F"/><polygon points="1060.8,424.5 1076,426.4 1071.2,437.2 1056,435.3" fill="#7533CC"/></g>
+<g class="w w52"><title>2026-12-08: 6 contributions</title><polygon points="1056,503.5 1071.2,505.4 1071.2,423.7 1056,421.8" fill="#791F9D"/><polygon points="1076,494.5 1071.2,505.4 1071.2,423.7 1076,412.9" fill="#651A83"/><polygon points="1060.8,411 1076,412.9 1071.2,423.7 1056,421.8" fill="#9025BB"/></g>
 <g><title>2025-12-10: 0 contributions</title><polygon points="140,390.8 155.2,392.7 150.4,403.6 135.2,401.7" fill="#E3E8F4"/></g>
 <g><title>2025-12-17: 0 contributions</title><polygon points="157.6,393 172.8,394.9 168,405.8 152.8,403.9" fill="#E3E8F4"/></g>
 <g><title>2025-12-24: 0 contributions</title><polygon points="175.2,395.2 190.4,397.1 185.6,408 170.4,406.1" fill="#E3E8F4"/></g>
@@ -294,6 +294,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
 <g class="w w49"><title>2026-11-18: 2 contributions</title><polygon points="997.6,509.5 1012.8,511.4 1012.8,460.8 997.6,458.9" fill="#443ABF"/><polygon points="1017.6,500.5 1012.8,511.4 1012.8,460.8 1017.6,450" fill="#39309F"/><polygon points="1002.4,448.1 1017.6,450 1012.8,460.8 997.6,458.9" fill="#5145E3"/></g>
 <g><title>2026-11-25: 0 contributions</title><polygon points="1020,500.8 1035.2,502.7 1030.4,513.6 1015.2,511.7" fill="#E3E8F4"/></g>
 <g><title>2026-12-02: 0 contributions</title><polygon points="1037.6,503 1052.8,504.9 1048,515.8 1032.8,513.9" fill="#E3E8F4"/></g>
+<g><title>2026-12-09: 0 contributions</title><polygon points="1055.2,505.2 1070.4,507.1 1065.6,518 1050.4,516.1" fill="#E3E8F4"/></g>
 <g><title>2025-12-11: 0 contributions</title><polygon points="134.4,403.4 149.6,405.3 144.8,416.2 129.6,414.3" fill="#E3E8F4"/></g>
 <g><title>2025-12-18: 0 contributions</title><polygon points="152,405.6 167.2,407.5 162.4,418.4 147.2,416.5" fill="#E3E8F4"/></g>
 <g><title>2025-12-25: 0 contributions</title><polygon points="169.6,407.8 184.8,409.7 180,420.6 164.8,418.7" fill="#E3E8F4"/></g>
@@ -457,7 +458,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
 <text x="48" y="60" class="mono" font-size="15" fill="#4E587A" letter-spacing="1.5">CONTRIBUIÇÕES · ÚLTIMOS 12 MESES</text>
 <text x="46" y="100" font-size="32" font-weight="800" fill="url(#title)" letter-spacing="-0.8">Um bloco por dia, altura pelo volume</text>
 <g transform="translate(48 160)">
-  <text y="0" font-size="40" font-weight="800" fill="url(#g1)" letter-spacing="-1">28</text>
+  <text y="0" font-size="40" font-weight="800" fill="url(#g1)" letter-spacing="-1">30</text>
   <text y="26" class="mono" font-size="14" fill="#4E587A">contribuições no último ano</text>
 </g>
 <g transform="translate(380 160)">
@@ -475,5 +476,5 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
 <text x="48" y="687" class="mono" font-size="13" fill="#4E587A">Menos</text>
 <rect x="94" y="675" width="150" height="14" rx="7" fill="url(#legend)"/>
 <text x="254" y="687" class="mono" font-size="13" fill="#4E587A">Mais</text>
-<text x="1152" y="687" text-anchor="end" class="mono" font-size="12" fill="#8A93B2">Fonte: API GraphQL do GitHub · calendário de contribuições · até 2026-12-08</text>
+<text x="1152" y="687" text-anchor="end" class="mono" font-size="12" fill="#8A93B2">Fonte: API GraphQL do GitHub · calendário de contribuições · até 2026-12-09</text>
 </svg>
