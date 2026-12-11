@@ -400,6 +400,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
 <g><title>2026-11-20: 0 contributions</title><polygon points="991.2,523.8 1006.4,525.7 1001.6,536.6 986.4,534.7" fill="#E3E8F4"/></g>
 <g><title>2026-11-27: 0 contributions</title><polygon points="1008.8,526 1024,527.9 1019.2,538.8 1004,536.9" fill="#E3E8F4"/></g>
 <g><title>2026-12-04: 0 contributions</title><polygon points="1026.4,528.2 1041.6,530.1 1036.8,541 1021.6,539.1" fill="#E3E8F4"/></g>
+<g><title>2026-12-11: 0 contributions</title><polygon points="1044,530.4 1059.2,532.3 1054.4,543.2 1039.2,541.3" fill="#E3E8F4"/></g>
 <g><title>2025-12-13: 0 contributions</title><polygon points="123.2,428.6 138.4,430.5 133.6,441.4 118.4,439.5" fill="#E3E8F4"/></g>
 <g><title>2025-12-20: 0 contributions</title><polygon points="140.8,430.8 156,432.7 151.2,443.6 136,441.7" fill="#E3E8F4"/></g>
 <g><title>2025-12-27: 0 contributions</title><polygon points="158.4,433 173.6,434.9 168.8,445.8 153.6,443.9" fill="#E3E8F4"/></g>
@@ -477,5 +478,5 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
 <text x="48" y="687" class="mono" font-size="13" fill="#4E587A">Menos</text>
 <rect x="94" y="675" width="150" height="14" rx="7" fill="url(#legend)"/>
 <text x="254" y="687" class="mono" font-size="13" fill="#4E587A">Mais</text>
-<text x="1152" y="687" text-anchor="end" class="mono" font-size="12" fill="#8A93B2">Fonte: API GraphQL do GitHub · calendário de contribuições · até 2026-12-10</text>
+<text x="1152" y="687" text-anchor="end" class="mono" font-size="12" fill="#8A93B2">Fonte: API GraphQL do GitHub · calendário de contribuições · até 2026-12-11</text>
 </svg>
