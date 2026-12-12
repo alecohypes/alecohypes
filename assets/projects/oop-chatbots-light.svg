@@ -2,13 +2,17 @@
 <title id="t">Chatbots POO</title>
 <desc id="d">Acadêmico · público. Chatbots em Java que demonstram herança, interfaces e polimorfismo, com interface web. Stack: Java 17, Servidor HTTP, HTML, Python.</desc>
 <style>
-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
-.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
 
+.on { animation: energize 1.4s linear backwards; }
+@keyframes energize { 0% { opacity: 0.08; } 9% { opacity: 0.85; } 13% { opacity: 0.2; } 22% { opacity: 1; } 27% { opacity: 0.55; } 36%, 100% { opacity: 1; } }
+.hum { animation: hum 4.6s ease-in-out infinite; }
+@keyframes hum { 0%, 100% { opacity: 0.42; } 50% { opacity: 0.62; } }
 .ecg { stroke-dasharray: 420; animation: ecg 2.8s linear infinite; }
 @keyframes ecg { from { stroke-dashoffset: 420; } to { stroke-dashoffset: -420; } }
 .beat { animation: beat 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-@keyframes beat { 0%, 100% { transform: translate(52px, 66px) scale(1); } 15% { transform: translate(52px, 66px) scale(1.18); } 30% { transform: translate(52px, 66px) scale(1); } }
+@keyframes beat { 0%, 100% { transform: translate(52px, 66px) scale(1); } 15% { transform: translate(52px, 66px) scale(1.15); } 30% { transform: translate(52px, 66px) scale(1); } }
 .cta { animation: pulse 2s ease-in-out infinite; }
 @keyframes pulse { 50% { opacity: 0.55; } }
 .msg { animation: pop 4.8s ease-in-out infinite backwards; }
@@ -16,44 +20,64 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <defs>
-  <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#3B82F6"/><stop offset="1.000" stop-color="#22D3EE"/></linearGradient>
-  <linearGradient id="edge" x1="0" y1="0" x2="2" y2="0" spreadMethod="reflect"><stop offset="0.000" stop-color="#3B82F6"/><stop offset="0.250" stop-color="#22D3EE"/><stop offset="0.500" stop-color="#3B82F6"/><stop offset="0.750" stop-color="#22D3EE"/><stop offset="1.000" stop-color="#3B82F6"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0; -1 0; 0 0" dur="6s" repeatCount="indefinite"/></linearGradient>
-  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
-  <clipPath id="card"><rect width="1200" height="316" rx="24"/></clipPath>
+  <linearGradient id="ledR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B12"/><stop offset="0.55" stop-color="#FF2B1C"/><stop offset="1" stop-color="#B5130B"/></linearGradient>
+  <linearGradient id="ledA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC25C"/><stop offset="1" stop-color="#FF6B12"/></linearGradient>
+  <linearGradient id="segOn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC25C"/><stop offset="1" stop-color="#FF6B12"/></linearGradient>
+  <linearGradient id="segRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B12"/><stop offset="1" stop-color="#FF2B1C"/></linearGradient>
+  <pattern id="ledScan" width="6" height="3.2" patternUnits="userSpaceOnUse"><rect y="2.3" width="6" height="0.9" fill="#000000" fill-opacity="0.38"/></pattern>
+  <filter id="halo" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="haloS" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.6"/></filter>
+  <clipPath id="pnlC"><path d="M26,0 H1200 V290 L1174,316 H0 V26 Z"/></clipPath>
+  <pattern id="pnlM" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#FFFFFF" fill-opacity="0.035"/></pattern>
+  <radialGradient id="pnlG" cx="0.82" cy="0.5" r="0.45"><stop offset="0" stop-color="#FF2B1C" stop-opacity="0.16"/><stop offset="1" stop-color="#FF2B1C" stop-opacity="0"/></radialGradient>
+  <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2B1C"/><stop offset="1" stop-color="#FFA024"/></linearGradient>
 </defs>
-<g clip-path="url(#card)">
-  <rect width="1200" height="316" fill="#FFFFFF"/>
-  <g filter="url(#glow)" opacity="0.3">
-    <circle cx="980" cy="150" r="170" fill="#3B82F6"/>
-    <circle cx="1160" cy="300" r="120" fill="#22D3EE"/>
-  </g>
-  <g class="msg" style="animation-delay:0.0s">
-  <rect x="800" y="52" width="190" height="40" rx="20" fill="#F4F6FD" stroke="#E2E7F5"/>
-  <rect x="818" y="65" width="104.50000000000001" height="6" rx="3" fill="#8A93B2" fill-opacity="0.75"/>
-  <rect x="818" y="75" width="66.5" height="6" rx="3" fill="#8A93B2" fill-opacity="0.5"/>
+<g clip-path="url(#pnlC)">
+  <rect width="1200" height="316" fill="#0C0B0B"/>
+  <rect width="1200" height="316" fill="url(#pnlG)"/>
+  <rect width="1200" height="316" fill="url(#pnlM)"/>
+</g>
+<g clip-path="url(#pnlC)"><g class="msg" style="animation-delay:0.0s">
+  <path transform="translate(800 52)" d="M10,0 H190 V30 L180,40 H0 V10 Z" fill="#131111" stroke="#2B211F"/>
+  <rect x="818" y="64" width="104.50000000000001" height="6" fill="#6F6460" fill-opacity="0.75"/>
+  <rect x="818" y="75" width="66.5" height="6" fill="#6F6460" fill-opacity="0.5"/>
 </g>
 <g class="msg" style="animation-delay:0.9s">
-  <rect x="940" y="104" width="190" height="40" rx="20" fill="url(#pg)" stroke="none"/>
-  <rect x="958" y="117" width="104.50000000000001" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.75"/>
-  <rect x="958" y="127" width="66.5" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.5"/>
+  <path transform="translate(940 104)" d="M10,0 H190 V30 L180,40 H0 V10 Z" fill="url(#pg)" stroke="none"/>
+  <rect x="958" y="116" width="104.50000000000001" height="6" fill="#FFE7CC" fill-opacity="0.75"/>
+  <rect x="958" y="127" width="66.5" height="6" fill="#FFE7CC" fill-opacity="0.5"/>
 </g>
 <g class="msg" style="animation-delay:1.8s">
-  <rect x="800" y="156" width="220" height="40" rx="20" fill="#F4F6FD" stroke="#E2E7F5"/>
-  <rect x="818" y="169" width="121.00000000000001" height="6" rx="3" fill="#8A93B2" fill-opacity="0.75"/>
-  <rect x="818" y="179" width="77" height="6" rx="3" fill="#8A93B2" fill-opacity="0.5"/>
+  <path transform="translate(800 156)" d="M10,0 H220 V30 L210,40 H0 V10 Z" fill="#131111" stroke="#2B211F"/>
+  <rect x="818" y="168" width="121.00000000000001" height="6" fill="#6F6460" fill-opacity="0.75"/>
+  <rect x="818" y="179" width="77" height="6" fill="#6F6460" fill-opacity="0.5"/>
 </g>
 <g class="msg" style="animation-delay:2.7s">
-  <rect x="980" y="208" width="150" height="40" rx="20" fill="url(#pg)" stroke="none"/>
-  <rect x="998" y="221" width="82.5" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.75"/>
-  <rect x="998" y="231" width="52.5" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.5"/>
+  <path transform="translate(980 208)" d="M10,0 H150 V30 L140,40 H0 V10 Z" fill="url(#pg)" stroke="none"/>
+  <rect x="998" y="220" width="82.5" height="6" fill="#FFE7CC" fill-opacity="0.75"/>
+  <rect x="998" y="231" width="52.5" height="6" fill="#FFE7CC" fill-opacity="0.5"/>
+</g></g>
+<path d="M26.75,0.75 H1199.25 V289.25 L1173.25,315.25 H0.75 V26.75 Z" fill="none" stroke="#2B211F" stroke-width="1.5"/>
+<path d="M26.75,0.75 L0.75,26.75 M1173.25,315.25 L1199.25,289.25" stroke="#FF6B12" stroke-width="2" stroke-opacity="0.75"/>
+<path d="M1178,3 H1197 V22 M3,294 V313 H22" fill="none" stroke="#FFA024" stroke-width="2" stroke-opacity="0.55"/>
+<g transform="translate(56 40) skewX(-7)">
+  <path d="M3.62,17L5.83,19.21L12.53,19.21L14.74,17L12.53,14.79L5.83,14.79ZM28.78,2.21L30.99,4.42L37.69,4.42L39.9,2.21L37.69,0L30.99,0ZM28.78,31.79L30.99,34L37.69,34L39.9,31.79L37.69,29.58L30.99,29.58ZM27.37,18.41L25.16,20.62L25.16,28.17L27.37,30.38L29.58,28.17L29.58,20.62Z" fill="#24110E"/>
+  <g class="on" style="animation-delay:0s">
+    <path class="hum" d="M3.62,2.21L5.83,4.42L12.53,4.42L14.74,2.21L12.53,0L5.83,0ZM16.15,3.62L13.94,5.83L13.94,13.38L16.15,15.59L18.36,13.38L18.36,5.83ZM16.15,18.41L13.94,20.62L13.94,28.17L16.15,30.38L18.36,28.17L18.36,20.62ZM3.62,31.79L5.83,34L12.53,34L14.74,31.79L12.53,29.58L5.83,29.58ZM2.21,18.41L0,20.62L0,28.17L2.21,30.38L4.42,28.17L4.42,20.62ZM2.21,3.62L0,5.83L0,13.38L2.21,15.59L4.42,13.38L4.42,5.83ZM41.31,3.62L39.1,5.83L39.1,13.38L41.31,15.59L43.52,13.38L43.52,5.83ZM41.31,18.41L39.1,20.62L39.1,28.17L41.31,30.38L43.52,28.17L43.52,20.62ZM27.37,3.62L25.16,5.83L25.16,13.38L27.37,15.59L29.58,13.38L29.58,5.83ZM28.78,17L30.99,19.21L37.69,19.21L39.9,17L37.69,14.79L30.99,14.79Z" fill="#FF2B1C" filter="url(#haloS)"/>
+    <path d="M3.62,2.21L5.83,4.42L12.53,4.42L14.74,2.21L12.53,0L5.83,0ZM16.15,3.62L13.94,5.83L13.94,13.38L16.15,15.59L18.36,13.38L18.36,5.83ZM16.15,18.41L13.94,20.62L13.94,28.17L16.15,30.38L18.36,28.17L18.36,20.62ZM3.62,31.79L5.83,34L12.53,34L14.74,31.79L12.53,29.58L5.83,29.58ZM2.21,18.41L0,20.62L0,28.17L2.21,30.38L4.42,28.17L4.42,20.62ZM2.21,3.62L0,5.83L0,13.38L2.21,15.59L4.42,13.38L4.42,5.83ZM41.31,3.62L39.1,5.83L39.1,13.38L41.31,15.59L43.52,13.38L43.52,5.83ZM41.31,18.41L39.1,20.62L39.1,28.17L41.31,30.38L43.52,28.17L43.52,20.62ZM27.37,3.62L25.16,5.83L25.16,13.38L27.37,15.59L29.58,13.38L29.58,5.83ZM28.78,17L30.99,19.21L37.69,19.21L39.9,17L37.69,14.79L30.99,14.79Z" fill="url(#segRed)"/>
+  </g>
 </g>
+<text x="118" y="62" class="mono" font-size="14" fill="#A69A93" letter-spacing="1.2">ACADÊMICO · PÚBLICO</text>
+<g transform="translate(56 98) skewX(-9)">
+  
+  <g class="on" style="animation-delay:0.2s">
+    <path class="hum" d="M18.67,0L4.67,0L0,4.67L0,23.33L4.67,28L18.67,28M26.6,0L26.6,28M45.27,0L45.27,28M26.6,14L45.27,14M53.2,28L53.2,5.6L58.8,0L66.27,0L71.87,5.6L71.87,28M53.2,16.8L71.87,16.8M79.8,0L98.47,0M89.13,0L89.13,28M106.4,14L120.4,14L124.13,10.27L124.13,3.73L120.4,0L106.4,0L106.4,28L120.87,28L125.07,23.8L125.07,18.2L120.87,14M137.67,0L147,0L151.67,4.67L151.67,23.33L147,28L137.67,28L133,23.33L133,4.67L137.67,0M159.6,0L178.27,0M168.93,0L168.93,28M204.87,0L190.87,0L186.2,4.67L186.2,9.33L190.87,14L200.2,14L204.87,18.67L204.87,23.33L200.2,28L186.2,28M228.2,28L228.2,0L242.2,0L246.87,4.67L246.87,11.2L242.2,15.87L228.2,15.87M259.47,0L268.8,0L273.47,4.67L273.47,23.33L268.8,28L259.47,28L254.8,23.33L254.8,4.67L259.47,0M286.07,0L295.4,0L300.07,4.67L300.07,23.33L295.4,28L286.07,28L281.4,23.33L281.4,4.67L286.07,0" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="#FF6B12" stroke-width="5.71" filter="url(#haloS)"/>
+    <path d="M18.67,0L4.67,0L0,4.67L0,23.33L4.67,28L18.67,28M26.6,0L26.6,28M45.27,0L45.27,28M26.6,14L45.27,14M53.2,28L53.2,5.6L58.8,0L66.27,0L71.87,5.6L71.87,28M53.2,16.8L71.87,16.8M79.8,0L98.47,0M89.13,0L89.13,28M106.4,14L120.4,14L124.13,10.27L124.13,3.73L120.4,0L106.4,0L106.4,28L120.87,28L125.07,23.8L125.07,18.2L120.87,14M137.67,0L147,0L151.67,4.67L151.67,23.33L147,28L137.67,28L133,23.33L133,4.67L137.67,0M159.6,0L178.27,0M168.93,0L168.93,28M204.87,0L190.87,0L186.2,4.67L186.2,9.33L190.87,14L200.2,14L204.87,18.67L204.87,23.33L200.2,28L186.2,28M228.2,28L228.2,0L242.2,0L246.87,4.67L246.87,11.2L242.2,15.87L228.2,15.87M259.47,0L268.8,0L273.47,4.67L273.47,23.33L268.8,28L259.47,28L254.8,23.33L254.8,4.67L259.47,0M286.07,0L295.4,0L300.07,4.67L300.07,23.33L295.4,28L286.07,28L281.4,23.33L281.4,4.67L286.07,0" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="url(#ledA)" stroke-width="3.36"/>
+    <path d="M18.67,0L4.67,0L0,4.67L0,23.33L4.67,28L18.67,28M26.6,0L26.6,28M45.27,0L45.27,28M26.6,14L45.27,14M53.2,28L53.2,5.6L58.8,0L66.27,0L71.87,5.6L71.87,28M53.2,16.8L71.87,16.8M79.8,0L98.47,0M89.13,0L89.13,28M106.4,14L120.4,14L124.13,10.27L124.13,3.73L120.4,0L106.4,0L106.4,28L120.87,28L125.07,23.8L125.07,18.2L120.87,14M137.67,0L147,0L151.67,4.67L151.67,23.33L147,28L137.67,28L133,23.33L133,4.67L137.67,0M159.6,0L178.27,0M168.93,0L168.93,28M204.87,0L190.87,0L186.2,4.67L186.2,9.33L190.87,14L200.2,14L204.87,18.67L204.87,23.33L200.2,28L186.2,28M228.2,28L228.2,0L242.2,0L246.87,4.67L246.87,11.2L242.2,15.87L228.2,15.87M259.47,0L268.8,0L273.47,4.67L273.47,23.33L268.8,28L259.47,28L254.8,23.33L254.8,4.67L259.47,0M286.07,0L295.4,0L300.07,4.67L300.07,23.33L295.4,28L286.07,28L281.4,23.33L281.4,4.67L286.07,0" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="url(#ledScan)" stroke-width="3.36"/>
+    <path d="M18.67,0L4.67,0L0,4.67L0,23.33L4.67,28L18.67,28M26.6,0L26.6,28M45.27,0L45.27,28M26.6,14L45.27,14M53.2,28L53.2,5.6L58.8,0L66.27,0L71.87,5.6L71.87,28M53.2,16.8L71.87,16.8M79.8,0L98.47,0M89.13,0L89.13,28M106.4,14L120.4,14L124.13,10.27L124.13,3.73L120.4,0L106.4,0L106.4,28L120.87,28L125.07,23.8L125.07,18.2L120.87,14M137.67,0L147,0L151.67,4.67L151.67,23.33L147,28L137.67,28L133,23.33L133,4.67L137.67,0M159.6,0L178.27,0M168.93,0L168.93,28M204.87,0L190.87,0L186.2,4.67L186.2,9.33L190.87,14L200.2,14L204.87,18.67L204.87,23.33L200.2,28L186.2,28M228.2,28L228.2,0L242.2,0L246.87,4.67L246.87,11.2L242.2,15.87L228.2,15.87M259.47,0L268.8,0L273.47,4.67L273.47,23.33L268.8,28L259.47,28L254.8,23.33L254.8,4.67L259.47,0M286.07,0L295.4,0L300.07,4.67L300.07,23.33L295.4,28L286.07,28L281.4,23.33L281.4,4.67L286.07,0" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="#FFE7CC" stroke-width="0.87" stroke-opacity="0.7"/>
+  </g>
 </g>
-<rect x="1" y="1" width="1198" height="314" rx="23" fill="none" stroke="url(#edge)" stroke-width="2"/>
-<circle cx="78" cy="62" r="22" fill="url(#pg)"/>
-<text x="78" y="68.5" text-anchor="middle" class="mono" font-size="17" font-weight="700" fill="#FFFFFF">04</text>
-<text x="114" y="68" class="mono" font-size="15" fill="#4E587A" letter-spacing="0.8">ACADÊMICO · PÚBLICO</text>
-<text x="54" y="134" font-size="42" font-weight="800" fill="#111633" letter-spacing="-1.2">Chatbots POO</text>
-<text x="56" y="170" font-size="20" fill="#4E587A">Chatbots em Java que demonstram herança, interfaces e</text><text x="56" y="197" font-size="20" fill="#4E587A">polimorfismo, com interface web.</text>
-<text x="56" y="228" class="mono" font-size="15" font-weight="600" fill="url(#pg)">Sem dependências externas  ·  Disciplina de Engenharia da Computação</text>
-<g transform="translate(56 252)"><rect width="90.1" height="32" rx="16" fill="#ED8B00" fill-opacity="0.12" stroke="#ED8B00" stroke-opacity="0.55"/><text x="45" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#9A5A00">Java 17</text></g><g transform="translate(155.1 252)"><rect width="145" height="32" rx="16" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.55"/><text x="72.5" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#16899B">Servidor HTTP</text></g><g transform="translate(309 252)"><rect width="62.6" height="32" rx="16" fill="#E34F26" fill-opacity="0.12" stroke="#E34F26" stroke-opacity="0.55"/><text x="31.3" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#943319">HTML</text></g><g transform="translate(380.6 252)"><rect width="80.9" height="32" rx="16" fill="#3776AB" fill-opacity="0.12" stroke="#3776AB" stroke-opacity="0.55"/><text x="40.5" y="21" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#244D6F">Python</text></g>
+<text x="56" y="172" font-size="20" fill="#A69A93">Chatbots em Java que demonstram herança, interfaces e</text><text x="56" y="199" font-size="20" fill="#A69A93">polimorfismo, com interface web.</text>
+<text x="56" y="230" class="mono" font-size="15" fill="#FFA024">Sem dependências externas  ·  Disciplina de Engenharia da Computação</text>
+<g transform="translate(56 254)"><path d="M7,0 H85.8 V23 L78.8,30 H0 V7 Z" fill="#131111" stroke="#2B211F" stroke-width="1.2"/><rect x="0" y="12" width="2" height="6" fill="#FF6B12"/><text x="42.9" y="20" text-anchor="middle" class="mono" font-size="14" fill="#EDE6E1">Java 17</text></g><g transform="translate(150.8 254)"><path d="M7,0 H137 V23 L130,30 H0 V7 Z" fill="#131111" stroke="#2B211F" stroke-width="1.2"/><rect x="0" y="12" width="2" height="6" fill="#FF6B12"/><text x="68.5" y="20" text-anchor="middle" class="mono" font-size="14" fill="#EDE6E1">Servidor HTTP</text></g><g transform="translate(296.8 254)"><path d="M7,0 H60.2 V23 L53.2,30 H0 V7 Z" fill="#131111" stroke="#2B211F" stroke-width="1.2"/><rect x="0" y="12" width="2" height="6" fill="#FF6B12"/><text x="30.1" y="20" text-anchor="middle" class="mono" font-size="14" fill="#EDE6E1">HTML</text></g><g transform="translate(366 254)"><path d="M7,0 H77.2 V23 L70.2,30 H0 V7 Z" fill="#131111" stroke="#2B211F" stroke-width="1.2"/><rect x="0" y="12" width="2" height="6" fill="#FF6B12"/><text x="38.6" y="20" text-anchor="middle" class="mono" font-size="14" fill="#EDE6E1">Python</text></g>
 </svg>
