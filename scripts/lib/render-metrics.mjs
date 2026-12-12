@@ -196,7 +196,9 @@ export function statsCard(m, t) {
   const scopeNote =
     m.scope === 'owner'
       ? 'Inclui atividade privada visível ao dono do perfil.'
-      : 'Somente dados públicos; a atividade privada aparece quando ativada no perfil.';
+      : m.allTime.restricted > 0
+        ? `Inclui ${fmt(m.allTime.restricted)} contribuições privadas (só a contagem); commits e PRs são de repos públicos.`
+        : 'Somente dados públicos; a atividade privada aparece quando ativada no perfil.';
   const body = `<defs>
   ${glowFilter(60)}
   ${defs}
