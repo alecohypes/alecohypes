@@ -8,7 +8,7 @@ const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', '
 const r1 = (n) => Math.round(n * 10) / 10;
 
 // Languages are ranked by share and coloured along the LED palette (labels carry the names).
-const LANG_PALETTE = ['#FF2B1C', '#FF6B12', '#FFA024', '#FFD08A', '#B5130B', '#C9763A', '#8F837D', '#5E5551'];
+const LANG_PALETTE = ['#00FF41', '#00A82A', '#9CFFA8', '#006B12', '#D7FFD9', '#4FD66E', '#3F7047', '#1E4626'];
 
 // Label in a panel header: small amber mono caps after a lit indicator square.
 const header = (t, text, y = 52) =>
@@ -72,9 +72,9 @@ export function chart3d(m, t) {
   const c11 = P(weeks + pad, 7 + pad);
   const c01 = P(-pad, 7 + pad);
   const down = ([x, y]) => [x, y + T];
-  const slab = `<polygon points="${pts([c01, c11, down(c11), down(c01)])}" fill="#0A0808"/>
-<polygon points="${pts([c10, c11, down(c11), down(c10)])}" fill="#060505"/>
-<polygon points="${pts([c00, c10, c11, c01])}" fill="#100E0E" stroke="${t.border}" stroke-width="1"/>
+  const slab = `<polygon points="${pts([c01, c11, down(c11), down(c01)])}" fill="#020502"/>
+<polygon points="${pts([c10, c11, down(c11), down(c10)])}" fill="#010301"/>
+<polygon points="${pts([c00, c10, c11, c01])}" fill="#051008" stroke="${t.border}" stroke-width="1"/>
 <polyline points="${pts([c01, c11])}" fill="none" stroke="${t.led.orange}" stroke-opacity="0.45" stroke-width="1.2"/>`;
   const shadow = `<ellipse cx="${r1((c01[0] + c11[0]) / 2)}" cy="${r1(c11[1] + 26)}" rx="520" ry="26" fill="#000000" fill-opacity="0.6" filter="url(#soft)"/>`;
 

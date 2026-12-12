@@ -105,7 +105,31 @@ function banner(t) {
   const rule = `<path d="M84,${ruleY} H${r1(ruleEnd - 14)} L${r1(ruleEnd)},${ruleY - 10}" fill="none" stroke="${L.amber}" stroke-opacity="0.35" stroke-width="1.5"/>
 <rect class="sweep" x="84" y="${ruleY - 1.5}" width="90" height="3" fill="${L.red}"/>`;
 
+
+  // Digital rain: deterministic columns of glyphs falling at different speeds.
+  let seed = 7;
+  const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
+  const GL = '01アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモ0123456789Z:.=*+|';
+  const COL = 22;
+  const cols = [];
+  for (let x = 14; x < W; x += COL) {
+    const len = 8 + Math.floor(rnd() * 12);
+    const dur = (5 + rnd() * 7).toFixed(2);
+    const delay = (-rnd() * 12).toFixed(2);
+    const chars = Array.from({ length: len }, (_, k) => {
+      const ch = GL[Math.floor(rnd() * GL.length)];
+      const head = k === len - 1;
+      const op = head ? 1 : (0.15 + (0.75 * k) / len).toFixed(2);
+      return `<tspan x="${x}" dy="20" fill="${head ? '#E6FFE9' : '#00FF41'}" fill-opacity="${op}">${ch}</tspan>`;
+    }).join('');
+    cols.push(`<text class="drop mono" font-size="17" y="${-len * 20}" style="animation-duration:${dur}s;animation-delay:${delay}s">${chars}</text>`);
+  }
+  const rainDefs = `<linearGradient id="rainFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/><stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.3"/><stop offset="0.85" stop-color="#FFFFFF" stop-opacity="0.85"/></linearGradient>
+  <mask id="rainMask"><rect width="${W}" height="${H}" fill="url(#rainFade)"/></mask>`;
+  const rainSvg = `<g clip-path="url(#pnlC)"><g mask="url(#rainMask)">${cols.join('\n')}</g></g>`;
   const style = `${LED_CSS}${CARET_CSS}
+.drop { animation-name: fall; animation-timing-function: linear; animation-iteration-count: infinite; }
+@keyframes fall { from { transform: translateY(0); } to { transform: translateY(${H + 460}px); } }
 .sweep { animation: sweep 7s cubic-bezier(.6,0,.4,1) infinite; }
 @keyframes sweep { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(${r1(nameW - 120)}px); } }
 .fade { animation: fade 0.9s 1.1s ease-out backwards; }
@@ -116,9 +140,10 @@ function banner(t) {
   ${pn.defs}
   <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48,0 H0 V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.028"/></pattern>
   ${tw.defs}
+  ${rainDefs}
 </defs>
 ${pn.back}
-<path d="${chamfer(W, H, 34)}" fill="url(#grid)"/>
+${rainSvg}
 ${pn.frame}
 <text x="84" y="104" class="mono" font-size="17" fill="${t.muted}" letter-spacing="1"><tspan fill="${L.amber}">&gt;</tspan> olá, mundo! eu sou</text>
 <text x="${W - 56}" y="70" text-anchor="end" class="mono" font-size="14" fill="${t.faint}" letter-spacing="1.5">GITHUB.COM/${esc(PROFILE.login.toUpperCase())}</text>
