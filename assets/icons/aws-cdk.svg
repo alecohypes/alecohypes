@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="AWS CDK">
 <title>AWS CDK</title>
 <style>text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
-<path d="M13,1 H63 V51 L51,63 H1 V13 Z" fill="#131111" stroke="#2B211F" stroke-width="1.5"/>
-<path d="M13,1 L1,13" stroke="#FF6B12" stroke-width="2"/>
-<rect x="50" y="8" width="5" height="5" fill="#FF2B1C"/>
+<path d="M13,1 H63 V51 L51,63 H1 V13 Z" fill="#07100A" stroke="#0F2A14" stroke-width="1.5"/>
+<path d="M13,1 L1,13" stroke="#22E055" stroke-width="2"/>
+<rect x="50" y="8" width="5" height="5" fill="#00FF41"/>
 <g transform="translate(18 18)">
-  <rect x="1" y="1" width="26" height="26" rx="6.16" fill="none" stroke="#FFA024" stroke-width="1.6"/>
-  <text x="14" y="14" dy="0.35em" text-anchor="middle" font-size="12.32" font-weight="700" fill="#FFA024" class="mono">AC</text>
+  <rect x="1" y="1" width="26" height="26" rx="6.16" fill="none" stroke="#22E055" stroke-width="1.6"/>
+  <text x="14" y="14" dy="0.35em" text-anchor="middle" font-size="12.32" font-weight="700" fill="#22E055" class="mono">AC</text>
 </g>
 </svg>

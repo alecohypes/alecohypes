@@ -1,42 +1,42 @@
 // Design tokens shared by every generated SVG.
-// Direction: "LED cyberpunk" — matte black panels with red and orange LED signage.
+// Direction: "Matrix" — near-black panels with phosphor-green LED signage and digital rain.
 // LED effects are reserved for titles, indicators and metrics; descriptive text stays
 // plain and readable. Every element is a self-contained panel, so the same palette works
 // on GitHub's dark and light pages (only `page`, the colour around panels, differs).
 
 const LED = {
-  red: '#FF2B1C',
-  redDeep: '#B5130B',
-  orange: '#FF6B12',
-  amber: '#FFA024',
-  amberHi: '#FFC25C',
-  core: '#FFE7CC',
-  depth: '#3A0905',
-  off: '#24110E',
+  red: '#00FF41',
+  redDeep: '#008F11',
+  orange: '#22E055',
+  amber: '#22E055',
+  amberHi: '#9CFFA8',
+  core: '#EFFFF0',
+  depth: '#002508',
+  off: '#0A1F0D',
 };
 
 const PANEL = {
-  surface: '#0C0B0B',
-  surface2: '#131111',
-  border: '#2B211F',
-  grid: '#1C1716',
-  text: '#EDE6E1',
-  muted: '#A69A93',
-  faint: '#6F6460',
+  surface: '#030703',
+  surface2: '#07100A',
+  border: '#0F2A14',
+  grid: '#0A1A0D',
+  text: '#D7FFD9',
+  muted: '#7FBF86',
+  faint: '#3F7047',
   led: LED,
-  // Contribution heights: ember → red → orange → amber.
-  ramp: ['#6E140C', '#D8200F', '#FF6B12', '#FFB33D'],
-  empty: '#181414',
+  // Contribution heights: dark phosphor -> bright green -> white-hot.
+  ramp: ['#003B00', '#008F11', '#00FF41', '#B6FFB0'],
+  empty: '#071209',
   code: {
-    bg: '#0C0B0B',
-    bar: '#131010',
-    keyword: '#FF5A3D',
-    name: '#FFB347',
-    key: '#F08A5D',
-    string: '#F3D9B1',
-    punct: '#8F837D',
-    comment: '#6F6460',
-    number: '#FFA024',
+    bg: '#030703',
+    bar: '#060E08',
+    keyword: '#00FF41',
+    name: '#B6FFB0',
+    key: '#4FD66E',
+    string: '#D7FFD9',
+    punct: '#3F7047',
+    comment: '#3F7047',
+    number: '#9CFFA8',
   },
 };
 

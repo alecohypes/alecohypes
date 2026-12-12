@@ -108,10 +108,10 @@ function ledPath(text, size, wide = 1) {
 // Shared paint servers for every LED element in one SVG document.
 export function ledDefs(t) {
   const L = t.led;
-  return `<linearGradient id="ledR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${L.orange}"/><stop offset="0.55" stop-color="${L.red}"/><stop offset="1" stop-color="${L.redDeep}"/></linearGradient>
-  <linearGradient id="ledA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${L.amberHi}"/><stop offset="1" stop-color="${L.orange}"/></linearGradient>
-  <linearGradient id="segOn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${L.amberHi}"/><stop offset="1" stop-color="${L.orange}"/></linearGradient>
-  <linearGradient id="segRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${L.orange}"/><stop offset="1" stop-color="${L.red}"/></linearGradient>
+  return `<linearGradient id="ledR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D4FFD0"/><stop offset="0.45" stop-color="#00FF41"/><stop offset="1" stop-color="#00A82A"/></linearGradient>
+  <linearGradient id="ledA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CFFA8"/><stop offset="1" stop-color="#22E055"/></linearGradient>
+  <linearGradient id="segOn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CFFA8"/><stop offset="1" stop-color="#00E03A"/></linearGradient>
+  <linearGradient id="segRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D4FFD0"/><stop offset="1" stop-color="#00FF41"/></linearGradient>
   <pattern id="ledScan" width="6" height="3.2" patternUnits="userSpaceOnUse"><rect y="2.3" width="6" height="0.9" fill="#000000" fill-opacity="0.38"/></pattern>
   <filter id="halo" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
   <filter id="haloS" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.6"/></filter>`;

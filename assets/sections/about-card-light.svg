@@ -14,73 +14,73 @@ text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'S
 <defs>
   <clipPath id="pnlC"><path d="M26,0 H1200 V512 L1174,538 H0 V26 Z"/></clipPath>
   <pattern id="pnlM" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#FFFFFF" fill-opacity="0.035"/></pattern>
-  <radialGradient id="pnlG" cx="0.9" cy="0.9" r="0.5"><stop offset="0" stop-color="#FF2B1C" stop-opacity="0.16"/><stop offset="1" stop-color="#FF2B1C" stop-opacity="0"/></radialGradient>
-  <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#FF2B1C"/><stop offset="0.5" stop-color="#FF6B12"/><stop offset="1" stop-color="#FFA024" stop-opacity="0"/></linearGradient>
+  <radialGradient id="pnlG" cx="0.9" cy="0.9" r="0.5"><stop offset="0" stop-color="#00FF41" stop-opacity="0.16"/><stop offset="1" stop-color="#00FF41" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#00FF41"/><stop offset="0.5" stop-color="#22E055"/><stop offset="1" stop-color="#22E055" stop-opacity="0"/></linearGradient>
 </defs>
 <g clip-path="url(#pnlC)">
-  <rect width="1200" height="538" fill="#0C0B0B"/>
+  <rect width="1200" height="538" fill="#030703"/>
   <rect width="1200" height="538" fill="url(#pnlG)"/>
   <rect width="1200" height="538" fill="url(#pnlM)"/>
 </g>
 <g clip-path="url(#pnlC)">
-  <rect width="1200" height="56" fill="#131010"/>
-  <rect y="55" width="1200" height="1" fill="#2B211F"/>
+  <rect width="1200" height="56" fill="#060E08"/>
+  <rect y="55" width="1200" height="1" fill="#0F2A14"/>
   <rect y="55" width="420" height="1.5" fill="url(#edge)"/>
 </g>
-<rect x="30" y="22" width="11" height="11" fill="#FF2B1C"/><rect x="50" y="22" width="11" height="11" fill="#FF6B12"/><rect x="70" y="22" width="11" height="11" fill="#24110E"/>
+<rect x="30" y="22" width="11" height="11" fill="#00FF41"/><rect x="50" y="22" width="11" height="11" fill="#22E055"/><rect x="70" y="22" width="11" height="11" fill="#0A1F0D"/>
 <g transform="translate(112 12)">
-  <path d="M0,44 V8 L8,0 H156 V44" fill="#0C0B0B" stroke="#2B211F"/>
-  <rect x="16" y="14" width="20" height="16" fill="none" stroke="#FFA024" stroke-width="1.4"/>
-  <text x="26" y="26" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#FFA024">TS</text>
-  <text x="46" y="27" class="mono" font-size="15" fill="#EDE6E1">sobre.ts</text>
+  <path d="M0,44 V8 L8,0 H156 V44" fill="#030703" stroke="#0F2A14"/>
+  <rect x="16" y="14" width="20" height="16" fill="none" stroke="#22E055" stroke-width="1.4"/>
+  <text x="26" y="26" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#22E055">TS</text>
+  <text x="46" y="27" class="mono" font-size="15" fill="#D7FFD9">sobre.ts</text>
 </g>
-<text x="1166" y="34" text-anchor="end" class="mono" font-size="13" fill="#6F6460" letter-spacing="1">TYPESCRIPT · UTF-8</text>
+<text x="1166" y="34" text-anchor="end" class="mono" font-size="13" fill="#3F7047" letter-spacing="1">TYPESCRIPT · UTF-8</text>
 <g class="ln" style="animation-delay:0.15s">
-  <text x="52" y="112" class="mono" font-size="16" fill="#6F6460" text-anchor="end">01</text>
-  <text x="80" y="112" class="mono" font-size="21" xml:space="preserve"><tspan fill="#6F6460" font-style="italic">// sobre.ts</tspan></text>
+  <text x="52" y="112" class="mono" font-size="16" fill="#3F7047" text-anchor="end">01</text>
+  <text x="80" y="112" class="mono" font-size="21" xml:space="preserve"><tspan fill="#3F7047" font-style="italic">// sobre.ts</tspan></text>
 </g>
 <g class="ln" style="animation-delay:0.26s">
-  <text x="52" y="148" class="mono" font-size="16" fill="#6F6460" text-anchor="end">02</text>
-  <text x="80" y="148" class="mono" font-size="21" xml:space="preserve"><tspan fill="#FF5A3D">const </tspan><tspan fill="#FFB347">gabriel</tspan><tspan fill="#8F837D"> = {</tspan></text>
+  <text x="52" y="148" class="mono" font-size="16" fill="#3F7047" text-anchor="end">02</text>
+  <text x="80" y="148" class="mono" font-size="21" xml:space="preserve"><tspan fill="#00FF41">const </tspan><tspan fill="#B6FFB0">gabriel</tspan><tspan fill="#3F7047"> = {</tspan></text>
 </g>
 <g class="ln" style="animation-delay:0.37s">
-  <text x="52" y="184" class="mono" font-size="16" fill="#6F6460" text-anchor="end">03</text>
-  <text x="80" y="184" class="mono" font-size="21" xml:space="preserve"><tspan fill="#F08A5D">  cargo</tspan><tspan fill="#8F837D">: </tspan><tspan fill="#F3D9B1">'Desenvolvedor Full Stack'</tspan><tspan fill="#8F837D">,</tspan></text>
+  <text x="52" y="184" class="mono" font-size="16" fill="#3F7047" text-anchor="end">03</text>
+  <text x="80" y="184" class="mono" font-size="21" xml:space="preserve"><tspan fill="#4FD66E">  cargo</tspan><tspan fill="#3F7047">: </tspan><tspan fill="#D7FFD9">'Desenvolvedor Full Stack'</tspan><tspan fill="#3F7047">,</tspan></text>
 </g>
 <g class="ln" style="animation-delay:0.48s">
-  <text x="52" y="220" class="mono" font-size="16" fill="#6F6460" text-anchor="end">04</text>
-  <text x="80" y="220" class="mono" font-size="21" xml:space="preserve"><tspan fill="#F08A5D">  formacao</tspan><tspan fill="#8F837D">: </tspan><tspan fill="#F3D9B1">'Engenharia da Computação'</tspan><tspan fill="#8F837D">,</tspan></text>
+  <text x="52" y="220" class="mono" font-size="16" fill="#3F7047" text-anchor="end">04</text>
+  <text x="80" y="220" class="mono" font-size="21" xml:space="preserve"><tspan fill="#4FD66E">  formacao</tspan><tspan fill="#3F7047">: </tspan><tspan fill="#D7FFD9">'Engenharia da Computação'</tspan><tspan fill="#3F7047">,</tspan></text>
 </g>
 <g class="ln" style="animation-delay:0.59s">
-  <text x="52" y="256" class="mono" font-size="16" fill="#6F6460" text-anchor="end">05</text>
-  <text x="80" y="256" class="mono" font-size="21" xml:space="preserve"><tspan fill="#F08A5D">  agora</tspan><tspan fill="#8F837D">: </tspan><tspan fill="#F3D9B1">'Plataforma de saúde — API, 4 portais, Android, AWS'</tspan><tspan fill="#8F837D">,</tspan></text>
+  <text x="52" y="256" class="mono" font-size="16" fill="#3F7047" text-anchor="end">05</text>
+  <text x="80" y="256" class="mono" font-size="21" xml:space="preserve"><tspan fill="#4FD66E">  agora</tspan><tspan fill="#3F7047">: </tspan><tspan fill="#D7FFD9">'Plataforma de saúde — API, 4 portais, Android, AWS'</tspan><tspan fill="#3F7047">,</tspan></text>
 </g>
 <g class="ln" style="animation-delay:0.70s">
-  <text x="52" y="292" class="mono" font-size="16" fill="#6F6460" text-anchor="end">06</text>
-  <text x="80" y="292" class="mono" font-size="21" xml:space="preserve"><tspan fill="#F08A5D">  backend</tspan><tspan fill="#8F837D">: [</tspan><tspan fill="#F3D9B1">'NestJS'</tspan><tspan fill="#8F837D">, </tspan><tspan fill="#F3D9B1">'Laravel'</tspan><tspan fill="#8F837D">, </tspan><tspan fill="#F3D9B1">'PostgreSQL'</tspan><tspan fill="#8F837D">],</tspan></text>
+  <text x="52" y="292" class="mono" font-size="16" fill="#3F7047" text-anchor="end">06</text>
+  <text x="80" y="292" class="mono" font-size="21" xml:space="preserve"><tspan fill="#4FD66E">  backend</tspan><tspan fill="#3F7047">: [</tspan><tspan fill="#D7FFD9">'NestJS'</tspan><tspan fill="#3F7047">, </tspan><tspan fill="#D7FFD9">'Laravel'</tspan><tspan fill="#3F7047">, </tspan><tspan fill="#D7FFD9">'PostgreSQL'</tspan><tspan fill="#3F7047">],</tspan></text>
 </g>
 <g class="ln" style="animation-delay:0.81s">
-  <text x="52" y="328" class="mono" font-size="16" fill="#6F6460" text-anchor="end">07</text>
-  <text x="80" y="328" class="mono" font-size="21" xml:space="preserve"><tspan fill="#F08A5D">  frontend</tspan><tspan fill="#8F837D">: [</tspan><tspan fill="#F3D9B1">'Vue 3'</tspan><tspan fill="#8F837D">, </tspan><tspan fill="#F3D9B1">'React'</tspan><tspan fill="#8F837D">, </tspan><tspan fill="#F3D9B1">'Next.js'</tspan><tspan fill="#8F837D">],</tspan></text>
+  <text x="52" y="328" class="mono" font-size="16" fill="#3F7047" text-anchor="end">07</text>
+  <text x="80" y="328" class="mono" font-size="21" xml:space="preserve"><tspan fill="#4FD66E">  frontend</tspan><tspan fill="#3F7047">: [</tspan><tspan fill="#D7FFD9">'Vue 3'</tspan><tspan fill="#3F7047">, </tspan><tspan fill="#D7FFD9">'React'</tspan><tspan fill="#3F7047">, </tspan><tspan fill="#D7FFD9">'Next.js'</tspan><tspan fill="#3F7047">],</tspan></text>
 </g>
 <g class="ln" style="animation-delay:0.92s">
-  <text x="52" y="364" class="mono" font-size="16" fill="#6F6460" text-anchor="end">08</text>
-  <text x="80" y="364" class="mono" font-size="21" xml:space="preserve"><tspan fill="#F08A5D">  mobile</tspan><tspan fill="#8F837D">: </tspan><tspan fill="#F3D9B1">'Capacitor + Android'</tspan><tspan fill="#8F837D">,</tspan></text>
+  <text x="52" y="364" class="mono" font-size="16" fill="#3F7047" text-anchor="end">08</text>
+  <text x="80" y="364" class="mono" font-size="21" xml:space="preserve"><tspan fill="#4FD66E">  mobile</tspan><tspan fill="#3F7047">: </tspan><tspan fill="#D7FFD9">'Capacitor + Android'</tspan><tspan fill="#3F7047">,</tspan></text>
 </g>
 <g class="ln" style="animation-delay:1.03s">
-  <text x="52" y="400" class="mono" font-size="16" fill="#6F6460" text-anchor="end">09</text>
-  <text x="80" y="400" class="mono" font-size="21" xml:space="preserve"><tspan fill="#F08A5D">  habitos</tspan><tspan fill="#8F837D">: [</tspan><tspan fill="#F3D9B1">'PRs pequenos'</tspan><tspan fill="#8F837D">, </tspan><tspan fill="#F3D9B1">'testes + CI'</tspan><tspan fill="#8F837D">, </tspan><tspan fill="#F3D9B1">'segurança por padrão'</tspan><tspan fill="#8F837D">],</tspan></text>
+  <text x="52" y="400" class="mono" font-size="16" fill="#3F7047" text-anchor="end">09</text>
+  <text x="80" y="400" class="mono" font-size="21" xml:space="preserve"><tspan fill="#4FD66E">  habitos</tspan><tspan fill="#3F7047">: [</tspan><tspan fill="#D7FFD9">'PRs pequenos'</tspan><tspan fill="#3F7047">, </tspan><tspan fill="#D7FFD9">'testes + CI'</tspan><tspan fill="#3F7047">, </tspan><tspan fill="#D7FFD9">'segurança por padrão'</tspan><tspan fill="#3F7047">],</tspan></text>
 </g>
 <g class="ln" style="animation-delay:1.14s">
-  <text x="52" y="436" class="mono" font-size="16" fill="#6F6460" text-anchor="end">10</text>
-  <text x="80" y="436" class="mono" font-size="21" xml:space="preserve"><tspan fill="#F08A5D">  ia</tspan><tspan fill="#8F837D">: </tspan><tspan fill="#F3D9B1">'Claude Code no dia a dia'</tspan><tspan fill="#8F837D">,</tspan></text>
+  <text x="52" y="436" class="mono" font-size="16" fill="#3F7047" text-anchor="end">10</text>
+  <text x="80" y="436" class="mono" font-size="21" xml:space="preserve"><tspan fill="#4FD66E">  ia</tspan><tspan fill="#3F7047">: </tspan><tspan fill="#D7FFD9">'Claude Code no dia a dia'</tspan><tspan fill="#3F7047">,</tspan></text>
 </g>
 <g class="ln" style="animation-delay:1.25s">
-  <text x="52" y="472" class="mono" font-size="16" fill="#6F6460" text-anchor="end">11</text>
-  <text x="80" y="472" class="mono" font-size="21" xml:space="preserve"><tspan fill="#8F837D">};</tspan></text>
+  <text x="52" y="472" class="mono" font-size="16" fill="#3F7047" text-anchor="end">11</text>
+  <text x="80" y="472" class="mono" font-size="21" xml:space="preserve"><tspan fill="#3F7047">};</tspan></text>
 </g>
-<rect class="caret" x="109.2" y="454" width="11" height="23" fill="#FFA024"/>
-<path d="M26.75,0.75 H1199.25 V511.25 L1173.25,537.25 H0.75 V26.75 Z" fill="none" stroke="#2B211F" stroke-width="1.5"/>
-<path d="M26.75,0.75 L0.75,26.75 M1173.25,537.25 L1199.25,511.25" stroke="#FF6B12" stroke-width="2" stroke-opacity="0.75"/>
-<path d="M1178,3 H1197 V22 M3,516 V535 H22" fill="none" stroke="#FFA024" stroke-width="2" stroke-opacity="0.55"/>
+<rect class="caret" x="109.2" y="454" width="11" height="23" fill="#22E055"/>
+<path d="M26.75,0.75 H1199.25 V511.25 L1173.25,537.25 H0.75 V26.75 Z" fill="none" stroke="#0F2A14" stroke-width="1.5"/>
+<path d="M26.75,0.75 L0.75,26.75 M1173.25,537.25 L1199.25,511.25" stroke="#22E055" stroke-width="2" stroke-opacity="0.75"/>
+<path d="M1178,3 H1197 V22 M3,516 V535 H22" fill="none" stroke="#22E055" stroke-width="2" stroke-opacity="0.55"/>
 </svg>
