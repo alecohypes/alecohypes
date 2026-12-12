@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
 <title id="t">alecohypes — linguagens</title>
-<desc id="d">TypeScript 62.7%, JavaScript 21.0%, Java 7.2%, Python 4.2%, HTML 3.4%, CSS 1.4%</desc>
+<desc id="d">TypeScript 61.6%, JavaScript 22.5%, Java 7.1%, Python 4.2%, HTML 3.3%, CSS 1.4%</desc>
 <style>
 text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -37,50 +37,50 @@ text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'S
 <path d="M1178,3 H1197 V22 M3,278 V297 H22" fill="none" stroke="#22E055" stroke-width="2" stroke-opacity="0.55"/>
 <rect x="48" y="41" width="8" height="8" fill="#00FF41"/><text x="66" y="52" class="mono" font-size="15" fill="#22E055" letter-spacing="1.8">LINGUAGENS</text>
 <circle cx="170" cy="162" r="82" fill="none" stroke="#0A1A0D" stroke-width="26"/>
-<circle class="arc" style="animation-delay:0.00s" cx="170" cy="162" r="82" fill="none" stroke="#00FF41" stroke-width="26" stroke-dasharray="320.2 515.2" stroke-dashoffset="0" transform="rotate(-90 170 162)"/>
-<circle class="arc" style="animation-delay:0.12s" cx="170" cy="162" r="82" fill="none" stroke="#00A82A" stroke-width="26" stroke-dasharray="105.3 515.2" stroke-dashoffset="-323.2" transform="rotate(-90 170 162)"/>
-<circle class="arc" style="animation-delay:0.24s" cx="170" cy="162" r="82" fill="none" stroke="#9CFFA8" stroke-width="26" stroke-dasharray="34.3 515.2" stroke-dashoffset="-431.6" transform="rotate(-90 170 162)"/>
-<circle class="arc" style="animation-delay:0.36s" cx="170" cy="162" r="82" fill="none" stroke="#006B12" stroke-width="26" stroke-dasharray="18.8 515.2" stroke-dashoffset="-468.9" transform="rotate(-90 170 162)"/>
-<circle class="arc" style="animation-delay:0.48s" cx="170" cy="162" r="82" fill="none" stroke="#D7FFD9" stroke-width="26" stroke-dasharray="14.3 515.2" stroke-dashoffset="-490.7" transform="rotate(-90 170 162)"/>
-<circle class="arc" style="animation-delay:0.60s" cx="170" cy="162" r="82" fill="none" stroke="#4FD66E" stroke-width="26" stroke-dasharray="4.2 515.2" stroke-dashoffset="-508" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.00s" cx="170" cy="162" r="82" fill="none" stroke="#00FF41" stroke-width="26" stroke-dasharray="314.3 515.2" stroke-dashoffset="0" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.12s" cx="170" cy="162" r="82" fill="none" stroke="#00A82A" stroke-width="26" stroke-dasharray="112.8 515.2" stroke-dashoffset="-317.3" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.24s" cx="170" cy="162" r="82" fill="none" stroke="#9CFFA8" stroke-width="26" stroke-dasharray="33.6 515.2" stroke-dashoffset="-433.1" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.36s" cx="170" cy="162" r="82" fill="none" stroke="#006B12" stroke-width="26" stroke-dasharray="18.4 515.2" stroke-dashoffset="-469.7" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.48s" cx="170" cy="162" r="82" fill="none" stroke="#D7FFD9" stroke-width="26" stroke-dasharray="14 515.2" stroke-dashoffset="-491.2" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.60s" cx="170" cy="162" r="82" fill="none" stroke="#4FD66E" stroke-width="26" stroke-dasharray="4.1 515.2" stroke-dashoffset="-508.1" transform="rotate(-90 170 162)"/>
 <g transform="translate(142.8 136) skewX(-7)">
-  <path d="M14.25,3.2L12.3,5.15L12.3,11.8L14.25,13.75L16.2,11.8L16.2,5.15ZM24.15,16.25L22.2,18.2L22.2,24.85L24.15,26.8L26.1,24.85L26.1,18.2ZM24.15,3.2L22.2,5.15L22.2,11.8L24.15,13.75L26.1,11.8L26.1,5.15Z" fill="#0A1F0D"/>
+  <path d="M14.25,3.2L12.3,5.15L12.3,11.8L14.25,13.75L16.2,11.8L16.2,5.15ZM36.45,16.25L34.5,18.2L34.5,24.85L36.45,26.8L38.4,24.85L38.4,18.2ZM24.15,3.2L22.2,5.15L22.2,11.8L24.15,13.75L26.1,11.8L26.1,5.15Z" fill="#0A1F0D"/>
   <g class="on" style="animation-delay:0s">
-    <path class="hum" d="M3.2,1.95L5.15,3.9L11.05,3.9L13,1.95L11.05,0L5.15,0ZM14.25,16.25L12.3,18.2L12.3,24.85L14.25,26.8L16.2,24.85L16.2,18.2ZM3.2,28.05L5.15,30L11.05,30L13,28.05L11.05,26.1L5.15,26.1ZM1.95,16.25L0,18.2L0,24.85L1.95,26.8L3.9,24.85L3.9,18.2ZM1.95,3.2L0,5.15L0,11.8L1.95,13.75L3.9,11.8L3.9,5.15ZM3.2,15L5.15,16.95L11.05,16.95L13,15L11.05,13.05L5.15,13.05ZM25.4,1.95L27.35,3.9L33.25,3.9L35.2,1.95L33.25,0L27.35,0ZM36.45,3.2L34.5,5.15L34.5,11.8L36.45,13.75L38.4,11.8L38.4,5.15ZM36.45,16.25L34.5,18.2L34.5,24.85L36.45,26.8L38.4,24.85L38.4,18.2ZM25.4,28.05L27.35,30L33.25,30L35.2,28.05L33.25,26.1L27.35,26.1ZM25.4,15L27.35,16.95L33.25,16.95L35.2,15L33.25,13.05L27.35,13.05Z" fill="#22E055" filter="url(#haloS)"/>
-    <path d="M3.2,1.95L5.15,3.9L11.05,3.9L13,1.95L11.05,0L5.15,0ZM14.25,16.25L12.3,18.2L12.3,24.85L14.25,26.8L16.2,24.85L16.2,18.2ZM3.2,28.05L5.15,30L11.05,30L13,28.05L11.05,26.1L5.15,26.1ZM1.95,16.25L0,18.2L0,24.85L1.95,26.8L3.9,24.85L3.9,18.2ZM1.95,3.2L0,5.15L0,11.8L1.95,13.75L3.9,11.8L3.9,5.15ZM3.2,15L5.15,16.95L11.05,16.95L13,15L11.05,13.05L5.15,13.05ZM25.4,1.95L27.35,3.9L33.25,3.9L35.2,1.95L33.25,0L27.35,0ZM36.45,3.2L34.5,5.15L34.5,11.8L36.45,13.75L38.4,11.8L38.4,5.15ZM36.45,16.25L34.5,18.2L34.5,24.85L36.45,26.8L38.4,24.85L38.4,18.2ZM25.4,28.05L27.35,30L33.25,30L35.2,28.05L33.25,26.1L27.35,26.1ZM25.4,15L27.35,16.95L33.25,16.95L35.2,15L33.25,13.05L27.35,13.05Z" fill="url(#segOn)"/>
+    <path class="hum" d="M3.2,1.95L5.15,3.9L11.05,3.9L13,1.95L11.05,0L5.15,0ZM14.25,16.25L12.3,18.2L12.3,24.85L14.25,26.8L16.2,24.85L16.2,18.2ZM3.2,28.05L5.15,30L11.05,30L13,28.05L11.05,26.1L5.15,26.1ZM1.95,16.25L0,18.2L0,24.85L1.95,26.8L3.9,24.85L3.9,18.2ZM1.95,3.2L0,5.15L0,11.8L1.95,13.75L3.9,11.8L3.9,5.15ZM3.2,15L5.15,16.95L11.05,16.95L13,15L11.05,13.05L5.15,13.05ZM25.4,1.95L27.35,3.9L33.25,3.9L35.2,1.95L33.25,0L27.35,0ZM36.45,3.2L34.5,5.15L34.5,11.8L36.45,13.75L38.4,11.8L38.4,5.15ZM25.4,28.05L27.35,30L33.25,30L35.2,28.05L33.25,26.1L27.35,26.1ZM24.15,16.25L22.2,18.2L22.2,24.85L24.15,26.8L26.1,24.85L26.1,18.2ZM25.4,15L27.35,16.95L33.25,16.95L35.2,15L33.25,13.05L27.35,13.05Z" fill="#22E055" filter="url(#haloS)"/>
+    <path d="M3.2,1.95L5.15,3.9L11.05,3.9L13,1.95L11.05,0L5.15,0ZM14.25,16.25L12.3,18.2L12.3,24.85L14.25,26.8L16.2,24.85L16.2,18.2ZM3.2,28.05L5.15,30L11.05,30L13,28.05L11.05,26.1L5.15,26.1ZM1.95,16.25L0,18.2L0,24.85L1.95,26.8L3.9,24.85L3.9,18.2ZM1.95,3.2L0,5.15L0,11.8L1.95,13.75L3.9,11.8L3.9,5.15ZM3.2,15L5.15,16.95L11.05,16.95L13,15L11.05,13.05L5.15,13.05ZM25.4,1.95L27.35,3.9L33.25,3.9L35.2,1.95L33.25,0L27.35,0ZM36.45,3.2L34.5,5.15L34.5,11.8L36.45,13.75L38.4,11.8L38.4,5.15ZM25.4,28.05L27.35,30L33.25,30L35.2,28.05L33.25,26.1L27.35,26.1ZM24.15,16.25L22.2,18.2L22.2,24.85L24.15,26.8L26.1,24.85L26.1,18.2ZM25.4,15L27.35,16.95L33.25,16.95L35.2,15L33.25,13.05L27.35,13.05Z" fill="url(#segOn)"/>
   </g>
 </g>
 <text x="185.2" y="166" class="mono" font-size="16" fill="#7FBF86">%</text>
 <text x="170" y="190" text-anchor="middle" class="mono" font-size="13" fill="#7FBF86">TypeScript</text>
 <rect x="330" y="79" width="12" height="12" fill="#00FF41"/>
 <text x="354" y="92" font-size="18" font-weight="600" fill="#D7FFD9">TypeScript</text>
-<text x="710" y="92" text-anchor="end" class="mono" font-size="15" fill="#7FBF86">62.7%</text>
+<text x="710" y="92" text-anchor="end" class="mono" font-size="15" fill="#7FBF86">61.6%</text>
 <rect x="330" y="102" width="380" height="6" fill="#0A1A0D"/>
-<rect class="bar" style="animation-delay:0.20s" x="330" y="102" width="238.4" height="6" fill="#00FF41"/>
+<rect class="bar" style="animation-delay:0.20s" x="330" y="102" width="234" height="6" fill="#00FF41"/>
 <rect x="330" y="125" width="12" height="12" fill="#00A82A"/>
 <text x="354" y="138" font-size="18" font-weight="600" fill="#D7FFD9">JavaScript</text>
-<text x="710" y="138" text-anchor="end" class="mono" font-size="15" fill="#7FBF86">21.0%</text>
+<text x="710" y="138" text-anchor="end" class="mono" font-size="15" fill="#7FBF86">22.5%</text>
 <rect x="330" y="148" width="380" height="6" fill="#0A1A0D"/>
-<rect class="bar" style="animation-delay:0.30s" x="330" y="148" width="79.9" height="6" fill="#00A82A"/>
+<rect class="bar" style="animation-delay:0.30s" x="330" y="148" width="85.4" height="6" fill="#00A82A"/>
 <rect x="330" y="171" width="12" height="12" fill="#9CFFA8"/>
 <text x="354" y="184" font-size="18" font-weight="600" fill="#D7FFD9">Java</text>
-<text x="710" y="184" text-anchor="end" class="mono" font-size="15" fill="#7FBF86">7.2%</text>
+<text x="710" y="184" text-anchor="end" class="mono" font-size="15" fill="#7FBF86">7.1%</text>
 <rect x="330" y="194" width="380" height="6" fill="#0A1A0D"/>
-<rect class="bar" style="animation-delay:0.40s" x="330" y="194" width="27.5" height="6" fill="#9CFFA8"/>
+<rect class="bar" style="animation-delay:0.40s" x="330" y="194" width="27" height="6" fill="#9CFFA8"/>
 <rect x="770" y="79" width="12" height="12" fill="#006B12"/>
 <text x="794" y="92" font-size="18" font-weight="600" fill="#D7FFD9">Python</text>
 <text x="1150" y="92" text-anchor="end" class="mono" font-size="15" fill="#7FBF86">4.2%</text>
 <rect x="770" y="102" width="380" height="6" fill="#0A1A0D"/>
-<rect class="bar" style="animation-delay:0.50s" x="770" y="102" width="16.1" height="6" fill="#006B12"/>
+<rect class="bar" style="animation-delay:0.50s" x="770" y="102" width="15.8" height="6" fill="#006B12"/>
 <rect x="770" y="125" width="12" height="12" fill="#D7FFD9"/>
 <text x="794" y="138" font-size="18" font-weight="600" fill="#D7FFD9">HTML</text>
-<text x="1150" y="138" text-anchor="end" class="mono" font-size="15" fill="#7FBF86">3.4%</text>
+<text x="1150" y="138" text-anchor="end" class="mono" font-size="15" fill="#7FBF86">3.3%</text>
 <rect x="770" y="148" width="380" height="6" fill="#0A1A0D"/>
-<rect class="bar" style="animation-delay:0.60s" x="770" y="148" width="12.8" height="6" fill="#D7FFD9"/>
+<rect class="bar" style="animation-delay:0.60s" x="770" y="148" width="12.5" height="6" fill="#D7FFD9"/>
 <rect x="770" y="171" width="12" height="12" fill="#4FD66E"/>
 <text x="794" y="184" font-size="18" font-weight="600" fill="#D7FFD9">CSS</text>
 <text x="1150" y="184" text-anchor="end" class="mono" font-size="15" fill="#7FBF86">1.4%</text>
 <rect x="770" y="194" width="380" height="6" fill="#0A1A0D"/>
-<rect class="bar" style="animation-delay:0.70s" x="770" y="194" width="5.3" height="6" fill="#4FD66E"/>
+<rect class="bar" style="animation-delay:0.70s" x="770" y="194" width="5.2" height="6" fill="#4FD66E"/>
 <text x="48" y="282" class="mono" font-size="12.5" fill="#3F7047">Por tamanho de código em 5 repositórios meus ou em que contribuí (repositório inteiro, não só minhas linhas).</text>
 </svg>
