@@ -1,72 +1,54 @@
 // Design tokens shared by every generated SVG.
-// Direction: "aurora" — deep navy surfaces lit by a violet → blue → cyan → emerald gradient,
-// with a warm pink/amber counterpoint. Page backgrounds match GitHub's own themes so
-// full-bleed elements (banner wave, footer) blend into the page.
+// Direction: "LED cyberpunk" — matte black panels with red and orange LED signage.
+// LED effects are reserved for titles, indicators and metrics; descriptive text stays
+// plain and readable. Every element is a self-contained panel, so the same palette works
+// on GitHub's dark and light pages (only `page`, the colour around panels, differs).
 
-export const THEMES = {
-  dark: {
-    name: 'dark',
-    page: '#0D1117', // GitHub dark page background
-    surface: '#0E1322',
-    surface2: '#151B2E',
-    border: '#232B45',
-    grid: '#1A2138',
-    text: '#EEF1FF',
-    muted: '#9AA4C7',
-    faint: '#5F6A8F',
-    aurora: ['#A78BFA', '#60A5FA', '#22D3EE', '#34D399'],
-    warm: ['#F472B6', '#FB923C'],
-    blobs: ['#7C3AED', '#2563EB', '#06B6D4', '#DB2777'],
-    blobOpacity: 0.55,
-    // Contribution heights: cyan → indigo → fuchsia → pink.
-    ramp: ['#22D3EE', '#6366F1', '#C026D3', '#F472B6'],
-    empty: '#171D33',
-    code: {
-      bg: '#0B1020',
-      bar: '#121831',
-      keyword: '#C792EA',
-      name: '#82AAFF',
-      key: '#7FDBCA',
-      string: '#C3E88D',
-      punct: '#89DDFF',
-      comment: '#5F6A8F',
-      number: '#F78C6C',
-    },
-  },
-  light: {
-    name: 'light',
-    page: '#FFFFFF',
-    surface: '#FFFFFF',
-    surface2: '#F4F6FD',
-    border: '#E2E7F5',
-    grid: '#EDF0FA',
-    text: '#111633',
-    muted: '#4E587A',
-    faint: '#8A93B2',
-    aurora: ['#7C3AED', '#2563EB', '#0891B2', '#059669'],
-    warm: ['#DB2777', '#EA580C'],
-    blobs: ['#C4B5FD', '#93C5FD', '#67E8F9', '#F9A8D4'],
-    blobOpacity: 0.7,
-    ramp: ['#06B6D4', '#4F46E5', '#A21CAF', '#DB2777'],
-    empty: '#E9EDF7',
-    code: {
-      bg: '#FBFCFF',
-      bar: '#F0F3FB',
-      keyword: '#7C3AED',
-      name: '#2563EB',
-      key: '#0E7490',
-      string: '#15803D',
-      punct: '#0369A1',
-      comment: '#8A93B2',
-      number: '#C2410C',
-    },
+const LED = {
+  red: '#FF2B1C',
+  redDeep: '#B5130B',
+  orange: '#FF6B12',
+  amber: '#FFA024',
+  amberHi: '#FFC25C',
+  core: '#FFE7CC',
+  depth: '#3A0905',
+  off: '#24110E',
+};
+
+const PANEL = {
+  surface: '#0C0B0B',
+  surface2: '#131111',
+  border: '#2B211F',
+  grid: '#1C1716',
+  text: '#EDE6E1',
+  muted: '#A69A93',
+  faint: '#6F6460',
+  led: LED,
+  // Contribution heights: ember → red → orange → amber.
+  ramp: ['#6E140C', '#D8200F', '#FF6B12', '#FFB33D'],
+  empty: '#181414',
+  code: {
+    bg: '#0C0B0B',
+    bar: '#131010',
+    keyword: '#FF5A3D',
+    name: '#FFB347',
+    key: '#F08A5D',
+    string: '#F3D9B1',
+    punct: '#8F837D',
+    comment: '#6F6460',
+    number: '#FFA024',
   },
 };
 
+export const THEMES = {
+  dark: { name: 'dark', page: '#0D1117', ...PANEL },
+  light: { name: 'light', page: '#FFFFFF', ...PANEL },
+};
+
 export const FONT_SANS =
-  "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif";
+  "'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif";
 export const FONT_MONO =
-  "ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace";
+  "'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace";
 
 export function esc(value) {
   return String(value)

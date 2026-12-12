@@ -1,75 +1,114 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
 <title id="t">alecohypes — métricas do GitHub</title>
-<desc id="d">781 contribuições, 21 commits, 5 pull requests, 5 repos públicos, 12d maior sequência</desc>
+<desc id="d">781 contribuições, 21 commits, 5 pull requests, 5 repos públicos, 12 maior sequência</desc>
 <style>
-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
-.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
 
+.on { animation: energize 1.4s linear backwards; }
+@keyframes energize { 0% { opacity: 0.08; } 9% { opacity: 0.85; } 13% { opacity: 0.2; } 22% { opacity: 1; } 27% { opacity: 0.55; } 36%, 100% { opacity: 1; } }
+.hum { animation: hum 4.6s ease-in-out infinite; }
+@keyframes hum { 0%, 100% { opacity: 0.42; } 50% { opacity: 0.62; } }
 .tile { animation: up 0.8s cubic-bezier(.2,.8,.2,1) backwards; }
 @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <defs>
-  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
-  <linearGradient id="t0" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#7C3AED"/><stop offset="1.000" stop-color="#2563EB"/></linearGradient>
-<linearGradient id="t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#059669"/><stop offset="1.000" stop-color="#0891B2"/></linearGradient>
-<linearGradient id="t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#7C3AED"/><stop offset="1.000" stop-color="#DB2777"/></linearGradient>
-<linearGradient id="t3" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#2563EB"/><stop offset="1.000" stop-color="#0891B2"/></linearGradient>
-<linearGradient id="t4" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#EA580C"/><stop offset="1.000" stop-color="#DB2777"/></linearGradient>
-  <linearGradient id="title" x1="0" y1="0" x2="2" y2="0" spreadMethod="reflect"><stop offset="0.000" stop-color="#DB2777"/><stop offset="0.125" stop-color="#7C3AED"/><stop offset="0.250" stop-color="#2563EB"/><stop offset="0.375" stop-color="#0891B2"/><stop offset="0.500" stop-color="#059669"/><stop offset="0.625" stop-color="#0891B2"/><stop offset="0.750" stop-color="#2563EB"/><stop offset="0.875" stop-color="#7C3AED"/><stop offset="1.000" stop-color="#DB2777"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0; -1 0; 0 0" dur="9s" repeatCount="indefinite"/></linearGradient>
-  <clipPath id="card"><rect width="1200" height="300" rx="24"/></clipPath>
+  <linearGradient id="ledR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B12"/><stop offset="0.55" stop-color="#FF2B1C"/><stop offset="1" stop-color="#B5130B"/></linearGradient>
+  <linearGradient id="ledA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC25C"/><stop offset="1" stop-color="#FF6B12"/></linearGradient>
+  <linearGradient id="segOn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC25C"/><stop offset="1" stop-color="#FF6B12"/></linearGradient>
+  <linearGradient id="segRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B12"/><stop offset="1" stop-color="#FF2B1C"/></linearGradient>
+  <pattern id="ledScan" width="6" height="3.2" patternUnits="userSpaceOnUse"><rect y="2.3" width="6" height="0.9" fill="#000000" fill-opacity="0.38"/></pattern>
+  <filter id="halo" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="haloS" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.6"/></filter>
+  <clipPath id="pnlC"><path d="M26,0 H1200 V274 L1174,300 H0 V26 Z"/></clipPath>
+  <pattern id="pnlM" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#FFFFFF" fill-opacity="0.035"/></pattern>
+  <radialGradient id="pnlG" cx="0.15" cy="0.2" r="0.5"><stop offset="0" stop-color="#FF2B1C" stop-opacity="0.16"/><stop offset="1" stop-color="#FF2B1C" stop-opacity="0"/></radialGradient>
 </defs>
-<g clip-path="url(#card)">
-  <rect width="1200" height="300" fill="#FFFFFF"/>
-  <g filter="url(#glow)" opacity="0.3"><circle cx="160" cy="40" r="150" fill="#C4B5FD"/><circle cx="1080" cy="260" r="160" fill="#F9A8D4"/><circle cx="640" cy="300" r="130" fill="#67E8F9"/></g>
+<g clip-path="url(#pnlC)">
+  <rect width="1200" height="300" fill="#0C0B0B"/>
+  <rect width="1200" height="300" fill="url(#pnlG)"/>
+  <rect width="1200" height="300" fill="url(#pnlM)"/>
 </g>
-<rect x="1" y="1" width="1198" height="298" rx="23" fill="none" stroke="#E2E7F5" stroke-width="1.5"/>
-<text x="48" y="52" class="mono" font-size="15" fill="#4E587A" letter-spacing="1.5">MÉTRICAS DO GITHUB</text>
+<path d="M26.75,0.75 H1199.25 V273.25 L1173.25,299.25 H0.75 V26.75 Z" fill="none" stroke="#2B211F" stroke-width="1.5"/>
+<path d="M26.75,0.75 L0.75,26.75 M1173.25,299.25 L1199.25,273.25" stroke="#FF6B12" stroke-width="2" stroke-opacity="0.75"/>
+<path d="M1178,3 H1197 V22 M3,278 V297 H22" fill="none" stroke="#FFA024" stroke-width="2" stroke-opacity="0.55"/>
+<rect x="48" y="41" width="8" height="8" fill="#FF2B1C"/><text x="66" y="52" class="mono" font-size="15" fill="#FFA024" letter-spacing="1.8">MÉTRICAS DO GITHUB</text>
 <g transform="translate(48 76)"><g class="tile" style="animation-delay:0.00s">
-  <rect width="206.4" height="150" rx="18" fill="#F4F6FD" stroke="#E2E7F5"/>
-  <rect x="18" y="0" width="170.4" height="3" rx="1.5" fill="url(#t0)"/>
-  <circle cx="40" cy="44" r="21" fill="url(#t0)"/>
-  <g transform="translate(40 44)"><path d="M0,-11 L3,-3 L11,0 L3,3 L0,11 L-3,3 L-11,0 L-3,-3 Z" fill="#FFFFFF"/></g>
-  <text x="20" y="104" font-size="38" font-weight="800" fill="url(#t0)" letter-spacing="-1">781</text>
-  <text x="20" y="128" class="mono" font-size="15" font-weight="600" fill="#111633">contribuições</text>
-  <text x="20" y="144" class="mono" font-size="12.5" fill="#8A93B2">desde 06/2026</text>
+  <path d="M14.5,0.5 H205.9 V135.5 L191.9,149.5 H0.5 V14.5 Z" fill="#131111" stroke="#2B211F"/>
+  <rect x="14" y="0" width="178.4" height="2" fill="#FF2B1C" fill-opacity="0.8"/>
+  <g transform="translate(172.4 34)"><path d="M0,-10 L3,-3 L10,0 L3,3 L0,10 L-3,3 L-10,0 L-3,-3 Z" fill="#A69A93"/></g>
+  <g transform="translate(20 30) skewX(-7)">
+  <path d="M4.9,43.01L7.89,46L16.95,46L19.94,43.01L16.95,40.02L7.89,40.02ZM2.99,24.91L0,27.9L0,38.11L2.99,41.1L5.98,38.11L5.98,27.9ZM2.99,4.9L0,7.89L0,18.1L2.99,21.09L5.98,18.1L5.98,7.89ZM4.9,23L7.89,25.99L16.95,25.99L19.94,23L16.95,20.01L7.89,20.01ZM72.98,2.99L75.97,5.98L85.03,5.98L88.02,2.99L85.03,0L75.97,0ZM72.98,43.01L75.97,46L85.03,46L88.02,43.01L85.03,40.02L75.97,40.02ZM71.07,24.91L68.08,27.9L68.08,38.11L71.07,41.1L74.06,38.11L74.06,27.9ZM71.07,4.9L68.08,7.89L68.08,18.1L71.07,21.09L74.06,18.1L74.06,7.89ZM72.98,23L75.97,25.99L85.03,25.99L88.02,23L85.03,20.01L75.97,20.01Z" fill="#24110E"/>
+  <g class="on" style="animation-delay:0.2s">
+    <path class="hum" d="M4.9,2.99L7.89,5.98L16.95,5.98L19.94,2.99L16.95,0L7.89,0ZM21.85,4.9L18.86,7.89L18.86,18.1L21.85,21.09L24.84,18.1L24.84,7.89ZM21.85,24.91L18.86,27.9L18.86,38.11L21.85,41.1L24.84,38.11L24.84,27.9ZM38.94,2.99L41.93,5.98L50.99,5.98L53.98,2.99L50.99,0L41.93,0ZM55.89,4.9L52.9,7.89L52.9,18.1L55.89,21.09L58.88,18.1L58.88,7.89ZM55.89,24.91L52.9,27.9L52.9,38.11L55.89,41.1L58.88,38.11L58.88,27.9ZM38.94,43.01L41.93,46L50.99,46L53.98,43.01L50.99,40.02L41.93,40.02ZM37.03,24.91L34.04,27.9L34.04,38.11L37.03,41.1L40.02,38.11L40.02,27.9ZM37.03,4.9L34.04,7.89L34.04,18.1L37.03,21.09L40.02,18.1L40.02,7.89ZM38.94,23L41.93,25.99L50.99,25.99L53.98,23L50.99,20.01L41.93,20.01ZM89.93,4.9L86.94,7.89L86.94,18.1L89.93,21.09L92.92,18.1L92.92,7.89ZM89.93,24.91L86.94,27.9L86.94,38.11L89.93,41.1L92.92,38.11L92.92,27.9Z" fill="#FF2B1C" filter="url(#haloS)"/>
+    <path d="M4.9,2.99L7.89,5.98L16.95,5.98L19.94,2.99L16.95,0L7.89,0ZM21.85,4.9L18.86,7.89L18.86,18.1L21.85,21.09L24.84,18.1L24.84,7.89ZM21.85,24.91L18.86,27.9L18.86,38.11L21.85,41.1L24.84,38.11L24.84,27.9ZM38.94,2.99L41.93,5.98L50.99,5.98L53.98,2.99L50.99,0L41.93,0ZM55.89,4.9L52.9,7.89L52.9,18.1L55.89,21.09L58.88,18.1L58.88,7.89ZM55.89,24.91L52.9,27.9L52.9,38.11L55.89,41.1L58.88,38.11L58.88,27.9ZM38.94,43.01L41.93,46L50.99,46L53.98,43.01L50.99,40.02L41.93,40.02ZM37.03,24.91L34.04,27.9L34.04,38.11L37.03,41.1L40.02,38.11L40.02,27.9ZM37.03,4.9L34.04,7.89L34.04,18.1L37.03,21.09L40.02,18.1L40.02,7.89ZM38.94,23L41.93,25.99L50.99,25.99L53.98,23L50.99,20.01L41.93,20.01ZM89.93,4.9L86.94,7.89L86.94,18.1L89.93,21.09L92.92,18.1L92.92,7.89ZM89.93,24.91L86.94,27.9L86.94,38.11L89.93,41.1L92.92,38.11L92.92,27.9Z" fill="url(#segRed)"/>
+  </g>
+</g>
+  
+  <text x="20" y="114" class="mono" font-size="15" font-weight="600" fill="#EDE6E1">contribuições</text>
+  <text x="20" y="134" class="mono" font-size="12.5" fill="#6F6460">desde 06/2026</text>
 </g></g>
 <g transform="translate(272.4 76)"><g class="tile" style="animation-delay:0.12s">
-  <rect width="206.4" height="150" rx="18" fill="#F4F6FD" stroke="#E2E7F5"/>
-  <rect x="18" y="0" width="170.4" height="3" rx="1.5" fill="url(#t1)"/>
-  <circle cx="40" cy="44" r="21" fill="url(#t1)"/>
-  <g transform="translate(40 44)"><circle r="5" fill="none" stroke="#FFFFFF" stroke-width="2.6"/><path d="M-12,0 H-5 M5,0 H12" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/></g>
-  <text x="20" y="104" font-size="38" font-weight="800" fill="url(#t1)" letter-spacing="-1">21</text>
-  <text x="20" y="128" class="mono" font-size="15" font-weight="600" fill="#111633">commits</text>
-  <text x="20" y="144" class="mono" font-size="12.5" fill="#8A93B2">contados pelo GitHub</text>
+  <path d="M14.5,0.5 H205.9 V135.5 L191.9,149.5 H0.5 V14.5 Z" fill="#131111" stroke="#2B211F"/>
+  <rect x="14" y="0" width="178.4" height="2" fill="#FF6B12" fill-opacity="0.8"/>
+  <g transform="translate(172.4 34)"><rect x="-5" y="-5" width="10" height="10" fill="none" stroke="#A69A93" stroke-width="2.4"/><path d="M-12,0 H-5 M5,0 H12" stroke="#A69A93" stroke-width="2.4"/></g>
+  <g transform="translate(20 30) skewX(-7)">
+  <path d="M21.85,24.91L18.86,27.9L18.86,38.11L21.85,41.1L24.84,38.11L24.84,27.9ZM2.99,4.9L0,7.89L0,18.1L2.99,21.09L5.98,18.1L5.98,7.89ZM38.94,2.99L41.93,5.98L50.99,5.98L53.98,2.99L50.99,0L41.93,0ZM38.94,43.01L41.93,46L50.99,46L53.98,43.01L50.99,40.02L41.93,40.02ZM37.03,24.91L34.04,27.9L34.04,38.11L37.03,41.1L40.02,38.11L40.02,27.9ZM37.03,4.9L34.04,7.89L34.04,18.1L37.03,21.09L40.02,18.1L40.02,7.89ZM38.94,23L41.93,25.99L50.99,25.99L53.98,23L50.99,20.01L41.93,20.01Z" fill="#24110E"/>
+  <g class="on" style="animation-delay:0.32s">
+    <path class="hum" d="M4.9,2.99L7.89,5.98L16.95,5.98L19.94,2.99L16.95,0L7.89,0ZM21.85,4.9L18.86,7.89L18.86,18.1L21.85,21.09L24.84,18.1L24.84,7.89ZM4.9,43.01L7.89,46L16.95,46L19.94,43.01L16.95,40.02L7.89,40.02ZM2.99,24.91L0,27.9L0,38.11L2.99,41.1L5.98,38.11L5.98,27.9ZM4.9,23L7.89,25.99L16.95,25.99L19.94,23L16.95,20.01L7.89,20.01ZM55.89,4.9L52.9,7.89L52.9,18.1L55.89,21.09L58.88,18.1L58.88,7.89ZM55.89,24.91L52.9,27.9L52.9,38.11L55.89,41.1L58.88,38.11L58.88,27.9Z" fill="#FF6B12" filter="url(#haloS)"/>
+    <path d="M4.9,2.99L7.89,5.98L16.95,5.98L19.94,2.99L16.95,0L7.89,0ZM21.85,4.9L18.86,7.89L18.86,18.1L21.85,21.09L24.84,18.1L24.84,7.89ZM4.9,43.01L7.89,46L16.95,46L19.94,43.01L16.95,40.02L7.89,40.02ZM2.99,24.91L0,27.9L0,38.11L2.99,41.1L5.98,38.11L5.98,27.9ZM4.9,23L7.89,25.99L16.95,25.99L19.94,23L16.95,20.01L7.89,20.01ZM55.89,4.9L52.9,7.89L52.9,18.1L55.89,21.09L58.88,18.1L58.88,7.89ZM55.89,24.91L52.9,27.9L52.9,38.11L55.89,41.1L58.88,38.11L58.88,27.9Z" fill="url(#segOn)"/>
+  </g>
+</g>
+  
+  <text x="20" y="114" class="mono" font-size="15" font-weight="600" fill="#EDE6E1">commits</text>
+  <text x="20" y="134" class="mono" font-size="12.5" fill="#6F6460">contados pelo GitHub</text>
 </g></g>
 <g transform="translate(496.8 76)"><g class="tile" style="animation-delay:0.24s">
-  <rect width="206.4" height="150" rx="18" fill="#F4F6FD" stroke="#E2E7F5"/>
-  <rect x="18" y="0" width="170.4" height="3" rx="1.5" fill="url(#t2)"/>
-  <circle cx="40" cy="44" r="21" fill="url(#t2)"/>
-  <g transform="translate(40 44)"><circle cx="-5" cy="-7" r="3" fill="none" stroke="#FFFFFF" stroke-width="2.2"/><circle cx="-5" cy="7" r="3" fill="none" stroke="#FFFFFF" stroke-width="2.2"/><circle cx="6" cy="7" r="3" fill="none" stroke="#FFFFFF" stroke-width="2.2"/><path d="M-5,-4 V4 M6,4 V-3 Q6,-7 2,-7 H0" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></g>
-  <text x="20" y="104" font-size="38" font-weight="800" fill="url(#t2)" letter-spacing="-1">5</text>
-  <text x="20" y="128" class="mono" font-size="15" font-weight="600" fill="#111633">pull requests</text>
-  <text x="20" y="144" class="mono" font-size="12.5" fill="#8A93B2">5 com merge</text>
+  <path d="M14.5,0.5 H205.9 V135.5 L191.9,149.5 H0.5 V14.5 Z" fill="#131111" stroke="#2B211F"/>
+  <rect x="14" y="0" width="178.4" height="2" fill="#FF6B12" fill-opacity="0.8"/>
+  <g transform="translate(172.4 34)"><rect x="-8" y="-10" width="6" height="6" fill="none" stroke="#A69A93" stroke-width="2"/><rect x="-8" y="4" width="6" height="6" fill="none" stroke="#A69A93" stroke-width="2"/><rect x="3" y="4" width="6" height="6" fill="none" stroke="#A69A93" stroke-width="2"/><path d="M-5,-4 V4 M6,4 V-7 H-1" fill="none" stroke="#A69A93" stroke-width="2"/></g>
+  <g transform="translate(20 30) skewX(-7)">
+  <path d="M21.85,4.9L18.86,7.89L18.86,18.1L21.85,21.09L24.84,18.1L24.84,7.89ZM2.99,24.91L0,27.9L0,38.11L2.99,41.1L5.98,38.11L5.98,27.9Z" fill="#24110E"/>
+  <g class="on" style="animation-delay:0.44s">
+    <path class="hum" d="M4.9,2.99L7.89,5.98L16.95,5.98L19.94,2.99L16.95,0L7.89,0ZM21.85,24.91L18.86,27.9L18.86,38.11L21.85,41.1L24.84,38.11L24.84,27.9ZM4.9,43.01L7.89,46L16.95,46L19.94,43.01L16.95,40.02L7.89,40.02ZM2.99,4.9L0,7.89L0,18.1L2.99,21.09L5.98,18.1L5.98,7.89ZM4.9,23L7.89,25.99L16.95,25.99L19.94,23L16.95,20.01L7.89,20.01Z" fill="#FF6B12" filter="url(#haloS)"/>
+    <path d="M4.9,2.99L7.89,5.98L16.95,5.98L19.94,2.99L16.95,0L7.89,0ZM21.85,24.91L18.86,27.9L18.86,38.11L21.85,41.1L24.84,38.11L24.84,27.9ZM4.9,43.01L7.89,46L16.95,46L19.94,43.01L16.95,40.02L7.89,40.02ZM2.99,4.9L0,7.89L0,18.1L2.99,21.09L5.98,18.1L5.98,7.89ZM4.9,23L7.89,25.99L16.95,25.99L19.94,23L16.95,20.01L7.89,20.01Z" fill="url(#segOn)"/>
+  </g>
+</g>
+  
+  <text x="20" y="114" class="mono" font-size="15" font-weight="600" fill="#EDE6E1">pull requests</text>
+  <text x="20" y="134" class="mono" font-size="12.5" fill="#6F6460">5 com merge</text>
 </g></g>
 <g transform="translate(721.2 76)"><g class="tile" style="animation-delay:0.36s">
-  <rect width="206.4" height="150" rx="18" fill="#F4F6FD" stroke="#E2E7F5"/>
-  <rect x="18" y="0" width="170.4" height="3" rx="1.5" fill="url(#t3)"/>
-  <circle cx="40" cy="44" r="21" fill="url(#t3)"/>
-  <g transform="translate(40 44)"><path d="M-8,-10 H7 V8 H-6 Q-8,8 -8,6 Z M-8,6 Q-8,3 -5,3 H7" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/></g>
-  <text x="20" y="104" font-size="38" font-weight="800" fill="url(#t3)" letter-spacing="-1">5</text>
-  <text x="20" y="128" class="mono" font-size="15" font-weight="600" fill="#111633">repos públicos</text>
-  <text x="20" y="144" class="mono" font-size="12.5" fill="#8A93B2">próprios, sem forks</text>
+  <path d="M14.5,0.5 H205.9 V135.5 L191.9,149.5 H0.5 V14.5 Z" fill="#131111" stroke="#2B211F"/>
+  <rect x="14" y="0" width="178.4" height="2" fill="#FF6B12" fill-opacity="0.8"/>
+  <g transform="translate(172.4 34)"><path d="M-8,-10 H7 V8 H-8 Z M-8,3 H7" fill="none" stroke="#A69A93" stroke-width="2.2"/></g>
+  <g transform="translate(20 30) skewX(-7)">
+  <path d="M21.85,4.9L18.86,7.89L18.86,18.1L21.85,21.09L24.84,18.1L24.84,7.89ZM2.99,24.91L0,27.9L0,38.11L2.99,41.1L5.98,38.11L5.98,27.9Z" fill="#24110E"/>
+  <g class="on" style="animation-delay:0.56s">
+    <path class="hum" d="M4.9,2.99L7.89,5.98L16.95,5.98L19.94,2.99L16.95,0L7.89,0ZM21.85,24.91L18.86,27.9L18.86,38.11L21.85,41.1L24.84,38.11L24.84,27.9ZM4.9,43.01L7.89,46L16.95,46L19.94,43.01L16.95,40.02L7.89,40.02ZM2.99,4.9L0,7.89L0,18.1L2.99,21.09L5.98,18.1L5.98,7.89ZM4.9,23L7.89,25.99L16.95,25.99L19.94,23L16.95,20.01L7.89,20.01Z" fill="#FF6B12" filter="url(#haloS)"/>
+    <path d="M4.9,2.99L7.89,5.98L16.95,5.98L19.94,2.99L16.95,0L7.89,0ZM21.85,24.91L18.86,27.9L18.86,38.11L21.85,41.1L24.84,38.11L24.84,27.9ZM4.9,43.01L7.89,46L16.95,46L19.94,43.01L16.95,40.02L7.89,40.02ZM2.99,4.9L0,7.89L0,18.1L2.99,21.09L5.98,18.1L5.98,7.89ZM4.9,23L7.89,25.99L16.95,25.99L19.94,23L16.95,20.01L7.89,20.01Z" fill="url(#segOn)"/>
+  </g>
+</g>
+  
+  <text x="20" y="114" class="mono" font-size="15" font-weight="600" fill="#EDE6E1">repos públicos</text>
+  <text x="20" y="134" class="mono" font-size="12.5" fill="#6F6460">próprios, sem forks</text>
 </g></g>
 <g transform="translate(945.6 76)"><g class="tile" style="animation-delay:0.48s">
-  <rect width="206.4" height="150" rx="18" fill="#F4F6FD" stroke="#E2E7F5"/>
-  <rect x="18" y="0" width="170.4" height="3" rx="1.5" fill="url(#t4)"/>
-  <circle cx="40" cy="44" r="21" fill="url(#t4)"/>
-  <g transform="translate(40 44)"><path d="M0,-11 C6,-4 9,0 7,5 C5,10 -5,10 -7,5 C-8,1 -5,-2 -3,-4 C-3,0 -1,1 0,1 C2,-2 1,-6 0,-11 Z" fill="#FFFFFF"/></g>
-  <text x="20" y="104" font-size="38" font-weight="800" fill="url(#t4)" letter-spacing="-1">12d</text>
-  <text x="20" y="128" class="mono" font-size="15" font-weight="600" fill="#111633">maior sequência</text>
-  <text x="20" y="144" class="mono" font-size="12.5" fill="#8A93B2">melhor dia: terça</text>
+  <path d="M14.5,0.5 H205.9 V135.5 L191.9,149.5 H0.5 V14.5 Z" fill="#131111" stroke="#2B211F"/>
+  <rect x="14" y="0" width="178.4" height="2" fill="#FF6B12" fill-opacity="0.8"/>
+  <g transform="translate(172.4 34)"><path d="M0,-11 L7,-2 L7,5 L3,10 L-3,10 L-7,5 L-7,0 L-3,-4 L-1,1 L2,-3 Z" fill="#A69A93"/></g>
+  <g transform="translate(20 30) skewX(-7)">
+  <path d="M4.9,2.99L7.89,5.98L16.95,5.98L19.94,2.99L16.95,0L7.89,0ZM4.9,43.01L7.89,46L16.95,46L19.94,43.01L16.95,40.02L7.89,40.02ZM2.99,24.91L0,27.9L0,38.11L2.99,41.1L5.98,38.11L5.98,27.9ZM2.99,4.9L0,7.89L0,18.1L2.99,21.09L5.98,18.1L5.98,7.89ZM4.9,23L7.89,25.99L16.95,25.99L19.94,23L16.95,20.01L7.89,20.01ZM55.89,24.91L52.9,27.9L52.9,38.11L55.89,41.1L58.88,38.11L58.88,27.9ZM37.03,4.9L34.04,7.89L34.04,18.1L37.03,21.09L40.02,18.1L40.02,7.89Z" fill="#24110E"/>
+  <g class="on" style="animation-delay:0.6799999999999999s">
+    <path class="hum" d="M21.85,4.9L18.86,7.89L18.86,18.1L21.85,21.09L24.84,18.1L24.84,7.89ZM21.85,24.91L18.86,27.9L18.86,38.11L21.85,41.1L24.84,38.11L24.84,27.9ZM38.94,2.99L41.93,5.98L50.99,5.98L53.98,2.99L50.99,0L41.93,0ZM55.89,4.9L52.9,7.89L52.9,18.1L55.89,21.09L58.88,18.1L58.88,7.89ZM38.94,43.01L41.93,46L50.99,46L53.98,43.01L50.99,40.02L41.93,40.02ZM37.03,24.91L34.04,27.9L34.04,38.11L37.03,41.1L40.02,38.11L40.02,27.9ZM38.94,23L41.93,25.99L50.99,25.99L53.98,23L50.99,20.01L41.93,20.01Z" fill="#FF6B12" filter="url(#haloS)"/>
+    <path d="M21.85,4.9L18.86,7.89L18.86,18.1L21.85,21.09L24.84,18.1L24.84,7.89ZM21.85,24.91L18.86,27.9L18.86,38.11L21.85,41.1L24.84,38.11L24.84,27.9ZM38.94,2.99L41.93,5.98L50.99,5.98L53.98,2.99L50.99,0L41.93,0ZM55.89,4.9L52.9,7.89L52.9,18.1L55.89,21.09L58.88,18.1L58.88,7.89ZM38.94,43.01L41.93,46L50.99,46L53.98,43.01L50.99,40.02L41.93,40.02ZM37.03,24.91L34.04,27.9L34.04,38.11L37.03,41.1L40.02,38.11L40.02,27.9ZM38.94,23L41.93,25.99L50.99,25.99L53.98,23L50.99,20.01L41.93,20.01Z" fill="url(#segOn)"/>
+  </g>
+</g>
+  <text x="88.9" y="76" class="mono" font-size="15" fill="#A69A93">dias</text>
+  <text x="20" y="114" class="mono" font-size="15" font-weight="600" fill="#EDE6E1">maior sequência</text>
+  <text x="20" y="134" class="mono" font-size="12.5" fill="#6F6460">melhor dia: terça</text>
 </g></g>
-<text x="48" y="256" class="mono" font-size="13" fill="#8A93B2">Commits são um tipo de contribuição; contribuições também incluem pull requests, issues, revisões e novos repos.</text>
-<text x="48" y="278" class="mono" font-size="13" fill="#8A93B2">Inclui 749 contribuições privadas (só a contagem); commits e PRs são de repos públicos. Fonte: API GraphQL do GitHub.</text>
+<text x="48" y="256" class="mono" font-size="13" fill="#6F6460">Commits são um tipo de contribuição; contribuições também incluem pull requests, issues, revisões e novos repos.</text>
+<text x="48" y="278" class="mono" font-size="13" fill="#6F6460">Inclui 749 contribuições privadas (só a contagem); commits e PRs são de repos públicos. Fonte: API GraphQL do GitHub.</text>
 </svg>

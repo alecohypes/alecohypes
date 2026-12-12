@@ -233,5 +233,5 @@ Trabalho da disciplina de Programação Orientada a Objetos: uma família de cha
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/footer-dark.svg">
-  <img alt="Ondas aurora animadas" src="assets/banners/footer-light.svg" width="100%">
+  <img alt="Painel final com letreiro de LED: obrigado pela visita" src="assets/banners/footer-light.svg" width="100%">
 </picture>

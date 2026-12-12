@@ -1,22 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-labelledby="t d">
 <title id="t">Atividade no GitHub</title>
 <desc id="d">Título de seção: Atividade no GitHub</desc>
 <style>
-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
-.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
 
-.spin { transform-origin: 24px 34px; animation: bob 4s ease-in-out infinite; }
-@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
-.grow { transform-box: fill-box; transform-origin: left; animation: grow 1.2s cubic-bezier(.2,.8,.2,1) backwards; }
+.on { animation: energize 1.4s linear backwards; }
+@keyframes energize { 0% { opacity: 0.08; } 9% { opacity: 0.85; } 13% { opacity: 0.2; } 22% { opacity: 1; } 27% { opacity: 0.55; } 36%, 100% { opacity: 1; } }
+.hum { animation: hum 4.6s ease-in-out infinite; }
+@keyframes hum { 0%, 100% { opacity: 0.42; } 50% { opacity: 0.62; } }
+.grow { transform-box: fill-box; transform-origin: left; animation: grow 1.2s 0.4s cubic-bezier(.2,.8,.2,1) backwards; }
 @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <defs>
-  <linearGradient id="txt" x1="0" y1="0" x2="2" y2="0" spreadMethod="reflect"><stop offset="0.000" stop-color="#DB2777"/><stop offset="0.125" stop-color="#7C3AED"/><stop offset="0.250" stop-color="#2563EB"/><stop offset="0.375" stop-color="#0891B2"/><stop offset="0.500" stop-color="#059669"/><stop offset="0.625" stop-color="#0891B2"/><stop offset="0.750" stop-color="#2563EB"/><stop offset="0.875" stop-color="#7C3AED"/><stop offset="1.000" stop-color="#DB2777"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0; -1 0; 0 0" dur="9s" repeatCount="indefinite"/></linearGradient>
-  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#0891B2"/><stop offset="1.000" stop-color="#7C3AED"/></linearGradient>
-  <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#2563EB" stop-opacity="0.9"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ledR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B12"/><stop offset="0.55" stop-color="#FF2B1C"/><stop offset="1" stop-color="#B5130B"/></linearGradient>
+  <linearGradient id="ledA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC25C"/><stop offset="1" stop-color="#FF6B12"/></linearGradient>
+  <linearGradient id="segOn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC25C"/><stop offset="1" stop-color="#FF6B12"/></linearGradient>
+  <linearGradient id="segRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B12"/><stop offset="1" stop-color="#FF2B1C"/></linearGradient>
+  <pattern id="ledScan" width="6" height="3.2" patternUnits="userSpaceOnUse"><rect y="2.3" width="6" height="0.9" fill="#000000" fill-opacity="0.38"/></pattern>
+  <filter id="halo" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="haloS" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.6"/></filter>
+  <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#FFA024" stop-opacity="0.7"/><stop offset="1" stop-color="#FFA024" stop-opacity="0"/></linearGradient>
 </defs>
-<g class="spin"><polygon points="3.2,26 24,38 24,22 3.2,10" fill="#7C3AED"/><polygon points="24,38 44.8,26 44.8,10 24,22" fill="#51269A"/><polygon points="24,-2 44.8,10 24,22 3.2,10" fill="#2563EB"/></g>
-<text x="62" y="47" font-size="36" font-weight="800" fill="url(#txt)" letter-spacing="-0.8">Atividade no GitHub</text>
-<rect class="grow" x="420" y="34" width="476" height="2" rx="1" fill="url(#fade)"/>
+<path d="M14.75,0.75 H450.55 V49.25 L436.55,63.25 H0.75 V14.75 Z" fill="#0C0B0B" stroke="#2B211F" stroke-width="1.5"/>
+<path d="M14.75,0.75 L0.75,14.75" stroke="#FF6B12" stroke-width="2" stroke-opacity="0.75"/>
+<path d="M16,46 L25,18 H31 L22,46 Z" fill="#FF2B1C" fill-opacity="0.95"/><path d="M28,46 L37,18 H43 L34,46 Z" fill="#FF6B12" fill-opacity="0.75"/><path d="M40,46 L49,18 H55 L46,46 Z" fill="#FFA024" fill-opacity="0.5499999999999999"/>
+<g transform="translate(66 20) skewX(-9)">
+  
+  <g class="on" style="animation-delay:0s">
+    <path class="hum" d="M0,24L0,4.8L4.8,0L11.2,0L16,4.8L16,24M0,14.4L16,14.4M22.8,0L38.8,0M30.8,0L30.8,24M45.6,0L45.6,24M52.4,0L52.4,14.4L60.4,24L68.4,14.4L68.4,0M75.2,0L75.2,24M82,0L82,24L93.2,24L98,19.2L98,4.8L93.2,0L82,0M104.8,24L104.8,4.8L109.6,0L116,0L120.8,4.8L120.8,24M104.8,14.4L120.8,14.4M127.6,0L127.6,24L138.8,24L143.6,19.2L143.6,4.8L138.8,0L127.6,0M165.6,0L150.4,0L150.4,24L165.6,24M150.4,12L161.6,12M185.6,24L185.6,0L201.6,24L201.6,0M212.4,0L220.4,0L224.4,4L224.4,20L220.4,24L212.4,24L208.4,20L208.4,4L212.4,0M260.4,0L248.4,0L244.4,4L244.4,20L248.4,24L260.4,24L260.4,12.8L253.2,12.8M267.2,0L267.2,24M274,0L290,0M282,0L282,24M296.8,0L296.8,24M312.8,0L312.8,24M296.8,12L312.8,12M319.6,0L319.6,20L323.6,24L331.6,24L335.6,20L335.6,0M342.4,12L354.4,12L357.6,8.8L357.6,3.2L354.4,0L342.4,0L342.4,24L354.8,24L358.4,20.4L358.4,15.6L354.8,12" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="#FF6B12" stroke-width="4.9" filter="url(#haloS)"/>
+    <path d="M0,24L0,4.8L4.8,0L11.2,0L16,4.8L16,24M0,14.4L16,14.4M22.8,0L38.8,0M30.8,0L30.8,24M45.6,0L45.6,24M52.4,0L52.4,14.4L60.4,24L68.4,14.4L68.4,0M75.2,0L75.2,24M82,0L82,24L93.2,24L98,19.2L98,4.8L93.2,0L82,0M104.8,24L104.8,4.8L109.6,0L116,0L120.8,4.8L120.8,24M104.8,14.4L120.8,14.4M127.6,0L127.6,24L138.8,24L143.6,19.2L143.6,4.8L138.8,0L127.6,0M165.6,0L150.4,0L150.4,24L165.6,24M150.4,12L161.6,12M185.6,24L185.6,0L201.6,24L201.6,0M212.4,0L220.4,0L224.4,4L224.4,20L220.4,24L212.4,24L208.4,20L208.4,4L212.4,0M260.4,0L248.4,0L244.4,4L244.4,20L248.4,24L260.4,24L260.4,12.8L253.2,12.8M267.2,0L267.2,24M274,0L290,0M282,0L282,24M296.8,0L296.8,24M312.8,0L312.8,24M296.8,12L312.8,12M319.6,0L319.6,20L323.6,24L331.6,24L335.6,20L335.6,0M342.4,12L354.4,12L357.6,8.8L357.6,3.2L354.4,0L342.4,0L342.4,24L354.8,24L358.4,20.4L358.4,15.6L354.8,12" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="url(#ledA)" stroke-width="2.88"/>
+    <path d="M0,24L0,4.8L4.8,0L11.2,0L16,4.8L16,24M0,14.4L16,14.4M22.8,0L38.8,0M30.8,0L30.8,24M45.6,0L45.6,24M52.4,0L52.4,14.4L60.4,24L68.4,14.4L68.4,0M75.2,0L75.2,24M82,0L82,24L93.2,24L98,19.2L98,4.8L93.2,0L82,0M104.8,24L104.8,4.8L109.6,0L116,0L120.8,4.8L120.8,24M104.8,14.4L120.8,14.4M127.6,0L127.6,24L138.8,24L143.6,19.2L143.6,4.8L138.8,0L127.6,0M165.6,0L150.4,0L150.4,24L165.6,24M150.4,12L161.6,12M185.6,24L185.6,0L201.6,24L201.6,0M212.4,0L220.4,0L224.4,4L224.4,20L220.4,24L212.4,24L208.4,20L208.4,4L212.4,0M260.4,0L248.4,0L244.4,4L244.4,20L248.4,24L260.4,24L260.4,12.8L253.2,12.8M267.2,0L267.2,24M274,0L290,0M282,0L282,24M296.8,0L296.8,24M312.8,0L312.8,24M296.8,12L312.8,12M319.6,0L319.6,20L323.6,24L331.6,24L335.6,20L335.6,0M342.4,12L354.4,12L357.6,8.8L357.6,3.2L354.4,0L342.4,0L342.4,24L354.8,24L358.4,20.4L358.4,15.6L354.8,12" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="url(#ledScan)" stroke-width="2.88"/>
+    <path d="M0,24L0,4.8L4.8,0L11.2,0L16,4.8L16,24M0,14.4L16,14.4M22.8,0L38.8,0M30.8,0L30.8,24M45.6,0L45.6,24M52.4,0L52.4,14.4L60.4,24L68.4,14.4L68.4,0M75.2,0L75.2,24M82,0L82,24L93.2,24L98,19.2L98,4.8L93.2,0L82,0M104.8,24L104.8,4.8L109.6,0L116,0L120.8,4.8L120.8,24M104.8,14.4L120.8,14.4M127.6,0L127.6,24L138.8,24L143.6,19.2L143.6,4.8L138.8,0L127.6,0M165.6,0L150.4,0L150.4,24L165.6,24M150.4,12L161.6,12M185.6,24L185.6,0L201.6,24L201.6,0M212.4,0L220.4,0L224.4,4L224.4,20L220.4,24L212.4,24L208.4,20L208.4,4L212.4,0M260.4,0L248.4,0L244.4,4L244.4,20L248.4,24L260.4,24L260.4,12.8L253.2,12.8M267.2,0L267.2,24M274,0L290,0M282,0L282,24M296.8,0L296.8,24M312.8,0L312.8,24M296.8,12L312.8,12M319.6,0L319.6,20L323.6,24L331.6,24L335.6,20L335.6,0M342.4,12L354.4,12L357.6,8.8L357.6,3.2L354.4,0L342.4,0L342.4,24L354.8,24L358.4,20.4L358.4,15.6L354.8,12" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="#FFE7CC" stroke-width="0.75" stroke-opacity="0.7"/>
+  </g>
+</g>
+<rect class="grow" x="461.3" y="31" width="434.7" height="1.5" fill="url(#fade)"/>
+<rect x="461.3" y="28" width="6" height="7.5" fill="#FF2B1C"/>
 </svg>

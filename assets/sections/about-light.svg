@@ -1,22 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-labelledby="t d">
 <title id="t">Sobre mim</title>
 <desc id="d">Título de seção: Sobre mim</desc>
 <style>
-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
-.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
 
-.spin { transform-origin: 24px 34px; animation: bob 4s ease-in-out infinite; }
-@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
-.grow { transform-box: fill-box; transform-origin: left; animation: grow 1.2s cubic-bezier(.2,.8,.2,1) backwards; }
+.on { animation: energize 1.4s linear backwards; }
+@keyframes energize { 0% { opacity: 0.08; } 9% { opacity: 0.85; } 13% { opacity: 0.2; } 22% { opacity: 1; } 27% { opacity: 0.55; } 36%, 100% { opacity: 1; } }
+.hum { animation: hum 4.6s ease-in-out infinite; }
+@keyframes hum { 0%, 100% { opacity: 0.42; } 50% { opacity: 0.62; } }
+.grow { transform-box: fill-box; transform-origin: left; animation: grow 1.2s 0.4s cubic-bezier(.2,.8,.2,1) backwards; }
 @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <defs>
-  <linearGradient id="txt" x1="0" y1="0" x2="2" y2="0" spreadMethod="reflect"><stop offset="0.000" stop-color="#DB2777"/><stop offset="0.125" stop-color="#7C3AED"/><stop offset="0.250" stop-color="#2563EB"/><stop offset="0.375" stop-color="#0891B2"/><stop offset="0.500" stop-color="#059669"/><stop offset="0.625" stop-color="#0891B2"/><stop offset="0.750" stop-color="#2563EB"/><stop offset="0.875" stop-color="#7C3AED"/><stop offset="1.000" stop-color="#DB2777"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0; -1 0; 0 0" dur="9s" repeatCount="indefinite"/></linearGradient>
-  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#0891B2"/><stop offset="1.000" stop-color="#7C3AED"/></linearGradient>
-  <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#2563EB" stop-opacity="0.9"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ledR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B12"/><stop offset="0.55" stop-color="#FF2B1C"/><stop offset="1" stop-color="#B5130B"/></linearGradient>
+  <linearGradient id="ledA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC25C"/><stop offset="1" stop-color="#FF6B12"/></linearGradient>
+  <linearGradient id="segOn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC25C"/><stop offset="1" stop-color="#FF6B12"/></linearGradient>
+  <linearGradient id="segRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B12"/><stop offset="1" stop-color="#FF2B1C"/></linearGradient>
+  <pattern id="ledScan" width="6" height="3.2" patternUnits="userSpaceOnUse"><rect y="2.3" width="6" height="0.9" fill="#000000" fill-opacity="0.38"/></pattern>
+  <filter id="halo" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="haloS" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.6"/></filter>
+  <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#FFA024" stop-opacity="0.7"/><stop offset="1" stop-color="#FFA024" stop-opacity="0"/></linearGradient>
 </defs>
-<g class="spin"><polygon points="3.2,26 24,38 24,22 3.2,10" fill="#7C3AED"/><polygon points="24,38 44.8,26 44.8,10 24,22" fill="#51269A"/><polygon points="24,-2 44.8,10 24,22 3.2,10" fill="#2563EB"/></g>
-<text x="62" y="47" font-size="36" font-weight="800" fill="url(#txt)" letter-spacing="-0.8">Sobre mim</text>
-<rect class="grow" x="240" y="34" width="656" height="2" rx="1" fill="url(#fade)"/>
+<path d="M14.75,0.75 H272.15 V49.25 L258.15,63.25 H0.75 V14.75 Z" fill="#0C0B0B" stroke="#2B211F" stroke-width="1.5"/>
+<path d="M14.75,0.75 L0.75,14.75" stroke="#FF6B12" stroke-width="2" stroke-opacity="0.75"/>
+<path d="M16,46 L25,18 H31 L22,46 Z" fill="#FF2B1C" fill-opacity="0.95"/><path d="M28,46 L37,18 H43 L34,46 Z" fill="#FF6B12" fill-opacity="0.75"/><path d="M40,46 L49,18 H55 L46,46 Z" fill="#FFA024" fill-opacity="0.5499999999999999"/>
+<g transform="translate(66 20) skewX(-9)">
+  
+  <g class="on" style="animation-delay:0s">
+    <path class="hum" d="M16,0L4,0L0,4L0,8L4,12L12,12L16,16L16,20L12,24L0,24M26.8,0L34.8,0L38.8,4L38.8,20L34.8,24L26.8,24L22.8,20L22.8,4L26.8,0M45.6,12L57.6,12L60.8,8.8L60.8,3.2L57.6,0L45.6,0L45.6,24L58,24L61.6,20.4L61.6,15.6L58,12M68.4,24L68.4,0L80.4,0L84.4,4L84.4,9.6L80.4,13.6L68.4,13.6M77.2,13.6L84.4,24M106.4,0L91.2,0L91.2,24L106.4,24M91.2,12L102.4,12M126.4,24L126.4,0L136.4,12L146.4,0L146.4,24M153.2,0L153.2,24M160,24L160,0L170,12L180,0L180,24" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="#FF6B12" stroke-width="4.9" filter="url(#haloS)"/>
+    <path d="M16,0L4,0L0,4L0,8L4,12L12,12L16,16L16,20L12,24L0,24M26.8,0L34.8,0L38.8,4L38.8,20L34.8,24L26.8,24L22.8,20L22.8,4L26.8,0M45.6,12L57.6,12L60.8,8.8L60.8,3.2L57.6,0L45.6,0L45.6,24L58,24L61.6,20.4L61.6,15.6L58,12M68.4,24L68.4,0L80.4,0L84.4,4L84.4,9.6L80.4,13.6L68.4,13.6M77.2,13.6L84.4,24M106.4,0L91.2,0L91.2,24L106.4,24M91.2,12L102.4,12M126.4,24L126.4,0L136.4,12L146.4,0L146.4,24M153.2,0L153.2,24M160,24L160,0L170,12L180,0L180,24" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="url(#ledA)" stroke-width="2.88"/>
+    <path d="M16,0L4,0L0,4L0,8L4,12L12,12L16,16L16,20L12,24L0,24M26.8,0L34.8,0L38.8,4L38.8,20L34.8,24L26.8,24L22.8,20L22.8,4L26.8,0M45.6,12L57.6,12L60.8,8.8L60.8,3.2L57.6,0L45.6,0L45.6,24L58,24L61.6,20.4L61.6,15.6L58,12M68.4,24L68.4,0L80.4,0L84.4,4L84.4,9.6L80.4,13.6L68.4,13.6M77.2,13.6L84.4,24M106.4,0L91.2,0L91.2,24L106.4,24M91.2,12L102.4,12M126.4,24L126.4,0L136.4,12L146.4,0L146.4,24M153.2,0L153.2,24M160,24L160,0L170,12L180,0L180,24" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="url(#ledScan)" stroke-width="2.88"/>
+    <path d="M16,0L4,0L0,4L0,8L4,12L12,12L16,16L16,20L12,24L0,24M26.8,0L34.8,0L38.8,4L38.8,20L34.8,24L26.8,24L22.8,20L22.8,4L26.8,0M45.6,12L57.6,12L60.8,8.8L60.8,3.2L57.6,0L45.6,0L45.6,24L58,24L61.6,20.4L61.6,15.6L58,12M68.4,24L68.4,0L80.4,0L84.4,4L84.4,9.6L80.4,13.6L68.4,13.6M77.2,13.6L84.4,24M106.4,0L91.2,0L91.2,24L106.4,24M91.2,12L102.4,12M126.4,24L126.4,0L136.4,12L146.4,0L146.4,24M153.2,0L153.2,24M160,24L160,0L170,12L180,0L180,24" fill="none" stroke-linejoin="miter" stroke-linecap="square" stroke="#FFE7CC" stroke-width="0.75" stroke-opacity="0.7"/>
+  </g>
+</g>
+<rect class="grow" x="282.9" y="31" width="613.1" height="1.5" fill="url(#fade)"/>
+<rect x="282.9" y="28" width="6" height="7.5" fill="#FF2B1C"/>
 </svg>
