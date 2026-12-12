@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
 <title id="t">alecohypes — métricas do GitHub</title>
-<desc id="d">30 contribuições, 20 commits, 4 pull requests, 5 repos públicos, 2d maior sequência</desc>
+<desc id="d">779 contribuições, 20 commits, 4 pull requests, 5 repos públicos, 12d maior sequência</desc>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -30,7 +30,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
   <rect x="18" y="0" width="170.4" height="3" rx="1.5" fill="url(#t0)"/>
   <circle cx="40" cy="44" r="21" fill="url(#t0)"/>
   <g transform="translate(40 44)"><path d="M0,-11 L3,-3 L11,0 L3,3 L0,11 L-3,3 L-11,0 L-3,-3 Z" fill="#FFFFFF"/></g>
-  <text x="20" y="104" font-size="38" font-weight="800" fill="url(#t0)" letter-spacing="-1">30</text>
+  <text x="20" y="104" font-size="38" font-weight="800" fill="url(#t0)" letter-spacing="-1">779</text>
   <text x="20" y="128" class="mono" font-size="15" font-weight="600" fill="#EEF1FF">contribuições</text>
   <text x="20" y="144" class="mono" font-size="12.5" fill="#5F6A8F">desde 06/2026</text>
 </g></g>
@@ -66,9 +66,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Robo
   <rect x="18" y="0" width="170.4" height="3" rx="1.5" fill="url(#t4)"/>
   <circle cx="40" cy="44" r="21" fill="url(#t4)"/>
   <g transform="translate(40 44)"><path d="M0,-11 C6,-4 9,0 7,5 C5,10 -5,10 -7,5 C-8,1 -5,-2 -3,-4 C-3,0 -1,1 0,1 C2,-2 1,-6 0,-11 Z" fill="#FFFFFF"/></g>
-  <text x="20" y="104" font-size="38" font-weight="800" fill="url(#t4)" letter-spacing="-1">2d</text>
+  <text x="20" y="104" font-size="38" font-weight="800" fill="url(#t4)" letter-spacing="-1">12d</text>
   <text x="20" y="128" class="mono" font-size="15" font-weight="600" fill="#EEF1FF">maior sequência</text>
-  <text x="20" y="144" class="mono" font-size="12.5" fill="#5F6A8F">melhor dia: segunda</text>
+  <text x="20" y="144" class="mono" font-size="12.5" fill="#5F6A8F">melhor dia: terça</text>
 </g></g>
 <text x="48" y="256" class="mono" font-size="13" fill="#5F6A8F">Commits são um tipo de contribuição; contribuições também incluem pull requests, issues, revisões e novos repos.</text>
 <text x="48" y="278" class="mono" font-size="13" fill="#5F6A8F">Somente dados públicos; a atividade privada aparece quando ativada no perfil. Fonte: API GraphQL do GitHub.</text>
