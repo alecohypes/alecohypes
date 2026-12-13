@@ -3,87 +3,52 @@
   "scope": "public",
   "accountCreated": "2026-06-08",
   "lastYear": {
-    "total": 785,
+    "total": 787,
     "current": 7,
     "longest": 12,
     "bestWeekday": 2,
     "activeDays": 73
   },
   "allTime": {
-    "contributions": 785,
-    "commits": 23,
-    "pullRequests": 7,
+    "contributions": 787,
+    "commits": 24,
+    "pullRequests": 8,
     "issues": 0,
     "reviews": 0,
     "repositories": 5,
     "restricted": 749
   },
-  "pullRequestsAuthored": 7,
-  "pullRequestsMerged": 7,
+  "pullRequestsAuthored": 8,
+  "pullRequestsMerged": 8,
   "publicRepos": 5,
   "languages": [
     {
       "name": "TypeScript",
-      "share": 0.6158851406030238
+      "share": 0.6128599954833418
     },
     {
       "name": "JavaScript",
-      "share": 0.22471698732975193
+      "share": 0.22852507339569492
     },
     {
       "name": "Java",
-      "share": 0.07109732171918813
+      "share": 0.0707481012206863
     },
     {
       "name": "Python",
-      "share": 0.041582183415502315
+      "share": 0.041377937313539274
     },
     {
       "name": "HTML",
-      "share": 0.032985048330889666
+      "share": 0.03282303020217988
     },
     {
       "name": "CSS",
-      "share": 0.013733318601644177
+      "share": 0.013665862384557784
     }
   ],
   "languageRepoCount": 5,
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "weekday": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "weekday": 1
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "weekday": 2
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "weekday": 3
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "weekday": 4
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "weekday": 5
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "weekday": 6
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1901,8 +1866,13 @@
     },
     {
       "date": "2026-12-12",
-      "count": 6,
+      "count": 8,
       "weekday": 6
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0,
+      "weekday": 0
     }
   ]
 }
