@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
 <title id="t">alecohypes — linguagens</title>
-<desc id="d">TypeScript 61.3%, JavaScript 22.9%, Java 7.1%, Python 4.1%, HTML 3.3%, CSS 1.4%</desc>
+<desc id="d">TypeScript 61.2%, JavaScript 23.0%, Java 7.1%, Python 4.1%, HTML 3.3%, CSS 1.4%</desc>
 <style>
 text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -37,9 +37,9 @@ text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'S
 <path d="M1178,3 H1197 V22 M3,278 V297 H22" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-opacity="0.55"/>
 <rect x="48" y="41" width="8" height="8" fill="#FF2E97"/><text x="66" y="52" class="mono" font-size="15" fill="#FF8A3D" letter-spacing="1.8">LINGUAGENS</text>
 <circle cx="170" cy="162" r="82" fill="none" stroke="#1E1535" stroke-width="26"/>
-<circle class="arc" style="animation-delay:0.00s" cx="170" cy="162" r="82" fill="none" stroke="#FF2E97" stroke-width="26" stroke-dasharray="312.8 515.2" stroke-dashoffset="0" transform="rotate(-90 170 162)"/>
-<circle class="arc" style="animation-delay:0.12s" cx="170" cy="162" r="82" fill="none" stroke="#FF8A3D" stroke-width="26" stroke-dasharray="114.7 515.2" stroke-dashoffset="-315.8" transform="rotate(-90 170 162)"/>
-<circle class="arc" style="animation-delay:0.24s" cx="170" cy="162" r="82" fill="none" stroke="#FFD166" stroke-width="26" stroke-dasharray="33.5 515.2" stroke-dashoffset="-433.5" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.00s" cx="170" cy="162" r="82" fill="none" stroke="#FF2E97" stroke-width="26" stroke-dasharray="312.1 515.2" stroke-dashoffset="0" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.12s" cx="170" cy="162" r="82" fill="none" stroke="#FF8A3D" stroke-width="26" stroke-dasharray="115.6 515.2" stroke-dashoffset="-315.1" transform="rotate(-90 170 162)"/>
+<circle class="arc" style="animation-delay:0.24s" cx="170" cy="162" r="82" fill="none" stroke="#FFD166" stroke-width="26" stroke-dasharray="33.4 515.2" stroke-dashoffset="-433.7" transform="rotate(-90 170 162)"/>
 <circle class="arc" style="animation-delay:0.36s" cx="170" cy="162" r="82" fill="none" stroke="#B620E0" stroke-width="26" stroke-dasharray="18.3 515.2" stroke-dashoffset="-470" transform="rotate(-90 170 162)"/>
 <circle class="arc" style="animation-delay:0.48s" cx="170" cy="162" r="82" fill="none" stroke="#7B5CFF" stroke-width="26" stroke-dasharray="13.9 515.2" stroke-dashoffset="-491.3" transform="rotate(-90 170 162)"/>
 <circle class="arc" style="animation-delay:0.60s" cx="170" cy="162" r="82" fill="none" stroke="#FF9AD5" stroke-width="26" stroke-dasharray="4 515.2" stroke-dashoffset="-508.2" transform="rotate(-90 170 162)"/>
@@ -54,19 +54,19 @@ text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'S
 <text x="170" y="190" text-anchor="middle" class="mono" font-size="13" fill="#B3A3C9">TypeScript</text>
 <rect x="330" y="79" width="12" height="12" fill="#FF2E97"/>
 <text x="354" y="92" font-size="18" font-weight="600" fill="#F3EAFB">TypeScript</text>
-<text x="710" y="92" text-anchor="end" class="mono" font-size="15" fill="#B3A3C9">61.3%</text>
+<text x="710" y="92" text-anchor="end" class="mono" font-size="15" fill="#B3A3C9">61.2%</text>
 <rect x="330" y="102" width="380" height="6" fill="#1E1535"/>
-<rect class="bar" style="animation-delay:0.20s" x="330" y="102" width="232.9" height="6" fill="#FF2E97"/>
+<rect class="bar" style="animation-delay:0.20s" x="330" y="102" width="232.4" height="6" fill="#FF2E97"/>
 <rect x="330" y="125" width="12" height="12" fill="#FF8A3D"/>
 <text x="354" y="138" font-size="18" font-weight="600" fill="#F3EAFB">JavaScript</text>
-<text x="710" y="138" text-anchor="end" class="mono" font-size="15" fill="#B3A3C9">22.9%</text>
+<text x="710" y="138" text-anchor="end" class="mono" font-size="15" fill="#B3A3C9">23.0%</text>
 <rect x="330" y="148" width="380" height="6" fill="#1E1535"/>
-<rect class="bar" style="animation-delay:0.30s" x="330" y="148" width="86.8" height="6" fill="#FF8A3D"/>
+<rect class="bar" style="animation-delay:0.30s" x="330" y="148" width="87.4" height="6" fill="#FF8A3D"/>
 <rect x="330" y="171" width="12" height="12" fill="#FFD166"/>
 <text x="354" y="184" font-size="18" font-weight="600" fill="#F3EAFB">Java</text>
 <text x="710" y="184" text-anchor="end" class="mono" font-size="15" fill="#B3A3C9">7.1%</text>
 <rect x="330" y="194" width="380" height="6" fill="#1E1535"/>
-<rect class="bar" style="animation-delay:0.40s" x="330" y="194" width="26.9" height="6" fill="#FFD166"/>
+<rect class="bar" style="animation-delay:0.40s" x="330" y="194" width="26.8" height="6" fill="#FFD166"/>
 <rect x="770" y="79" width="12" height="12" fill="#B620E0"/>
 <text x="794" y="92" font-size="18" font-weight="600" fill="#F3EAFB">Python</text>
 <text x="1150" y="92" text-anchor="end" class="mono" font-size="15" fill="#B3A3C9">4.1%</text>
@@ -76,7 +76,7 @@ text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'S
 <text x="794" y="138" font-size="18" font-weight="600" fill="#F3EAFB">HTML</text>
 <text x="1150" y="138" text-anchor="end" class="mono" font-size="15" fill="#B3A3C9">3.3%</text>
 <rect x="770" y="148" width="380" height="6" fill="#1E1535"/>
-<rect class="bar" style="animation-delay:0.60s" x="770" y="148" width="12.5" height="6" fill="#7B5CFF"/>
+<rect class="bar" style="animation-delay:0.60s" x="770" y="148" width="12.4" height="6" fill="#7B5CFF"/>
 <rect x="770" y="171" width="12" height="12" fill="#FF9AD5"/>
 <text x="794" y="184" font-size="18" font-weight="600" fill="#F3EAFB">CSS</text>
 <text x="1150" y="184" text-anchor="end" class="mono" font-size="15" fill="#B3A3C9">1.4%</text>
