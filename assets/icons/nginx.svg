@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Nginx">
 <title>Nginx</title>
 <style>text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
-<path d="M13,1 H63 V51 L51,63 H1 V13 Z" fill="#07100A" stroke="#0F2A14" stroke-width="1.5"/>
-<path d="M13,1 L1,13" stroke="#22E055" stroke-width="2"/>
-<rect x="50" y="8" width="5" height="5" fill="#00FF41"/>
-<path transform="translate(18 18) scale(1.1666666666666667)" fill="#22E055" d="M12 0L1.605 6v12L12 24l10.395-6V6L12 0zm6 16.59c0 .705-.646 1.29-1.529 1.29-.631 0-1.351-.255-1.801-.81l-6-7.141v6.66c0 .721-.57 1.29-1.274 1.29H7.32c-.721 0-1.29-.6-1.29-1.29V7.41c0-.705.63-1.29 1.5-1.29.646 0 1.38.255 1.83.81l5.97 7.141V7.41c0-.721.6-1.29 1.29-1.29h.075c.72 0 1.29.6 1.29 1.29v9.18H18z"/>
+<path d="M13,1 H63 V51 L51,63 H1 V13 Z" fill="#160F2A" stroke="#2E1F4A" stroke-width="1.5"/>
+<path d="M13,1 L1,13" stroke="#FF7A3D" stroke-width="2"/>
+<rect x="50" y="8" width="5" height="5" fill="#FF2E97"/>
+<path transform="translate(18 18) scale(1.1666666666666667)" fill="#FF8A3D" d="M12 0L1.605 6v12L12 24l10.395-6V6L12 0zm6 16.59c0 .705-.646 1.29-1.529 1.29-.631 0-1.351-.255-1.801-.81l-6-7.141v6.66c0 .721-.57 1.29-1.274 1.29H7.32c-.721 0-1.29-.6-1.29-1.29V7.41c0-.705.63-1.29 1.5-1.29.646 0 1.38.255 1.83.81l5.97 7.141V7.41c0-.721.6-1.29 1.29-1.29h.075c.72 0 1.29.6 1.29 1.29v9.18H18z"/>
 </svg>

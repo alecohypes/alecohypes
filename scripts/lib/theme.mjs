@@ -1,42 +1,42 @@
 // Design tokens shared by every generated SVG.
-// Direction: "Matrix" — near-black panels with phosphor-green LED signage and digital rain.
+// Direction: "Synthwave" — dusk-purple panels with sunset LED signage (yellow, orange, pink, purple).
 // LED effects are reserved for titles, indicators and metrics; descriptive text stays
 // plain and readable. Every element is a self-contained panel, so the same palette works
 // on GitHub's dark and light pages (only `page`, the colour around panels, differs).
 
 const LED = {
-  red: '#00FF41',
-  redDeep: '#008F11',
-  orange: '#22E055',
-  amber: '#22E055',
-  amberHi: '#9CFFA8',
-  core: '#EFFFF0',
-  depth: '#002508',
-  off: '#0A1F0D',
+  red: '#FF2E97',
+  redDeep: '#B620E0',
+  orange: '#FF7A3D',
+  amber: '#FF8A3D',
+  amberHi: '#FFD166',
+  core: '#FFF1E0',
+  depth: '#3A0A3A',
+  off: '#22142F',
 };
 
 const PANEL = {
-  surface: '#030703',
-  surface2: '#07100A',
-  border: '#0F2A14',
-  grid: '#0A1A0D',
-  text: '#D7FFD9',
-  muted: '#7FBF86',
-  faint: '#3F7047',
+  surface: '#0F0A1E',
+  surface2: '#160F2A',
+  border: '#2E1F4A',
+  grid: '#1E1535',
+  text: '#F3EAFB',
+  muted: '#B3A3C9',
+  faint: '#73668C',
   led: LED,
-  // Contribution heights: dark phosphor -> bright green -> white-hot.
-  ramp: ['#003B00', '#008F11', '#00FF41', '#B6FFB0'],
-  empty: '#071209',
+  // Contribution heights: dusk purple -> magenta -> pink -> orange -> sun yellow.
+  ramp: ['#3B1A6B', '#B620E0', '#FF2E97', '#FF8A3D', '#FFD166'],
+  empty: '#1A1230',
   code: {
-    bg: '#030703',
-    bar: '#060E08',
-    keyword: '#00FF41',
-    name: '#B6FFB0',
-    key: '#4FD66E',
-    string: '#D7FFD9',
-    punct: '#3F7047',
-    comment: '#3F7047',
-    number: '#9CFFA8',
+    bg: '#0F0A1E',
+    bar: '#140D26',
+    keyword: '#FF2E97',
+    name: '#FFD166',
+    key: '#FF8A3D',
+    string: '#F9D8F0',
+    punct: '#8F7FAE',
+    comment: '#73668C',
+    number: '#FFD166',
   },
 };
 
