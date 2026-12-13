@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Vue 3">
 <title>Vue 3</title>
 <style>text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; }</style>
-<path d="M13,1 H63 V51 L51,63 H1 V13 Z" fill="#07100A" stroke="#0F2A14" stroke-width="1.5"/>
-<path d="M13,1 L1,13" stroke="#22E055" stroke-width="2"/>
-<rect x="50" y="8" width="5" height="5" fill="#00FF41"/>
-<path transform="translate(18 18) scale(1.1666666666666667)" fill="#22E055" d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z"/>
+<path d="M13,1 H63 V51 L51,63 H1 V13 Z" fill="#160F2A" stroke="#2E1F4A" stroke-width="1.5"/>
+<path d="M13,1 L1,13" stroke="#FF7A3D" stroke-width="2"/>
+<rect x="50" y="8" width="5" height="5" fill="#FF2E97"/>
+<path transform="translate(18 18) scale(1.1666666666666667)" fill="#FF8A3D" d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z"/>
 </svg>
