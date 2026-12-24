@@ -4,7 +4,7 @@
   "accountCreated": "2026-06-08",
   "lastYear": {
     "total": 908,
-    "current": 2,
+    "current": 0,
     "longest": 12,
     "bestWeekday": 2,
     "activeDays": 80
@@ -1888,6 +1888,11 @@
       "date": "2026-12-23",
       "count": 0,
       "weekday": 3
+    },
+    {
+      "date": "2026-12-24",
+      "count": 0,
+      "weekday": 4
     }
   ]
 }
