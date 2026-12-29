@@ -249,6 +249,7 @@ text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'S
 <g class="w w49"><title>2026-12-08: 35 contributions</title><polygon points="1003.2,496.9 1018.4,498.8 1018.4,399.1 1003.2,397.2" fill="#9E5328"/><polygon points="1023.2,487.9 1018.4,498.8 1018.4,399.1 1023.2,388.2" fill="#66361A"/><polygon points="1008,386.3 1023.2,388.2 1018.4,399.1 1003.2,397.2" fill="#FF8641"/></g>
 <g class="w w50"><title>2026-12-15: 1 contribution</title><polygon points="1020.8,499.1 1036,501 1036,477.5 1020.8,475.6" fill="#4B1267"/><polygon points="1040.8,490.1 1036,501 1036,477.5 1040.8,466.6" fill="#300C42"/><polygon points="1025.6,464.7 1040.8,466.6 1036,477.5 1020.8,475.6" fill="#791DA6"/></g>
 <g class="w w51"><title>2026-12-22: 7 contributions</title><polygon points="1038.4,501.3 1053.6,503.2 1053.6,454.2 1038.4,452.3" fill="#80177C"/><polygon points="1058.4,492.3 1053.6,503.2 1053.6,454.2 1058.4,443.3" fill="#520F50"/><polygon points="1043.2,441.4 1058.4,443.3 1053.6,454.2 1038.4,452.3" fill="#CE25C8"/></g>
+<g><title>2026-12-29: 0 contributions</title><polygon points="1060.8,492.6 1076,494.5 1071.2,505.4 1056,503.5" fill="#1A1230"/></g>
 <g><title>2025-12-31: 0 contributions</title><polygon points="140,390.8 155.2,392.7 150.4,403.6 135.2,401.7" fill="#1A1230"/></g>
 <g><title>2026-01-07: 0 contributions</title><polygon points="157.6,393 172.8,394.9 168,405.8 152.8,403.9" fill="#1A1230"/></g>
 <g><title>2026-01-14: 0 contributions</title><polygon points="175.2,395.2 190.4,397.1 185.6,408 170.4,406.1" fill="#1A1230"/></g>
@@ -504,5 +505,5 @@ text { font-family: 'Rajdhani', 'Oxanium', -apple-system, BlinkMacSystemFont, 'S
 <text x="48" y="687" class="mono" font-size="13" fill="#B3A3C9">Menos</text>
 <rect x="100" y="676" width="20" height="12" fill="#3B1A6B"/><rect x="126" y="676" width="20" height="12" fill="#B620E0"/><rect x="152" y="676" width="20" height="12" fill="#FF2E97"/><rect x="178" y="676" width="20" height="12" fill="#FF8A3D"/><rect x="204" y="676" width="20" height="12" fill="#FFD166"/>
 <text x="234" y="687" class="mono" font-size="13" fill="#B3A3C9">Mais</text>
-<text x="1152" y="687" text-anchor="end" class="mono" font-size="12" fill="#73668C">Fonte: API GraphQL do GitHub · calendário de contribuições · até 2026-12-28</text>
+<text x="1152" y="687" text-anchor="end" class="mono" font-size="12" fill="#73668C">Fonte: API GraphQL do GitHub · calendário de contribuições · até 2026-12-29</text>
 </svg>
